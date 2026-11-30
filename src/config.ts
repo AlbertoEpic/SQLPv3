@@ -211,9 +211,9 @@ export const siteConfig: SiteConfig = {
     source: "local", // "local" for self-hosted @fontsource fonts, "cdn" for Google Fonts CDN
     families: {
       // [CONFIG:FONT_BODY]
-      body: "Inter",      // Body text font family
+      body: "Faculty Glyphic", // Body text font family
       // [CONFIG:FONT_HEADING]
-      heading: "Inter",   // Heading font family  
+      heading: "Faculty Glyphic", // Heading font family
       // [CONFIG:FONT_MONO]
       mono: "JetBrains Mono", // Monospace font family
     },
@@ -521,6 +521,7 @@ export function getFontFamily(fontName: string): string {
   // Convert font name to CSS font-family with fallbacks
   const fontMap: Record<string, string> = {
     'Inter': "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    'Faculty Glyphic': "'Faculty Glyphic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
     'Roboto': "'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
     'Open Sans': "'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
     'Lato': "'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
@@ -550,7 +551,8 @@ export function getGoogleFontsUrl(headingFont: string, bodyFont: string): string
     'Inter', 'Roboto', 'Open Sans', 'Lato', 'Poppins', 'Source Sans Pro', 
     'Nunito', 'Montserrat', 'Playfair Display', 'Merriweather', 'Lora', 
     'Crimson Text', 'PT Serif', 'Libre Baskerville', 'Fira Code', 
-    'JetBrains Mono', 'Source Code Pro', 'IBM Plex Mono', 'Cascadia Code'
+    'JetBrains Mono', 'Source Code Pro', 'IBM Plex Mono', 'Cascadia Code',
+    'Faculty Glyphic'
   ];
   
   const fonts = new Set<string>();
@@ -571,7 +573,7 @@ export function getGoogleFontsUrl(headingFont: string, bodyFont: string): string
   // Generate Google Fonts URL
   const fontList = Array.from(fonts).map(font => {
     // Add common weights for each font
-    const weights = font.includes('Mono') ? '300;400;500;600;700' : '300;400;500;600;700';
+    const weights = font === 'Faculty Glyphic' ? '400' : '300;400;500;600;700';
     return `${font.replace(/\s+/g, '+')}:wght@${weights}`;
   }).join('&family=');
   

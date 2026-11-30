@@ -10,7 +10,7 @@
     "semantic_hash": ""
   },
   "astro.config.mjs": {
-    "mtime": 1795687591.051227,
+    "mtime": 1796025107.4001427,
     "ast_hash": "380c52ae0eb1231fc44d2f940330f776",
     "semantic_hash": ""
   },
@@ -45,8 +45,8 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1795177830.1798773,
-    "ast_hash": "5c1f74e8b3a349edaea8f1dd6c388640",
+    "mtime": 1796024935.9261534,
+    "ast_hash": "8dd90482ef0b535d6ec78b929d1e76cb",
     "semantic_hash": ""
   },
   "public/scripts/category-filtering.js": {
@@ -280,8 +280,8 @@
     "semantic_hash": ""
   },
   "src/config.ts": {
-    "mtime": 1793879155.1340494,
-    "ast_hash": "a0d6c335161f70b0321bc8c507bfde22",
+    "mtime": 1796024968.8878965,
+    "ast_hash": "2a7a20111ec9f98ed33f75dbf778abd1",
     "semantic_hash": ""
   },
   "src/config/dev.ts": {
@@ -1135,7 +1135,7 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1795183593.743574,
+    "mtime": 1796024935.5219505,
     "ast_hash": "604dd0e8bb96717c8f277405cb833517",
     "semantic_hash": ""
   },
@@ -7045,7 +7045,7 @@
     "semantic_hash": ""
   },
   ".agent/sync-status.json": {
-    "mtime": 1795178034.6499462,
+    "mtime": 1796024968.9428968,
     "ast_hash": "cc6df9cc6f49499777b9938385fa2737",
     "semantic_hash": ""
   },
@@ -7515,8 +7515,8 @@
     "semantic_hash": ""
   },
   "src/components/WebcamMap.astro": {
-    "mtime": 1793388512.9592962,
-    "ast_hash": "b352cbb8d647f503ab444fa5aab34a36",
+    "mtime": 1795688435.8945434,
+    "ast_hash": "a309bee699d77908cb226cd0409d2194",
     "semantic_hash": ""
   },
   "src/data/webcams.json": {
@@ -7570,12 +7570,12 @@
     "semantic_hash": ""
   },
   "public/gpx/index.json": {
-    "mtime": 1795687590.889227,
+    "mtime": 1796025006.3676133,
     "ast_hash": "5d8a5d7b8228aba94f327ff9bb5863d3",
     "semantic_hash": ""
   },
   "public/gpx/manual-links.json": {
-    "mtime": 1795687590.8902278,
+    "mtime": 1796025006.368606,
     "ast_hash": "2575dc0560c19b5707875a98ad1d77a4",
     "semantic_hash": ""
   },
@@ -7692,6 +7692,11 @@
   "src/content/posts/attachments/marruecos-2006.png": {
     "mtime": 1795088131.143705,
     "ast_hash": "63824a31aff36ea181bf2598beab5772",
+    "semantic_hash": ""
+  },
+  ".wrangler/deploy/config.json": {
+    "mtime": 1796024996.0928411,
+    "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   }
 }

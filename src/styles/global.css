@@ -3,6 +3,7 @@
 @import 'katex/dist/katex.css';
 
 /* Self-hosted fonts: imported here so Vite emits the font files (dynamic imports in BaseLayout did not) */
+@import '@fontsource/faculty-glyphic/400.css';
 @import '@fontsource/inter/300.css';
 @import '@fontsource/inter/400.css';
 @import '@fontsource/inter/500.css';
