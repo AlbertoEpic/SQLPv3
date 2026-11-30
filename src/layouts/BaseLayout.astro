@@ -17,6 +17,7 @@ import ScrollToTop from '@/components/ScrollToTop.astro';
 import Lightbox from '@/components/Lightbox.astro';
 import ImageGalleryManager from '@/components/ImageGalleryManager.astro';
 import CategoryFilter from '@/components/CategoryFilter.astro';
+import PostsCategorySidebarScript from '@/components/PostsCategorySidebarScript.astro';
 import { withBase } from '@/utils/base-url';
 import '@/styles/global.css';
 
@@ -1058,6 +1059,7 @@ const scrollbarClass = siteConfig.hideScrollBar ? '' : 'show-scrollbars';
 
   <!-- Category Filter -->
   <CategoryFilter />
+  <PostsCategorySidebarScript />
 
 
     <!-- Mermaid diagrams handled by client script -->
@@ -1336,6 +1338,7 @@ const scrollbarClass = siteConfig.hideScrollBar ? '' : 'show-scrollbars';
     updateHeaderLogo();
 
     function reinitWidgetsAfterView() {
+      window.initializeTagsSidebar?.();
       window.initializeImagePreloader?.();
       window.initializeGraphModal?.();
       window.initializeLinkedMentions?.();
@@ -1365,6 +1368,7 @@ const scrollbarClass = siteConfig.hideScrollBar ? '' : 'show-scrollbars';
         // Visit ended (before history popstate) - leaflet refresh
         window.swup.hooks.on('visit:end', () => {
           updateHeaderLogo();
+          window.initializeTagsSidebar?.();
           if (window.initializeLeafletMaps) {
             setTimeout(() => window.initializeLeafletMaps?.(), 100);
           }

@@ -10,7 +10,7 @@
     "semantic_hash": ""
   },
   "astro.config.mjs": {
-    "mtime": 1796025107.4001427,
+    "mtime": 1796025295.123205,
     "ast_hash": "380c52ae0eb1231fc44d2f940330f776",
     "semantic_hash": ""
   },
@@ -295,12 +295,12 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/app.json": {
-    "mtime": 1795078239.306085,
+    "mtime": 1796025431.2716706,
     "ast_hash": "0c7175952b89ee6124443b43550766ea",
     "semantic_hash": ""
   },
   "src/content/.obsidian/appearance.json": {
-    "mtime": 1795078239.3080845,
+    "mtime": 1796025431.3066683,
     "ast_hash": "f462304feea404fb74a1bcb75eb1f70d",
     "semantic_hash": ""
   },
@@ -315,12 +315,12 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/community-plugins.json": {
-    "mtime": 1795078240.0660892,
+    "mtime": 1796025431.604684,
     "ast_hash": "97489853a7f6ebee87999c1bd3e8d442",
     "semantic_hash": ""
   },
   "src/content/.obsidian/core-plugins.json": {
-    "mtime": 1795078238.851843,
+    "mtime": 1796025430.9380195,
     "ast_hash": "db29479913624ef3dc8b0036639d2854",
     "semantic_hash": ""
   },
@@ -380,7 +380,7 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/consistent-attachments-and-links/data.json": {
-    "mtime": 1795078238.868,
+    "mtime": 1796025430.564,
     "ast_hash": "8437410eb6cccad442f9a5b5414c403e",
     "semantic_hash": ""
   },
@@ -425,7 +425,7 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/editing-toolbar/data.json": {
-    "mtime": 1795078238.549,
+    "mtime": 1796025430.386,
     "ast_hash": "eb0d237aa2244036f55114b6012aa606",
     "semantic_hash": ""
   },
@@ -575,7 +575,7 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/omnisearch/data.json": {
-    "mtime": 1795078239.356,
+    "mtime": 1796025431.919,
     "ast_hash": "c8f315bcb8888e08c3461f22885addf4",
     "semantic_hash": ""
   },
@@ -730,8 +730,8 @@
     "semantic_hash": ""
   },
   "src/env.d.ts": {
-    "mtime": 1793129231.8004346,
-    "ast_hash": "7eceb1efd4b906a0d09701953bc0e818",
+    "mtime": 1796033627.3033323,
+    "ast_hash": "a995436caf82078e682c66c9d0146e4a",
     "semantic_hash": ""
   },
   "src/integrations/refresh-content-on-change.ts": {
@@ -740,8 +740,8 @@
     "semantic_hash": ""
   },
   "src/layouts/BaseLayout.astro": {
-    "mtime": 1793210872.2850513,
-    "ast_hash": "f0cc53f3d6f46ae4e176ec92043e4cf7",
+    "mtime": 1796033627.291333,
+    "ast_hash": "8f1d40820de4d64969763eb693a97fc7",
     "semantic_hash": ""
   },
   "src/layouts/DocumentationLayout.astro": {
@@ -865,8 +865,8 @@
     "semantic_hash": ""
   },
   "src/pages/posts/index.astro": {
-    "mtime": 1795542679.149814,
-    "ast_hash": "47a8dd37a39fe2c5601f32cb1c564eec",
+    "mtime": 1796033607.9583664,
+    "ast_hash": "a3bddcffbee58bc2d29c0798414e11bb",
     "semantic_hash": ""
   },
   "src/pages/posts/tag/[...tag].astro": {
@@ -1135,8 +1135,8 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1796024935.5219505,
-    "ast_hash": "604dd0e8bb96717c8f277405cb833517",
+    "mtime": 1796033635.3039856,
+    "ast_hash": "69e876cb6305f10d101c225df3249967",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -2240,8 +2240,8 @@
     "semantic_hash": ""
   },
   "src/content/posts/ferrata-de-valdeon.md": {
-    "mtime": 1779290940.4840539,
-    "ast_hash": "3c3fb331f99725c4d95ae656a8aab33a",
+    "mtime": 1796031068.0698636,
+    "ast_hash": "f2582e9c482dbdc1a8d191824cd07d42",
     "semantic_hash": ""
   },
   "src/content/posts/ferrata-regina-the-movie.md": {
@@ -3000,8 +3000,8 @@
     "semantic_hash": ""
   },
   "src/content/posts/pico-tesorero-2-570m.md": {
-    "mtime": 1779700635.889091,
-    "ast_hash": "423ceb224448abbaa470c3e07f2f70ca",
+    "mtime": 1796029060.654956,
+    "ast_hash": "c44f13d0b43e62552a6c63bfddab95a4",
     "semantic_hash": ""
   },
   "src/content/posts/pico-tiacuto-1-364m.md": {
@@ -3020,8 +3020,8 @@
     "semantic_hash": ""
   },
   "src/content/posts/picos-de-europa-escapada-veraniega.md": {
-    "mtime": 1779443313.2722285,
-    "ast_hash": "64a4e87bcf119c812fb818559d161eec",
+    "mtime": 1796025845.1805735,
+    "ast_hash": "e64f9838350765700876bdae5b3f4737",
     "semantic_hash": ""
   },
   "src/content/posts/picos-de-lariste-2-168m-y-burcq-2-110m.md": {
@@ -7570,12 +7570,12 @@
     "semantic_hash": ""
   },
   "public/gpx/index.json": {
-    "mtime": 1796025006.3676133,
+    "mtime": 1796033686.8173826,
     "ast_hash": "5d8a5d7b8228aba94f327ff9bb5863d3",
     "semantic_hash": ""
   },
   "public/gpx/manual-links.json": {
-    "mtime": 1796025006.368606,
+    "mtime": 1796033686.818385,
     "ast_hash": "2575dc0560c19b5707875a98ad1d77a4",
     "semantic_hash": ""
   },
@@ -7695,8 +7695,13 @@
     "semantic_hash": ""
   },
   ".wrangler/deploy/config.json": {
-    "mtime": 1796024996.0928411,
+    "mtime": 1796033694.1533117,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
+    "semantic_hash": ""
+  },
+  "src/components/PostsCategorySidebarScript.astro": {
+    "mtime": 1796033627.3183317,
+    "ast_hash": "3c1af2ec1892792803082058185ee658",
     "semantic_hash": ""
   }
 }

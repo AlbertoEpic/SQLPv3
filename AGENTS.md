@@ -248,6 +248,11 @@ window.swup.hooks.on('visit:end', () => window.initializeMyComponent?.());
 Components that need this: Table of Contents, Command Palette, theme toggle,
 mobile menu, Mermaid diagrams, linked mentions, graph components.
 
+The posts category sidebar script lives in `PostsCategorySidebarScript.astro`,
+loaded by `BaseLayout.astro` on every page. Page-specific `scripts` slots are
+outside the Swup container, so scripts placed there are not loaded when entering
+the posts page through Swup. Reinitialize the sidebar on both Swup hooks.
+
 ### Scroll behavior — do NOT call `handleInitialHashScroll()` from `visit:end`
 
 It forces `window.scrollTo(0, 0)` and fights the browser's native back/forward

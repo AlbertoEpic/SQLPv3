@@ -8,6 +8,7 @@ declare global {
     initializeImageGrids?: () => void;
     initializeHomeGraph?: () => Promise<void>;
     initializeLeafletMaps?: () => void;
+    initializeTagsSidebar?: () => void;
   }
 
   interface ImportMetaEnv {
