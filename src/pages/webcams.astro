@@ -244,7 +244,8 @@ const seoData = {
     [nameInput, kindSelect].forEach((el) => {
       if (!el || el.dataset.bound === 'true') return;
       el.dataset.bound = 'true';
-      el.addEventListener('input', applyFilters);
+      const eventType = el.tagName === 'SELECT' ? 'change' : 'input';
+      el.addEventListener(eventType, applyFilters);
     });
     applyFilters();
     revealHashTarget();

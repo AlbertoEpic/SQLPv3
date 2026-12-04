@@ -93,6 +93,7 @@ export default defineConfig({
   '/privacy': '/privacy-policy',
   '/posts/amanecer-en-el-pico-de-las-tres-güegas-2303m': '/posts/amanecer-en-el-pico-de-las-tres-güegas-2303m-emtb',
   '/posts/barranco-del-forcos': '/posts/barranco-forcos',
+  '/posts/emtb-estadilla-enduro-mega-loop': '/posts/emtb-estadilla-buñero',
   '/posts/endureando-ando-por-alquézar': '/posts/endureando-ando-alquezar',
   '/posts/la-loire-a-velo': '/posts/la-loire-a-vélo',
   '/posts/ruta-zzs-pares': '/posts/ruta-zzs-a-pares',
