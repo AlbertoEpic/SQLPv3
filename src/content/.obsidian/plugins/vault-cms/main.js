@@ -10374,6 +10374,7 @@ var FrontmatterPropertiesStep = class extends BaseWizardStep {
         if (!titleAdded) {
           template += `${props.titleProperty}: "{{title}}"
 `;
+          processedProps.add(props.titleProperty);
         }
       }
       let dateAdded = false;
