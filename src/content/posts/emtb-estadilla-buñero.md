@@ -8,6 +8,8 @@ category: e-bike
 tags: []
 gpxMap: true
 draft: false
+aliases:
+  - emtb-estadilla-enduro-mega-loop
 ---
 ## La idea
 Estamos en una época 'con limitaciones' para la BTT: en la mayoría de zonas altas vamos a encontrarnos nieve, y en casi todas las demás, un exceso de barro. El otro día ya gastamos el comodín de Alquézar (**[Endureando ando... por Alquézar!](endureando-ando-alquezar.md)**), y por no repetir, había que pensar un nuevo destino para una ruta *'barro-free'*...
