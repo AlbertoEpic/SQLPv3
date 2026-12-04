@@ -29,7 +29,9 @@ Sin más historia, aquí te dejamos algunos fotogramas del vídeo...
 
 Una de las curiosidades de la ruta es el paso por el pueblo de Aguinaliu, con la visita a su [almazara - Torno de las olivas](https://www.sipca.es/censo/1-INM-HUE-004-117-077/Almazara.html):
 
-![emtb-estadilla-enduro-mega-loop -](attachments/emtb-estadilla-enduro-mega-loop.png)![emtb-estadilla-enduro-mega-loop -](attachments/emtb-estadilla-enduro-mega-loop-1.png)
+
+![tornillo Alberto](attachments/tornillo-alberto.jpg)![TornilloCoco](attachments/tornillococo.jpg)
+
 ## El Track
 
 Si te apetece repetir esta ruta, tienes a continuación el track de la misma. Avisamos de que nuestros especialistas iban justos de tiempo y a falta de 1.5km, dado lo sucio del sendero, terminaron saliendo a la pista  que baja directa a Estadilla.
