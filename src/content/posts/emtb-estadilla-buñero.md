@@ -5,7 +5,10 @@ description: Una ruta de enduro BTT para conocer la Sierra de La Carrodilla...
 pubDate: 2026-12-04
 author: AlbertoEpic
 category: e-bike
-tags: []
+tags:
+  - EMTB
+  - Carrodilla
+  - Somontano
 gpxMap: true
 draft: false
 aliases:
