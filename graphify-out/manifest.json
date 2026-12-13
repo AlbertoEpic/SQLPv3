@@ -10,8 +10,8 @@
     "semantic_hash": ""
   },
   "astro.config.mjs": {
-    "mtime": 1796025295.123205,
-    "ast_hash": "380c52ae0eb1231fc44d2f940330f776",
+    "mtime": 1797160733.9705982,
+    "ast_hash": "a42a3c5defc3470ce0bf44c152f0d35c",
     "semantic_hash": ""
   },
   "cli/bin/create-astro-modular.mjs": {
@@ -27,21 +27,6 @@
   "cli/src/index.mjs": {
     "mtime": 1780658974.0602605,
     "ast_hash": "48812f3d40f3bd8561abd45bbbb8b0c7",
-    "semantic_hash": ""
-  },
-  "endpoint1.json": {
-    "mtime": 1779290939.6610563,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": ""
-  },
-  "endpoint1_v2.json": {
-    "mtime": 1779290939.6620555,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": ""
-  },
-  "endpoint2.json": {
-    "mtime": 1779290939.6620555,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
     "semantic_hash": ""
   },
   "package.json": {
@@ -60,7 +45,7 @@
     "semantic_hash": ""
   },
   "scripts/check-missing-images.js": {
-    "mtime": 1779290939.6880627,
+    "mtime": 1796720527.241593,
     "ast_hash": "109367e6c6001252429a45c2346b4b13",
     "semantic_hash": ""
   },
@@ -235,7 +220,7 @@
     "semantic_hash": ""
   },
   "src/components/PostContent.astro": {
-    "mtime": 1779290939.7081063,
+    "mtime": 1796720527.2425911,
     "ast_hash": "410852a0007457feed116b6b6ed91ed6",
     "semantic_hash": ""
   },
@@ -290,17 +275,17 @@
     "semantic_hash": ""
   },
   "src/content.config.ts": {
-    "mtime": 1780658973.8039927,
-    "ast_hash": "b8fed04d525c9116d3731528d8d6818d",
+    "mtime": 1796723290.795374,
+    "ast_hash": "9edce0320ac617b1e60645c39a1a412f",
     "semantic_hash": ""
   },
   "src/content/.obsidian/app.json": {
-    "mtime": 1796025431.2716706,
+    "mtime": 1796372633.0657108,
     "ast_hash": "0c7175952b89ee6124443b43550766ea",
     "semantic_hash": ""
   },
   "src/content/.obsidian/appearance.json": {
-    "mtime": 1796025431.3066683,
+    "mtime": 1796372633.0687106,
     "ast_hash": "f462304feea404fb74a1bcb75eb1f70d",
     "semantic_hash": ""
   },
@@ -315,12 +300,12 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/community-plugins.json": {
-    "mtime": 1796025431.604684,
+    "mtime": 1796372633.400709,
     "ast_hash": "97489853a7f6ebee87999c1bd3e8d442",
     "semantic_hash": ""
   },
   "src/content/.obsidian/core-plugins.json": {
-    "mtime": 1796025430.9380195,
+    "mtime": 1796372632.7927103,
     "ast_hash": "db29479913624ef3dc8b0036639d2854",
     "semantic_hash": ""
   },
@@ -380,7 +365,7 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/consistent-attachments-and-links/data.json": {
-    "mtime": 1796025430.564,
+    "mtime": 1796372632.361,
     "ast_hash": "8437410eb6cccad442f9a5b5414c403e",
     "semantic_hash": ""
   },
@@ -425,7 +410,7 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/editing-toolbar/data.json": {
-    "mtime": 1796025430.386,
+    "mtime": 1796372632.199,
     "ast_hash": "eb0d237aa2244036f55114b6012aa606",
     "semantic_hash": ""
   },
@@ -530,13 +515,13 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/nested-properties/main.js": {
-    "mtime": 1795078301.4369738,
-    "ast_hash": "6cd2ee1120f8a668036b89de42f0719d",
+    "mtime": 1796372695.322004,
+    "ast_hash": "a835f6cb0b625127e6b8631ae978d0b3",
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/nested-properties/manifest.json": {
-    "mtime": 1795078301.4379737,
-    "ast_hash": "128c8b4cfee8cf0b3f848bca4b0c3adc",
+    "mtime": 1796372695.3240042,
+    "ast_hash": "afe48316b230b7cf4123d4c868651e92",
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/obsidian-git/data.json": {
@@ -575,7 +560,7 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/omnisearch/data.json": {
-    "mtime": 1796025431.919,
+    "mtime": 1796372633.614,
     "ast_hash": "c8f315bcb8888e08c3461f22885addf4",
     "semantic_hash": ""
   },
@@ -675,13 +660,13 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/vault-cms/main.js": {
-    "mtime": 1791885678.463733,
-    "ast_hash": "a02b15dcf8a79bb64fa7d2923d421359",
+    "mtime": 1796372704.6309822,
+    "ast_hash": "b9f90ec5567aae6aa20835bc3a5a4df1",
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/vault-cms/manifest.json": {
-    "mtime": 1791885678.464734,
-    "ast_hash": "affded63ac8454624f046d8be09cc34f",
+    "mtime": 1796372704.6329823,
+    "ast_hash": "81dd36909fe02cfeb3c42cf958248803",
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/zenmode/data.json": {
@@ -740,8 +725,8 @@
     "semantic_hash": ""
   },
   "src/layouts/BaseLayout.astro": {
-    "mtime": 1796033627.291333,
-    "ast_hash": "8f1d40820de4d64969763eb693a97fc7",
+    "mtime": 1796896977.6245139,
+    "ast_hash": "eea0a05abee6b624240af926ee06dc6b",
     "semantic_hash": ""
   },
   "src/layouts/DocumentationLayout.astro": {
@@ -755,8 +740,8 @@
     "semantic_hash": ""
   },
   "src/layouts/PostLayout.astro": {
-    "mtime": 1793792110.4103334,
-    "ast_hash": "c86fd4ea1dcb2d7095eebeeb4927d06f",
+    "mtime": 1796892620.6185336,
+    "ast_hash": "46f6395098da5c9f098533930095af10",
     "semantic_hash": ""
   },
   "src/layouts/ProjectLayout.astro": {
@@ -775,7 +760,7 @@
     "semantic_hash": ""
   },
   "src/pages/[...slug].astro": {
-    "mtime": 1783769485.8844664,
+    "mtime": 1796720527.2455902,
     "ast_hash": "869448fe40c176327ee32fa55f92655c",
     "semantic_hash": ""
   },
@@ -830,17 +815,17 @@
     "semantic_hash": ""
   },
   "src/pages/index-backup.astro": {
-    "mtime": 1785325279.7582629,
+    "mtime": 1796720527.2465894,
     "ast_hash": "87f982a46c295f493b93d937de937643",
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1793878330.8379269,
+    "mtime": 1797161137.4326427,
     "ast_hash": "7f3e98817b68c1eb2ce257ff82a42c76",
     "semantic_hash": ""
   },
   "src/pages/leaflet-demo.astro": {
-    "mtime": 1780658973.8129935,
+    "mtime": 1796720527.2475908,
     "ast_hash": "ef739b8134429328b8d161eb6e7591d6",
     "semantic_hash": ""
   },
@@ -870,12 +855,12 @@
     "semantic_hash": ""
   },
   "src/pages/posts/tag/[...tag].astro": {
-    "mtime": 1782895175.9371357,
+    "mtime": 1796720527.2485895,
     "ast_hash": "e122feea5d2ef18fb461520153c7b25f",
     "semantic_hash": ""
   },
   "src/pages/posts/tag/[...tag]/[page].astro": {
-    "mtime": 1779290940.6762786,
+    "mtime": 1796720527.2495897,
     "ast_hash": "46ed2a888b35a9343bf722fc0619a8b4",
     "semantic_hash": ""
   },
@@ -1149,19 +1134,9 @@
     "ast_hash": "23199a5f792b31b45d05435087a55232",
     "semantic_hash": ""
   },
-  "check-images-output.txt": {
-    "mtime": 1779386541.3348985,
-    "ast_hash": "a44702612f6a978d09c6b703ff46a9b6",
-    "semantic_hash": ""
-  },
   "cli/README.md": {
     "mtime": 1779290939.6590557,
     "ast_hash": "c40e9cefdb227e02683675c3de5bc8b0",
-    "semantic_hash": ""
-  },
-  "endpoint3.txt": {
-    "mtime": 1779290939.6620555,
-    "ast_hash": "f56d55a334c8e0e4cd6346acdaf7823c",
     "semantic_hash": ""
   },
   "pnpm-workspace.yaml": {
@@ -6524,11 +6499,6 @@
     "ast_hash": "69ee5804e68fcef53522fb4599e2217a",
     "semantic_hash": ""
   },
-  "tscerrors.txt": {
-    "mtime": 1781769228.5659254,
-    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": ""
-  },
   "src/content/posts/attachments/aspe-2645m-skimo-por-la-cara-sur-1.png": {
     "mtime": 1781544167.1416955,
     "ast_hash": "d83984fe1d983870f82b5863b37912ea",
@@ -7344,11 +7314,6 @@
     "ast_hash": "85a1f1e9646da2495abd2abd27cb9bc7",
     "semantic_hash": ""
   },
-  "build-output.txt": {
-    "mtime": 1789752112.4553962,
-    "ast_hash": "e30b9c5fc09a0aa5dc91ffb68f5b5802",
-    "semantic_hash": ""
-  },
   "src/content/posts/amanecer-en-el-pico-de-las-tres-g\u00fcegas-2303m-emtb.md": {
     "mtime": 1790678206.831877,
     "ast_hash": "a56b4dc32bfab5e60d298cde4c8aec61",
@@ -7525,8 +7490,8 @@
     "semantic_hash": ""
   },
   "src/pages/webcams.astro": {
-    "mtime": 1795687195.8623495,
-    "ast_hash": "3c5ce42f1671af8123fc957055e3594c",
+    "mtime": 1796378361.8763149,
+    "ast_hash": "13bb889530b506756f27e8d5db0d7ccd",
     "semantic_hash": ""
   },
   "src/content/posts/la-tetralog\u00eda-de-a\u00edsa-emtb.md": {
@@ -7570,13 +7535,13 @@
     "semantic_hash": ""
   },
   "public/gpx/index.json": {
-    "mtime": 1796033686.8173826,
-    "ast_hash": "5d8a5d7b8228aba94f327ff9bb5863d3",
+    "mtime": 1797160733.7440982,
+    "ast_hash": "34858396b9708cf1936fd6e9dd2eb471",
     "semantic_hash": ""
   },
   "public/gpx/manual-links.json": {
-    "mtime": 1796033686.818385,
-    "ast_hash": "2575dc0560c19b5707875a98ad1d77a4",
+    "mtime": 1797160733.7450972,
+    "ast_hash": "4c3f6d9fa67d9871dc6392d482a062e2",
     "semantic_hash": ""
   },
   "src/components/Global3DMap.astro": {
@@ -7695,13 +7660,108 @@
     "semantic_hash": ""
   },
   ".wrangler/deploy/config.json": {
-    "mtime": 1796033694.1533117,
+    "mtime": 1797011746.8562524,
     "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
   "src/components/PostsCategorySidebarScript.astro": {
     "mtime": 1796033627.3183317,
     "ast_hash": "3c1af2ec1892792803082058185ee658",
+    "semantic_hash": ""
+  },
+  "public/weather-island.js": {
+    "mtime": 1797010566.3096356,
+    "ast_hash": "62e1450a8cdb9fac9e9f435c6ecf3b9e",
+    "semantic_hash": ""
+  },
+  "src/components/LoadWeatherIsland.tsx": {
+    "mtime": 1796896178.8290806,
+    "ast_hash": "36ad8144310a565cc6e0a093c000d9fb",
+    "semantic_hash": ""
+  },
+  "src/components/WeatherIsland.astro": {
+    "mtime": 1796717954.0,
+    "ast_hash": "75afd58ebb5a196a860c4924ffbcfabb",
+    "semantic_hash": ""
+  },
+  "src/components/WeatherIslandScript.astro": {
+    "mtime": 1796894790.5060065,
+    "ast_hash": "c87e18431b62c9c074f88db5263521e8",
+    "semantic_hash": ""
+  },
+  "src/layouts/Base.astro": {
+    "mtime": 1796723020.1745105,
+    "ast_hash": "7d10ab3f9c68ee60fe81556125d8b064",
+    "semantic_hash": ""
+  },
+  "src/scripts/load-weather-island.ts": {
+    "mtime": 1796896190.031484,
+    "ast_hash": "289c0f58ff0fe605d199c3e65064a55c",
+    "semantic_hash": ""
+  },
+  "src/scripts/meteo.ts": {
+    "mtime": 1796723130.4977689,
+    "ast_hash": "4a84c021616b575ea20c92196d300347",
+    "semantic_hash": ""
+  },
+  "src/scripts/weather-island.ts": {
+    "mtime": 1797010563.4190116,
+    "ast_hash": "0c49583c2a69c3983576f198f6b96ca5",
+    "semantic_hash": ""
+  },
+  ".github/copilot-instructions.md": {
+    "mtime": 1796722766.2261093,
+    "ast_hash": "7781e9c8a762b943ef0170ee006e93cf",
+    "semantic_hash": ""
+  },
+  "src/content/posts/emtb-estadilla-bu\u00f1ero.md": {
+    "mtime": 1796378264.5380218,
+    "ast_hash": "b3987811bda9787ae11ea6ab7f955fe3",
+    "semantic_hash": ""
+  },
+  "src/content/posts/prueba-meteo-benasque.md": {
+    "mtime": 1796892545.2982743,
+    "ast_hash": "4fc84a1102073e8391e69ded4c8a1236",
+    "semantic_hash": ""
+  },
+  "src/content/posts/attachments/emtb-estadilla-enduro-mega-loop-1.jpg": {
+    "mtime": 1796375967.0874884,
+    "ast_hash": "55f58a57fed86a632621a353a94e7e05",
+    "semantic_hash": ""
+  },
+  "src/content/posts/attachments/emtb-estadilla-enduro-mega-loop-1.png": {
+    "mtime": 1796376103.743734,
+    "ast_hash": "db1b119d6c8d472e90031141d88c6411",
+    "semantic_hash": ""
+  },
+  "src/content/posts/attachments/emtb-estadilla-enduro-mega-loop-2.jpg": {
+    "mtime": 1796375971.4870532,
+    "ast_hash": "062ea25861a5b0f940d531ceea6e042a",
+    "semantic_hash": ""
+  },
+  "src/content/posts/attachments/emtb-estadilla-enduro-mega-loop-3.jpg": {
+    "mtime": 1796375972.615911,
+    "ast_hash": "b147cac9fbadc3b0a3958553ebb4d906",
+    "semantic_hash": ""
+  },
+  "src/content/posts/attachments/emtb-estadilla-enduro-mega-loop.jpg": {
+    "mtime": 1796375954.3902273,
+    "ast_hash": "705a1c5ac02b7c4e89c16cd921f0304f",
+    "semantic_hash": ""
+  },
+  "src/content/posts/attachments/emtb-estadilla-enduro-mega-loop.png": {
+    "mtime": 1796376069.8137782,
+    "ast_hash": "98513641dafef6444c77b09970cf6ea9",
+    "semantic_hash": ""
+  },
+  "src/content/posts/attachments/tornillo-alberto.jpg": {
+    "mtime": 1796378099.7466784,
+    "ast_hash": "de9fab09e7e892b055d691cc55ef98ff",
+    "semantic_hash": ""
+  },
+  "src/content/posts/attachments/tornillococo.jpg": {
+    "mtime": 1796378130.3716996,
+    "ast_hash": "f78a7abaefb575625b7861c1d1eab7f4",
     "semantic_hash": ""
   }
 }

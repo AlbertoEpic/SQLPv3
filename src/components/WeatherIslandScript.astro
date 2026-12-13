@@ -1,0 +1,16 @@
+---
+// Componente que carga weather-island.ts como client script
+---
+
+<script type="module" is:inline>
+// Garantiza que el custom element se defina
+(async () => {
+  if (typeof customElements !== 'undefined' && !customElements.get('weather-island')) {
+    try {
+      const module = await import('/@/scripts/weather-island.ts');
+    } catch(e) {
+      console.error('Weather Island load error:', e);
+    }
+  }
+})();
+</script>

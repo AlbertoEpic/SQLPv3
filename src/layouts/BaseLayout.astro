@@ -2025,5 +2025,16 @@ const scrollbarClass = siteConfig.hideScrollBar ? '' : 'show-scrollbars';
   <!-- Additional body scripts -->
   <slot name="scripts" />
 
+  <!-- Weather Island Custom Element -->
+  <!-- Weather Island Script: load compiled module -->
+  <script is:inline>
+    if (typeof window !== 'undefined') {
+      const script = document.createElement('script');
+      script.type = 'module';
+      script.src = '/weather-island.js';
+      document.head.appendChild(script);
+    }
+  </script>
+
 </body>
 </html>

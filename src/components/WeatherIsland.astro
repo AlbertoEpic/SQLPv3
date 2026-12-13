@@ -1,0 +1,34 @@
+---
+/**
+ * Isla de previsión para los posts de rutas.
+ * Los datos se piden en el navegador (no en el build): los posts no se recompilan al cambiar la meteo.
+ *
+ * Hasta que llegan los datos el elemento está vacío y no ocupa espacio; si fallan, no aparece.
+ * Al estar listo se le añade la clase "block", así que las clases de visibilidad que le pases
+ * ("hidden lg:block", "lg:hidden"...) siguen mandando.
+ *
+ * Barra lateral:  <WeatherIsland zona={...} punto={...} actividad={...} class="hidden lg:block" />
+ * Móvil/tablet:   <WeatherIsland zona={...} punto={...} actividad={...} abierta={false} class="lg:hidden mb-6" />
+ */
+interface Props {
+  zona: string;
+  punto: string;
+  /** Con "skimo" se muestra además el estado del boletín de aludes. */
+  actividad?: string;
+  /** Base de la API. En local puede apuntar a http://localhost:8787. */
+  api?: string;
+  /** Desplegada al inicio. Sin valor: solo en pantallas altas (>= 900 px). */
+  abierta?: boolean;
+  class?: string;
+}
+const { zona, punto, actividad = "", api = "https://meteo.soloquedalopeor.com", abierta, class: className = "" } = Astro.props;
+---
+
+<weather-island
+  data-zona={zona}
+  data-punto={punto}
+  data-actividad={actividad}
+  data-api={api}
+  data-abierta={abierta === undefined ? undefined : String(abierta)}
+  class={className}
+></weather-island>

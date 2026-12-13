@@ -23,6 +23,8 @@ const postsCollection = defineCollection({
     targetKeyword: z.string().nullable().optional(),
     author: z.string().nullable().optional(),
     noIndex: z.boolean().optional(),
+    meteo: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/).optional(),
+    actividad: z.string().optional(),
   }).transform((data) => {
     const normalizeImage = (val: unknown) => {
       if (Array.isArray(val)) {
@@ -39,11 +41,8 @@ const postsCollection = defineCollection({
 
     return {
       ...data,
-      // Legacy compatibility: if date is missing, use pubDate.
       date: data.date ?? data.pubDate ?? new Date(),
-      // Keep pubDate for consumers that want to prefer explicit publish date.
       pubDate: data.pubDate ?? data.date,
-      // Legacy compatibility: heroImage is treated as image when image is missing.
       image: normalizedImage ?? normalizedHeroImage,
       heroImage: normalizedHeroImage ?? normalizedImage,
     };

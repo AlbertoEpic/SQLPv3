@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="SQLP - Selector de Zona">
+  <div class="space-y-6">
+    <section class="bg-white dark:bg-primary-900 rounded-xl border border-primary-200 dark:border-primary-700 shadow-lg p-6">
+      <h1 class="text-3xl font-bold mb-6 text-primary-900 dark:text-primary-50">Predicción Meteorológica</h1>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+        <div>
+          <label for="zona-select" class="block text-sm font-medium text-primary-900 dark:text-primary-50 mb-2">
+            Selecciona una zona
+          </label>
+          <select
+            id="zona-select"
+            class="w-full px-4 py-2 border border-primary-200 dark:border-primary-600 rounded-lg bg-white dark:bg-primary-800 text-primary-900 dark:text-primary-50 focus:outline-none focus:ring-2 focus:ring-highlight-500"
+          >
+            <option value="">Cargando zonas...</option>
+          </select>
+        </div>
+        
+        <div>
+          <label for="punto-select" class="block text-sm font-medium text-primary-900 dark:text-primary-50 mb-2">
+            Selecciona un punto
+          </label>
+          <select
+            id="punto-select"
+            class="w-full px-4 py-2 border border-primary-200 dark:border-primary-600 rounded-lg bg-white dark:bg-primary-800 text-primary-900 dark:text-primary-50 focus:outline-none focus:ring-2 focus:ring-highlight-500 disabled:opacity-50"
+            disabled
+          >
+            <option value="">Selecciona una zona primero</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="estado-carga" class="text-center text-primary-600 dark:text-primary-300 py-4"></div>
+      <div id="estado-error" class="text-center text-red-600 dark:text-red-400 py-4"></div>
+    </section>
+
+    <section id="seccion-aludes" class="hidden">
+      <div id="contenedor-aludes"></div>
+    </section>
+
+    <section>
+      <div id="atribucion" class="text-sm text-primary-600 dark:text-primary-300 mb-4"></div>
+      <div id="aviso-actualizacion" class="text-sm text-orange-600 dark:text-orange-400 mb-4 hidden"></div>
+      <div id="contenedor-dias" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+  </div>
+
+  <script>
+    import { inicializarMeteo } from '../scripts/meteo';
+    
+    inicializarMeteo();
+  </script>
+</Base>

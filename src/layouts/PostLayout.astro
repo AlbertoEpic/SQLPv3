@@ -19,6 +19,7 @@ import { readFileSync } from 'fs';
 import { join } from 'path';
 import LeafletMap from '@/components/LeafletMap.astro';
 import PostShare from '@/components/PostShare.astro';
+import WeatherIsland from '@/components/WeatherIsland.astro';
 import { parseGPXString, calculateCenterAndZoom } from '@/utils/gpx-parser';
 
 export interface Props {
@@ -299,6 +300,16 @@ const showLocalGraph = siteConfig.postOptions.graphView.enabled && siteConfig.po
         {siteConfig.postOptions.linkedMentions.enabled && (
           <LinkedMentions currentSlug={post.id} />
         )}
+
+        {/* Weather Island - solo si el post tiene meteo y punto configurados */}
+        {post.data.meteo && (() => {
+          const [zona, punto] = typeof post.data.meteo === 'string' ? post.data.meteo.split('/') : [null, null];
+          return zona && punto ? (
+            <div class="my-8 border-t border-primary-200 dark:border-primary-700 pt-8">
+              <WeatherIsland zona={zona} punto={punto} actividad={post.data.actividad} />
+            </div>
+          ) : null;
+        })()}
 
         <!-- Post navigation -->
         {siteConfig.postOptions.postNavigation && (prevPost || nextPost) && (

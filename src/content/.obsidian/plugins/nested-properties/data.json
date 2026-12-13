@@ -2,5 +2,10 @@
   "initialExpandLevel": 0,
   "isFullKeyDisplayEnabled": false,
   "shouldCommitBulkOperations": false,
-  "shouldConvertFlowCollections": true
+  "shouldConvertFlowCollections": true,
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "1.12.0"
+    }
+  }
 }
