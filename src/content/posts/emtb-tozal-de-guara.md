@@ -1,6 +1,6 @@
 ---
 title: "EMTB: Tozal de Guara (2.077m) desde Santa Cilia de Panzano"
-heroImage: ""
+heroImage: attachments/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano-3.jpg
 description: Más de 1.000m+ de ascenso por sendero!
 pubDate: 2026-12-14
 author: AlbertoEpic
