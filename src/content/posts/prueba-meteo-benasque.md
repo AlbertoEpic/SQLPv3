@@ -1,6 +1,6 @@
 ---
 title: "Prueba: Ruta con meteo de Benasque"
-pubDate: 2026-12-10T09:50:00Z
+pubDate: 2020-12-10T09:50:00Z
 draft: true
 author: AlbertoEpic
 description: Post de prueba para validar la integración de la isla de meteo
