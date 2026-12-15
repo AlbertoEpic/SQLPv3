@@ -94,6 +94,7 @@ export default defineConfig({
   '/posts/amanecer-en-el-pico-de-las-tres-güegas-2303m': '/posts/amanecer-en-el-pico-de-las-tres-güegas-2303m-emtb',
   '/posts/barranco-del-forcos': '/posts/barranco-forcos',
   '/posts/emtb-estadilla-enduro-mega-loop': '/posts/emtb-estadilla-buñero',
+  '/posts/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano': '/posts/emtb-tozal-de-guara',
   '/posts/endureando-ando-por-alquézar': '/posts/endureando-ando-alquezar',
   '/posts/la-loire-a-velo': '/posts/la-loire-a-vélo',
   '/posts/ruta-zzs-pares': '/posts/ruta-zzs-a-pares',
