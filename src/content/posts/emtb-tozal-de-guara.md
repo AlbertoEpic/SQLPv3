@@ -33,7 +33,7 @@ Lamentablemente, en esta ocasión el dron tuvo que quedarse en casa debido a las
 
 ## Las Fotos
 
-![emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano -](attachments/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano.jpg)![emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano -](attachments/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano.png)![emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano -](attachments/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano-1.jpg)
+![emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano -](attachments/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano.jpg)![emtb-tozal-de-guara -](attachments/emtb-tozal-de-guara-1.jpg)![emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano -](attachments/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano-1.jpg)
 ![emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano -](attachments/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano-2.jpg)
 ![emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano -](attachments/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano-3.jpg)
 ![emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano -](attachments/emtb-tozal-de-guara-2077m-desde-santa-cilia-de-panzano-4.jpg)
