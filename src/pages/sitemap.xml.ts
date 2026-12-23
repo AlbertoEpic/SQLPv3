@@ -101,6 +101,17 @@ export const GET: APIRoute = async () => {
     `);
   }
 
+  // Standalone pages that are not in a content collection
+  for (const path of ["ntp", "webcams"]) {
+    urls.push(`
+      <url>
+        <loc>${siteUrl}${path}/</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+      </url>
+    `);
+  }
+
   // Individual posts
   visiblePosts.forEach((post) => {
     urls.push(`

@@ -11,7 +11,8 @@ export function rehypeNormalizeAnchors() {
       if (node.tagName === 'a') {
         // Skip heading anchor links (created by rehypeAutolinkHeadings)
         // These have the 'anchor-link' class and shouldn't get wikilink styling
-        const className = node.properties?.className;
+        // Other plugins may set strings even though hast types only allow arrays
+        const className = node.properties?.className as unknown;
         
         // Check for anchor-link class (array or string format)
         let hasAnchorLinkClass = false;
@@ -36,7 +37,7 @@ export function rehypeNormalizeAnchors() {
         }
         
         // Get href from properties - could be string or array
-        const hrefValue = node.properties?.href;
+        const hrefValue = node.properties?.href as unknown;
         let href: string | null = null;
         
         if (typeof hrefValue === 'string') {
@@ -90,12 +91,10 @@ export function rehypeNormalizeAnchors() {
           // CRITICAL: ALWAYS add wikilink class
           // Preserve existing className if present (from remark), then add wikilink
           let existingClasses: string[] = [];
-          if (node.properties.className) {
-            if (Array.isArray(node.properties.className)) {
-              existingClasses = node.properties.className.filter((c): c is string => typeof c === 'string');
-            } else if (typeof node.properties.className === 'string') {
-              existingClasses = node.properties.className.split(/\s+/).filter(Boolean);
-            }
+          if (Array.isArray(className)) {
+            existingClasses = className.filter((c): c is string => typeof c === 'string');
+          } else if (typeof className === 'string') {
+            existingClasses = className.split(/\s+/).filter(Boolean);
           }
           
           // Add wikilink if not already present
@@ -103,8 +102,8 @@ export function rehypeNormalizeAnchors() {
             existingClasses.push('wikilink');
           }
           
-          // Set as string (required for HTML)
-          node.properties.className = existingClasses.join(' ');
+          // Serialized as a space-separated class attribute
+          node.properties.className = existingClasses;
         }
       }
     });

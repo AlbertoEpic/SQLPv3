@@ -9,6 +9,9 @@
  * Si la API falla, el punto no existe o no hay días vigentes, la isla no aparece.
  */
 
+// Makes this file a module so its names don't clash with public/weather-island.js
+export {};
+
 interface Dia {
   fecha: string;
   tMax: number | null;

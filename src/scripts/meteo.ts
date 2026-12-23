@@ -123,8 +123,9 @@ async function cargarPuntos(zonaId: string) {
     const res = await fetch(`/api/meteo?zona=${encodeURIComponent(zonaId)}`);
     if (!res.ok) throw new Error(`Error ${res.status}`);
     
-    zonaActualData = await res.json();
-    const { puntos, aludes, actualizado, atribucion: attr } = zonaActualData;
+    const datos: ZonaPrevision = await res.json();
+    zonaActualData = datos;
+    const { puntos, aludes, actualizado, atribucion: attr } = datos;
     
     selectPunto.innerHTML = '<option value="">Selecciona un punto</option>';
     for (const p of puntos) {
@@ -160,7 +161,7 @@ async function cargarPuntos(zonaId: string) {
       avisoActualizacion.classList.add('hidden');
     }
     
-    mostrarAludes(aludes, zonaActualData.altaMontana);
+    mostrarAludes(aludes, datos.altaMontana);
     
   } catch (err) {
     mostrarError(`Error al cargar puntos: ${err instanceof Error ? err.message : 'Error desconocido'}`);

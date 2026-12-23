@@ -10,8 +10,8 @@
     "semantic_hash": ""
   },
   "astro.config.mjs": {
-    "mtime": 1798048274.561275,
-    "ast_hash": "e9f0f00a959811e2074498c1d09f774f",
+    "mtime": 1798052308.6455865,
+    "ast_hash": "5be3af73cc8d3a89e378a279c017cb61",
     "semantic_hash": ""
   },
   "cli/bin/create-astro-modular.mjs": {
@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1798048146.7881427,
-    "ast_hash": "774ed2ba204022db863a92e9b3218fdf",
+    "mtime": 1798051536.9319925,
+    "ast_hash": "eea9eed4ec122edcad1a2ad6e9b824cf",
     "semantic_hash": ""
   },
   "public/scripts/category-filtering.js": {
@@ -60,8 +60,8 @@
     "semantic_hash": ""
   },
   "scripts/generate-deployment-config.js": {
-    "mtime": 1798047263.9507601,
-    "ast_hash": "956f256aaa4de977b4dc75eb9006e1fe",
+    "mtime": 1798051513.8436756,
+    "ast_hash": "f055c9c4141ca04889ff2b6102cdd0d9",
     "semantic_hash": ""
   },
   "scripts/generate-graph-data.js": {
@@ -102,11 +102,6 @@
   "scripts/update.mjs": {
     "mtime": 1779290939.6941073,
     "ast_hash": "dd51a6b2c89176895e020aebea90d31f",
-    "semantic_hash": ""
-  },
-  "src/components/BaseTable.astro": {
-    "mtime": 1779290939.6951058,
-    "ast_hash": "d2fa76dc7dd4ea7a387b463c6743da7e",
     "semantic_hash": ""
   },
   "src/components/Button.astro": {
@@ -179,11 +174,6 @@
     "ast_hash": "6307b6cbe28c82c5443c2a57d6f7641b",
     "semantic_hash": ""
   },
-  "src/components/Instagram2.astro": {
-    "mtime": 1785186837.9439335,
-    "ast_hash": "48375e9474153962ae34d06bccc5eeb9",
-    "semantic_hash": ""
-  },
   "src/components/LeafletMap.astro": {
     "mtime": 1782926743.2575562,
     "ast_hash": "5a2b7aa063cb6fa66fd9384aa99e6067",
@@ -204,11 +194,6 @@
     "ast_hash": "274bf373ae73a50e9be1ad086b8ed3cb",
     "semantic_hash": ""
   },
-  "src/components/MermaidDiagram.astro": {
-    "mtime": 1779290939.7071068,
-    "ast_hash": "1c6d696df1f78773df5f077159137c6e",
-    "semantic_hash": ""
-  },
   "src/components/Pagination.astro": {
     "mtime": 1782895864.5884085,
     "ast_hash": "03f5e18c8567ae408720c16a6bf1fc07",
@@ -217,11 +202,6 @@
   "src/components/PostCard.astro": {
     "mtime": 1779290939.7081063,
     "ast_hash": "bafcb111cd6a05069f15064ee0b42287",
-    "semantic_hash": ""
-  },
-  "src/components/PostContent.astro": {
-    "mtime": 1796720527.2425911,
-    "ast_hash": "410852a0007457feed116b6b6ed91ed6",
     "semantic_hash": ""
   },
   "src/components/ProjectCard.astro": {
@@ -237,11 +217,6 @@
   "src/components/ScrollToTop.astro": {
     "mtime": 1779290939.7101102,
     "ast_hash": "3a50985871f6d05e76dfa187db80b13c",
-    "semantic_hash": ""
-  },
-  "src/components/SearchResults.astro": {
-    "mtime": 1779290939.7111068,
-    "ast_hash": "1540e122faf4d1ee3abb1dd9f2efe468",
     "semantic_hash": ""
   },
   "src/components/TableOfContents.astro": {
@@ -795,8 +770,8 @@
     "semantic_hash": ""
   },
   "src/pages/docs/[...slug].astro": {
-    "mtime": 1779290940.6712766,
-    "ast_hash": "d624bf53d95b1119aab9c9e8fc42f3c8",
+    "mtime": 1798051759.0877726,
+    "ast_hash": "a644df582ae5571a433653b30bd58913",
     "semantic_hash": ""
   },
   "src/pages/docs/index.astro": {
@@ -855,8 +830,8 @@
     "semantic_hash": ""
   },
   "src/pages/projects/[...slug].astro": {
-    "mtime": 1779290940.6772783,
-    "ast_hash": "04147e670ffaa1d4fb347cf64abddc9a",
+    "mtime": 1798051759.088773,
+    "ast_hash": "77341795adaaecec04fb9ef8cdd6a5e9",
     "semantic_hash": ""
   },
   "src/pages/projects/index.astro": {
@@ -875,8 +850,8 @@
     "semantic_hash": ""
   },
   "src/pages/sitemap.xml.ts": {
-    "mtime": 1779290940.6792843,
-    "ast_hash": "4d9fe7e449081e9c08afead4c7573529",
+    "mtime": 1798051513.8426752,
+    "ast_hash": "cf3eb495103673cc2e939799f5475e38",
     "semantic_hash": ""
   },
   "src/scripts/base-embeds-client.ts": {
@@ -965,8 +940,8 @@
     "semantic_hash": ""
   },
   "src/utils/rehype-normalize-anchors.ts": {
-    "mtime": 1779290940.6902814,
-    "ast_hash": "17b7e6699a71610bcacaec035956258f",
+    "mtime": 1798051759.0867736,
+    "ast_hash": "fadfe2e8dcdd933e67e0176b421a9b51",
     "semantic_hash": ""
   },
   "src/utils/remark-attachments-base.ts": {
@@ -1105,13 +1080,13 @@
     "semantic_hash": ""
   },
   ".github/workflows/deploy.yml": {
-    "mtime": 1798048146.790145,
-    "ast_hash": "d3493105c437792bf98449e90ed197ab",
+    "mtime": 1798051513.8446753,
+    "ast_hash": "9e2b559d996e01b9f952d3dcf0559123",
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1798048146.7911446,
-    "ast_hash": "4a3ac0e62a32dc5bcd4aac5f350851ae",
+    "mtime": 1798052215.0109653,
+    "ast_hash": "aa36a2a23ba094eba89f68b4958d14f7",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -6844,11 +6819,6 @@
     "ast_hash": "69843aa1cd93f2cf06771b0d1c8c7788",
     "semantic_hash": ""
   },
-  "src/components/NeuralGraphIsland.astro": {
-    "mtime": 1786400554.5535338,
-    "ast_hash": "377a02560e40b4dafef9781799c23da4",
-    "semantic_hash": ""
-  },
   "src/content/.obsidian/plugins/obsidian-emoji-toolbar/data.json": {
     "mtime": 1788166844.755,
     "ast_hash": "a8a65443bc1a951613be1a22d64fb830",
@@ -7005,8 +6975,8 @@
     "semantic_hash": ""
   },
   ".agent/sync-status.json": {
-    "mtime": 1796024968.9428968,
-    "ast_hash": "cc6df9cc6f49499777b9938385fa2737",
+    "mtime": 1798051544.4520035,
+    "ast_hash": "4d90a3a6ebc07b1d5c5bb732df0e3bb3",
     "semantic_hash": ""
   },
   ".agent/skills/obsidian-dev/SKILL.md": {
@@ -7525,12 +7495,12 @@
     "semantic_hash": ""
   },
   "public/gpx/index.json": {
-    "mtime": 1798048155.2903533,
+    "mtime": 1798052217.8802123,
     "ast_hash": "85de7f19dc488a91762288bd16fed11b",
     "semantic_hash": ""
   },
   "public/gpx/manual-links.json": {
-    "mtime": 1798048155.2903533,
+    "mtime": 1798052217.881214,
     "ast_hash": "3984cceeaee0add5e943786f30ac3963",
     "semantic_hash": ""
   },
@@ -7547,11 +7517,6 @@
   "public/gpx/categories.json": {
     "mtime": 1793877103.9748077,
     "ast_hash": "455705e96c244639a10b6adb6e67b5a9",
-    "semantic_hash": ""
-  },
-  "src/components/RouteMap.astro": {
-    "mtime": 1793818391.117939,
-    "ast_hash": "6af8f3f1dbea78e27e6f011e3325e552",
     "semantic_hash": ""
   },
   "public/banner-ntp-home.png": {
@@ -7664,19 +7629,9 @@
     "ast_hash": "62e1450a8cdb9fac9e9f435c6ecf3b9e",
     "semantic_hash": ""
   },
-  "src/components/LoadWeatherIsland.tsx": {
-    "mtime": 1796896178.8290806,
-    "ast_hash": "36ad8144310a565cc6e0a093c000d9fb",
-    "semantic_hash": ""
-  },
   "src/components/WeatherIsland.astro": {
     "mtime": 1796717954.0,
     "ast_hash": "75afd58ebb5a196a860c4924ffbcfabb",
-    "semantic_hash": ""
-  },
-  "src/components/WeatherIslandScript.astro": {
-    "mtime": 1796894790.5060065,
-    "ast_hash": "c87e18431b62c9c074f88db5263521e8",
     "semantic_hash": ""
   },
   "src/layouts/Base.astro": {
@@ -7690,13 +7645,13 @@
     "semantic_hash": ""
   },
   "src/scripts/meteo.ts": {
-    "mtime": 1796723130.4977689,
-    "ast_hash": "4a84c021616b575ea20c92196d300347",
+    "mtime": 1798051513.8416755,
+    "ast_hash": "d8e384de35fe559f992c912649bf4aba",
     "semantic_hash": ""
   },
   "src/scripts/weather-island.ts": {
-    "mtime": 1797010563.4190116,
-    "ast_hash": "0c49583c2a69c3983576f198f6b96ca5",
+    "mtime": 1798051513.8406746,
+    "ast_hash": "cb6b421dd4a67c96a7d4eed1f084f28a",
     "semantic_hash": ""
   },
   ".github/copilot-instructions.md": {
@@ -7752,11 +7707,6 @@
   "src/content/posts/attachments/tornillococo.jpg": {
     "mtime": 1796378130.3716996,
     "ast_hash": "f78a7abaefb575625b7861c1d1eab7f4",
-    "semantic_hash": ""
-  },
-  "paborrar/deploy/config.json": {
-    "mtime": 1797011746.8562524,
-    "ast_hash": "344f34fabacac96f970063e5577d0816",
     "semantic_hash": ""
   },
   "src/pages/_index-backup.astro": {

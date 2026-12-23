@@ -16,6 +16,10 @@ public/special/
 public/graph/
 public/instagram/
 
+# Local Wrangler state
+.wrangler/
+paborrar/
+
 # Environment variables
 .env
 .env.local

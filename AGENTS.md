@@ -341,7 +341,7 @@ Do not confuse these:
 
 - Controlled by `hideCoverImage` frontmatter field
 - Always `loading="eager"` + `fetchpriority="high"` when rendered
-- Rendered by `PostContent.astro` / layout components
+- Rendered by the layout components
 
 Project and doc cards always show their cover when available (independent of
 `showPostCardCoverImages`), controlled by their own `hideCoverImage` frontmatter.
@@ -584,6 +584,8 @@ Never pass whole collections to `define:vars`: they are inlined in every page. W
 `resolveWikilinkTargets()` to send only the links present in that page.
 The home Instagram feed is downloaded by `scripts/fetch-instagram.mjs` into `public/instagram/`
 (gitignored). Never read the token from `src/`: anything named `PUBLIC_*` can reach the browser.
+The only sitemap is `src/pages/sitemap.xml.ts`; add pages outside content collections there by hand.
+CI runs `astro check` before building, so type errors block the deployment.
 Legacy WordPress query redirects are handled in `src/middleware.ts`. The deployment
 config generator updates Wrangler's `compatibility_date` during builds, so preserve
 the configured date when making manual Wrangler changes.

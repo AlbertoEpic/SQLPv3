@@ -104,8 +104,14 @@ jobs:
           npm install -g pnpm@12.4.2
           pnpm install
     
+      - name: Type check
+        run: pnpm exec astro check
+
       - name: Build project
         run: pnpm run build
+
+      - name: Check that redirects are published
+        run: test -s dist/client/_redirects
   
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v3
