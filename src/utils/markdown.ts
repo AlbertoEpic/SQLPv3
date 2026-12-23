@@ -361,6 +361,15 @@ export function getAdjacentDocs<T extends { id: string; data: { category?: strin
   };
 }
 
+// Count how many posts use each tag (same normalization as extractTags)
+export function countTags(posts: Post[]): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const post of posts) {
+    for (const tag of extractTags([post])) counts.set(tag, (counts.get(tag) ?? 0) + 1);
+  }
+  return counts;
+}
+
 // Extract tags from posts
 export function extractTags(posts: Post[]): string[] {
   const tags = new Set<string>();

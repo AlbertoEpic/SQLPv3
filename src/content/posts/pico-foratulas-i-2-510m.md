@@ -10,7 +10,7 @@ category: Esquí de travesía
 tags:
   - skimo
   - valle_de_tena
-  - "#balneario_de_panticosa"
+  - "balneario_de_panticosa"
 ---
 El pasado domingo tuvo lugar una jornada de hermanamiento entre tribus blogeras. Se dieron cita en el Balneario de Panticosa representantes de [Sendero Lí­mite](http://senderolimite.blogspot.com/), [Las Focas Majaras](http://lasfocasmajaras.blogspot.com/), [Los Caracoles Majaras](http://caracolesmajaras.blogspot.com/) y [Soloquedalopeor](https://soloquedalopeor.com/). Cabe destacar que algunos de los presentes ocupan altos cargos en varias de esas tribus.
 

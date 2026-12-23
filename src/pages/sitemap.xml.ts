@@ -102,7 +102,7 @@ export const GET: APIRoute = async () => {
   }
 
   // Standalone pages that are not in a content collection
-  for (const path of ["ntp", "webcams"]) {
+  for (const path of ["ntp", "webcams", "posts/tag"]) {
     urls.push(`
       <url>
         <loc>${siteUrl}${path}/</loc>

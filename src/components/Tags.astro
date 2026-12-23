@@ -1,19 +1,32 @@
 ---
+import { getCollection } from 'astro:content';
 import { siteConfig } from '@/config';
+import { countTags, shouldShowPost } from '@/utils/markdown';
 import Icon from './Icon.astro';
 
 export interface Props {
   tags: string[];
   currentTag?: string;
   showCount?: boolean;
+  /** Most used tags to show; the rest are listed in /posts/tag/ */
+  limit?: number;
   variant?: 'default' | 'outline' | 'minimal';
 }
 
-const { tags, currentTag, showCount = false } = Astro.props;
+const { tags, currentTag, showCount = false, limit = 30 } = Astro.props;
 import { withBase } from '@/utils/base-url';
 
-// Sort tags alphabetically
-const sortedTags = [...tags].sort();
+const isDev = import.meta.env.DEV;
+const counts = countTags((await getCollection('posts')).filter((post) => shouldShowPost(post as any, isDev)) as any[]);
+const byName = (a: string, b: string) => a.localeCompare(b, 'es');
+
+// Keep the most used tags (plus the current one) and show them alphabetically
+const visibleTags = new Set(
+  [...tags].sort((a, b) => (counts.get(b) ?? 0) - (counts.get(a) ?? 0) || byName(a, b)).slice(0, limit)
+);
+if (currentTag && tags.includes(currentTag)) visibleTags.add(currentTag);
+const sortedTags = [...visibleTags].sort(byName);
+const hasMore = sortedTags.length < tags.length;
 ---
 
 {siteConfig.postOptions.tags && sortedTags.length > 0 && (
@@ -35,13 +48,19 @@ const sortedTags = [...tags].sort();
         >
           <span class="tag-text">{tag}</span>
           {showCount && (
-            <span class="tag-count">
-              {/* This would be populated by JavaScript or server-side logic */}
-            </span>
+            <span class="ml-1.5 text-xs opacity-70">{counts.get(tag) ?? 0}</span>
           )}
         </a>
       ))}
     </div>
+    {hasMore && (
+      <a
+        href={withBase('/posts/tag/')}
+        class="inline-block mt-4 text-sm font-medium text-highlight-600 dark:text-highlight-400 hover:underline"
+      >
+        Ver todos los tags ({tags.length})
+      </a>
+    )}
   </div>
 )}
 

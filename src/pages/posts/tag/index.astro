@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import { siteConfig } from '@/config';
+import { shouldShowPost, extractTags } from '@/utils/markdown';
+import { withBase } from '@/utils/base-url';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Tags from '@/components/Tags.astro';
+import Icon from '@/components/Icon.astro';
+
+const isDev = import.meta.env.DEV;
+const posts = (await getCollection('posts')).filter((post) => shouldShowPost(post as any, isDev));
+const tags = extractTags(posts as any[]);
+
+const seoData = {
+  title: `Todos los tags | ${siteConfig.title}`,
+  description: `Los ${tags.length} tags de ${siteConfig.title}, con el número de entradas de cada uno.`,
+  canonical: Astro.url.href,
+  ogType: 'website' as const,
+};
+---
+
+<BaseLayout seoData={seoData}>
+  <div class="py-8">
+    <div class="mx-auto px-4 sm:px-6 lg:px-8 mb-12" style={`max-width: ${siteConfig.layout.contentWidth}`}>
+      <header class="mb-8">
+        <h1 class="text-lg font-bold text-primary-900 dark:text-primary-50 mb-3">Todos los tags</h1>
+        <p class="text-base text-primary-600 dark:text-primary-300">{tags.length} tags, con el número de entradas de cada uno.</p>
+        <a
+          href={withBase('/posts')}
+          class="mt-4 inline-flex items-center text-sm text-primary-600 dark:text-primary-300 hover:text-primary-800 dark:hover:text-primary-200 transition-colors"
+        >
+          <Icon name="arrow-left" class="w-4 h-4 mr-1" />
+          Ver todas las entradas
+        </a>
+      </header>
+      <Tags tags={tags} limit={Infinity} showCount />
+    </div>
+  </div>
+</BaseLayout>
