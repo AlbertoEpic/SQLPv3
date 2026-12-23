@@ -1,16 +1,16 @@
-# Graph Report - SQLP  (2026-12-13)
+# Graph Report - SQLP  (2026-12-23)
 
 ## Corpus Check
-- 882 files · ~16,916,571 words
+- 887 files · ~18,627,653 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 13464 nodes · 28157 edges · 1046 communities (924 shown, 122 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 481 edges (avg confidence: 0.8)
+- 13563 nodes · 27591 edges · 1052 communities (932 shown, 120 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 490 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `fc396711`
+- Built from commit: `bfee9111`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -581,6 +581,12 @@
 - [[_COMMUNITY_Community 1040|Community 1040]]
 - [[_COMMUNITY_Community 1041|Community 1041]]
 - [[_COMMUNITY_Community 1042|Community 1042]]
+- [[_COMMUNITY_Community 1046|Community 1046]]
+- [[_COMMUNITY_Community 1047|Community 1047]]
+- [[_COMMUNITY_Community 1048|Community 1048]]
+- [[_COMMUNITY_Community 1049|Community 1049]]
+- [[_COMMUNITY_Community 1050|Community 1050]]
+- [[_COMMUNITY_Community 1051|Community 1051]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `_()` - 1109 edges
@@ -589,9 +595,9 @@
 4. `$()` - 304 edges
 5. `ids` - 171 edges
 6. `push()` - 152 edges
-7. `i` - 105 edges
-8. `v()` - 105 edges
-9. `error()` - 104 edges
+7. `v()` - 105 edges
+8. `error()` - 104 edges
+9. `i` - 102 edges
 10. `push()` - 100 edges
 
 ## Surprising Connections (you probably didn't know these)
@@ -603,13 +609,13 @@
   scripts/generate-graph-data.js → src/content/.obsidian/plugins/obsidian-git/main.js
 - `readContentFiles()` --calls--> `join()`  [INFERRED]
   scripts/generate-graph-data.js → src/content/.obsidian/plugins/obsidian-git/main.js
-- `normalizeCategories()` --calls--> `collect()`  [INFERRED]
-  scripts/generate-graph-data.js → src/content/.obsidian/plugins/nested-properties/main.js
+- `generateGraphData()` --calls--> `join()`  [INFERRED]
+  scripts/generate-graph-data.js → src/content/.obsidian/plugins/obsidian-git/main.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (1046 total, 122 thin omitted)
+## Communities (1052 total, 120 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.00
@@ -617,91 +623,91 @@ Nodes (496): activeLineBackgroundColorDark, activeLineBackgroundColorLight, acti
 
 ### Community 1 - "Community 1"
 Cohesion: 0.01
-Nodes (190): activateCodeMirrorExtensions(), activateFeature(), activateLineAuthoring(), addTask(), advance(), Ao(), aq(), attributeChangedCallback() (+182 more)
+Nodes (195): activateCodeMirrorExtensions(), activateFeature(), activateLineAuthoring(), addTask(), attributeChangedCallback(), bD(), BE(), beforeSaveSettings() (+187 more)
 
 ### Community 2 - "Community 2"
 Cohesion: 0.01
-Nodes (181): dir(), "src/lib/errors/git-response-error.ts"(), "src/lib/errors/task-configuration-error.ts"(), "src/lib/runners/tasks-pending-queue.ts"(), _(), a4(), ab(), addFields() (+173 more)
+Nodes (177): _(), a4(), ab(), addFields(), addRibbonButton(), any(), AP(), attributeChangedCallback() (+169 more)
 
 ### Community 3 - "Community 3"
 Cohesion: 0.01
-Nodes (82): _(), aa(), addCheckbox(), addCodeHighlighter(), addComponentClass(), addDate(), addDateTime(), addEmail() (+74 more)
+Nodes (86): _(), aa(), addCheckbox(), addCodeHighlighter(), addComponentClass(), addDate(), addDateTime(), addEmail() (+78 more)
 
 ### Community 4 - "Community 4"
 Cohesion: 0.03
-Nodes (176): _h(), LP(), Nn(), TU(), vg(), _8(), A8(), _adoptNodes() (+168 more)
+Nodes (181): _h(), _8(), A8(), adoptAttributes(), _adoptNodes(), am(), appendChild(), _appendElement() (+173 more)
 
 ### Community 5 - "Community 5"
 Cohesion: 0.01
-Nodes (150): $331b4160623139bf$export$2e2bcd8739ae039, $7adb23b0109cc36a$export$75fe5f91d452f94b(), $7adb23b0109cc36a$export$88c9ddb45cea7241(), $7adb23b0109cc36a$var$fetchCache, $89bd6bb200cc8fef$var$Performance, $b22cfd0a55410b4f$var$DEFAULTS, batchedEventUpdates(), batchedUpdates() (+142 more)
+Nodes (156): $331b4160623139bf$export$2e2bcd8739ae039, $7adb23b0109cc36a$export$75fe5f91d452f94b(), $7adb23b0109cc36a$export$88c9ddb45cea7241(), $7adb23b0109cc36a$var$fetchCache, $89bd6bb200cc8fef$var$Performance, areHookInputsEqual(), $b22cfd0a55410b4f$var$DEFAULTS, $c84d045dcc34faf5$var$CACHE (+148 more)
 
 ### Community 6 - "Community 6"
 Cohesion: 0.03
-Nodes (183): ad(), od(), sd(), _6(), a6(), aA(), acquire(), _addEntry() (+175 more)
+Nodes (186): ad(), od(), sd(), _6(), a5(), a6(), A8(), aA() (+178 more)
 
 ### Community 7 - "Community 7"
 Cohesion: 0.05
-Nodes (123): "src/lib/parsers/parse-branch.ts"(), "src/lib/tasks/remote.ts"(), _addGap(), advance(), _advanceBy(), _appendCharToCurrentCharacterToken(), _callState(), _consume() (+115 more)
+Nodes (124): "src/lib/parsers/parse-branch.ts"(), "src/lib/tasks/remote.ts"(), _addGap(), advance(), _advanceBy(), _appendCharToCurrentCharacterToken(), _callState(), _consume() (+116 more)
 
 ### Community 8 - "Community 8"
 Cohesion: 0.03
-Nodes (71): addElement(), addLinkSpans(), addNote(), addResetButton(), addValue(), addWhitelistedFolder(), applyTemplate(), buildYamlConfig() (+63 more)
+Nodes (60): addElement(), addLinkSpans(), addNote(), addResetButton(), addValue(), applyTemplate(), buildYamlConfig(), constructor() (+52 more)
 
 ### Community 9 - "Community 9"
 Cohesion: 0.03
-Nodes (105): eq(), O0(), Aa(), add(), addAll(), addDocument(), addDocumentId(), addEmbed() (+97 more)
+Nodes (95): Aa(), add(), addAll(), addDocument(), addDocumentId(), addEmbed(), addEmbedsForNote(), addFieldLength() (+87 more)
 
 ### Community 10 - "Community 10"
 Cohesion: 0.07
-Nodes (92): addAskPassScriptToExclude(), askpass(), branchInfo(), canPush(), checkAuthorInfo(), checkout(), checkRequirements(), clone() (+84 more)
+Nodes (94): addAskPassScriptToExclude(), askpass(), branchInfo(), canPush(), checkAuthorInfo(), checkout(), checkRequirements(), clone() (+86 more)
 
 ### Community 11 - "Community 11"
 Cohesion: 0.03
-Nodes (63): ae, ai(), at(), b(), ce(), cn(), co(), d() (+55 more)
+Nodes (64): ae, ai(), at(), b(), ce(), cn(), co(), ct() (+56 more)
 
 ### Community 12 - "Community 12"
 Cohesion: 0.05
-Nodes (80): _W(), x_(), a(), a3(), ac(), at(), bC(), bf() (+72 more)
+Nodes (81): TU(), x_(), a(), a3(), ac(), an(), at(), bC() (+73 more)
 
 ### Community 13 - "Community 13"
 Cohesion: 0.04
-Nodes (65): addStyles(), applyPreset(), atDocument(), autoDetectDateProperty(), backupObsidianFolder(), blockString(), canGoNext(), canGoPrevious() (+57 more)
+Nodes (64): addStyles(), applyPreset(), atDocument(), autoDetectDateProperty(), backupObsidianFolder(), canGoBack(), canGoNext(), canGoPrevious() (+56 more)
 
 ### Community 14 - "Community 14"
 Cohesion: 0.06
-Nodes (38): @/config, @/content/favicon.png, @/styles/global.css, @/components/CategoryFilter.astro, @/components/CommandPalette.astro, @/components/Footer.astro, @/components/GiscusComments.astro, @/components/Header.astro (+30 more)
+Nodes (46): @/config, @/styles/global.css, @/types, @/utils/categories, @/utils/graph-theme-colors, @/utils/seo, @/components/CategoryFilter.astro, @/components/CommandPalette.astro (+38 more)
 
 ### Community 15 - "Community 15"
 Cohesion: 0.05
-Nodes (52): $(), Ae(), asyncCatch(), catch(), _chain(), clone(), connect(), create() (+44 more)
+Nodes (58): $(), addChild(), an(), Ar(), be(), catch(), catchUp(), close() (+50 more)
 
 ### Community 16 - "Community 16"
 Cohesion: 0.07
-Nodes (46): addTypeSubmenu(), applyDelete(), applyRename(), bo(), cg(), collectPathsWithCounts(), deleteNestedPropertyAcrossVault(), df() (+38 more)
+Nodes (38): abortSignalAny(), abortSignalNever(), abortSignalTimeout(), addToQueueAndWait(), applyDelete(), applyRename(), collectPathsWithCounts(), deleteNestedPropertyAcrossVault() (+30 more)
 
 ### Community 17 - "Community 17"
 Cohesion: 0.04
-Nodes (82): addAllAsync(), addEventListener(), addFromPaths(), addToHistory(), adoptAttributes(), AL(), ao(), Ar() (+74 more)
+Nodes (80): u_(), addAllAsync(), addEventListener(), addFromPaths(), addToHistory(), AL(), ao(), Ar() (+72 more)
 
 ### Community 18 - "Community 18"
-Cohesion: 0.04
-Nodes (113): ae(), Ah(), ap(), array(), bc(), Be(), Ch(), clear() (+105 more)
+Cohesion: 0.05
+Nodes (78): ae(), Ah(), array(), bc(), Be(), Ch(), collectAttachmentsForCachedNote(), consoleDebug() (+70 more)
 
 ### Community 19 - "Community 19"
-Cohesion: 0.05
-Nodes (12): ca, ee, h(), Ie(), ke(), l(), la(), pe() (+4 more)
+Cohesion: 0.04
+Nodes (11): ca, ee, h(), Ie(), ke(), l(), la(), re() (+3 more)
 
 ### Community 20 - "Community 20"
 Cohesion: 0.01
-Nodes (144): requirePatched(), addCheckbox(), addCodeHighlighter(), addComponentClass(), addDate(), addDateTime(), addEmail(), addFile() (+136 more)
+Nodes (142): requirePatched(), addCheckbox(), addCodeHighlighter(), addComponentClass(), addDate(), addDateTime(), addEmail(), addFile() (+134 more)
 
 ### Community 21 - "Community 21"
 Cohesion: 0.04
 Nodes (17): a(), be(), bn, Bo, fi(), fn, gi(), ji() (+9 more)
 
 ### Community 22 - "Community 22"
-Cohesion: 0.03
-Nodes (105): extractFromKey(), A2(), addNode(), _appendCommentNode(), b8(), blockquote(), blockTokens(), checkbox() (+97 more)
+Cohesion: 0.05
+Nodes (68): addNode(), _appendCommentNode(), checkbox(), cleanup(), closeCurrentTag(), createCommentNode(), E8(), emitOpenTag() (+60 more)
 
 ### Community 24 - "Community 24"
 Cohesion: 0.03
@@ -709,23 +715,23 @@ Nodes (62): addPropertyButton, autoRevealButton, bookmarkedButton, collapseAllBu
 
 ### Community 25 - "Community 25"
 Cohesion: 0.06
-Nodes (66): AB(), activate(), addEventListener(), ae(), aF(), apply(), at(), b() (+58 more)
+Nodes (67): AB(), addEventListener(), ae(), aF(), Ao(), at(), b(), bb() (+59 more)
 
 ### Community 26 - "Community 26"
 Cohesion: 0.04
 Nodes (15): constructor(), getCanonicalNameFromId(), getDefaultIcon(), getPropertyType(), getSettingDefinitions(), init(), isDynamicStateClass(), mobilePositionOptions() (+7 more)
 
 ### Community 27 - "Community 27"
-Cohesion: 0.04
-Nodes (85): _a(), ag(), am(), bb(), bd(), bg(), Bi(), bm() (+77 more)
+Cohesion: 0.05
+Nodes (58): bb(), bd(), Bi(), $c(), cb(), cd(), db(), dc() (+50 more)
 
 ### Community 28 - "Community 28"
-Cohesion: 0.09
-Nodes (62): a3(), o3(), _0(), As(), Br(), _c(), c3(), Cf() (+54 more)
+Cohesion: 0.07
+Nodes (74): _0(), a0(), As(), bi(), Br(), _c(), c3(), Cf() (+66 more)
 
 ### Community 29 - "Community 29"
-Cohesion: 0.06
-Nodes (53): ag(), be(), Bh(), captureError(), clone(), cloneInstance(), create(), createKeySuggestionSource() (+45 more)
+Cohesion: 0.07
+Nodes (43): onValueChange(), addTypeSubmenu(), blurActiveElement(), changeType(), convertToDate(), convertToMixedList(), convertToNumber(), convertToObject() (+35 more)
 
 ### Community 30 - "Community 30"
 Cohesion: 0.04
@@ -733,35 +739,35 @@ Nodes (15): addPropertyCheckbox(), applyNestedPathFix(), cleanupStaleViews(), co
 
 ### Community 31 - "Community 31"
 Cohesion: 0.07
-Nodes (66): addCSSClassToFileExplorerEl(), addExcludedFolder(), adjustFolderPathForStorage(), buildFullPath(), createFolderNote(), deleteFolderNote(), detachFolderNote(), extractFolderName() (+58 more)
+Nodes (68): addCSSClassToFileExplorerEl(), adjustFolderPathForStorage(), buildFullPath(), createFolderNote(), createNoteAndMark(), deleteFolderNote(), detachFolderNote(), extractFolderName() (+60 more)
 
 ### Community 32 - "Community 32"
-Cohesion: 0.04
-Nodes (100): attemptContinuousHydration$1(), attemptHydrationAtCurrentPriority$1(), attemptUserBlockingHydration$1(), batchedEventUpdates$1(), batchedUpdates$1(), cancelCallback(), captureCommitPhaseError(), captureCommitPhaseErrorOnRoot() (+92 more)
+Cohesion: 0.05
+Nodes (76): attemptContinuousHydration$1(), attemptHydrationAtCurrentPriority$1(), attemptUserBlockingHydration$1(), batchedEventUpdates$1(), batchedUpdates$1(), captureCommitPhaseError(), captureCommitPhaseErrorOnRoot(), checkForNestedUpdates() (+68 more)
 
 ### Community 33 - "Community 33"
 Cohesion: 0.04
 Nodes (117): adoptClassInstance(), applyDerivedStateFromProps(), bailoutHooks(), bailoutOnAlreadyFinishedWork(), beginWork(), cacheContext(), calculateChangedBits(), callComponentWillMount() (+109 more)
 
 ### Community 34 - "Community 34"
-Cohesion: 0.04
-Nodes (100): ac(), addChild(), addCommand(), addUniversalChild(), appendCloseButton(), appendEagerLoadStep(), appendSequentialLoadStep(), appendToCurrentNotice() (+92 more)
+Cohesion: 0.06
+Nodes (54): addChild(), addCommand(), addUniversalChild(), attachChangelogNotice(), broadcastLoaded(), buildCommand(), collect(), createTranslationsMap() (+46 more)
 
 ### Community 35 - "Community 35"
 Cohesion: 0.01
 Nodes (329): paths, /2008/09/17/globerautores/, /2008/09/17/soloquedalopeor-pide-tu-colaboracion/, /2008/09/24/inaugurando-desde-lituania/, /2008/10/03/pedals-doccitania/, /2008/10/05/btt-panticosa-sabocos/, /2008/10/08/el-gigante-dormido/, /2008/10/09/campeonato-de-europa-de-orientacion-en-bici-2008/ (+321 more)
 
 ### Community 37 - "Community 37"
-Cohesion: 0.05
-Nodes (56): addComponentSafe(), deprecate(), dir(), e(), extendTranslation(), fail(), formatLanguageCode(), forward() (+48 more)
+Cohesion: 0.06
+Nodes (52): deprecate(), dir(), error(), extendTranslation(), fb(), formatLanguageCode(), forward(), getBestMatchFromCodes() (+44 more)
 
 ### Community 38 - "Community 38"
-Cohesion: 0.05
-Nodes (63): attachSuspenseRetryListeners(), clearCaughtError(), commitBeforeMutationEffects(), commitHookEffectListMount(), commitLayoutEffects(), commitLifeCycles(), commitMount(), commitNestedUnmounts() (+55 more)
+Cohesion: 0.04
+Nodes (88): attachSuspenseRetryListeners(), cancelCallback(), clearCaughtError(), clearContainer(), commitBeforeMutationEffects(), commitHookEffectListMount(), commitLayoutEffects(), commitLifeCycles() (+80 more)
 
 ### Community 39 - "Community 39"
-Cohesion: 0.09
-Nodes (31): accumulateOrCreateContinuousQueuedReplayableEvent(), assertIsMounted(), attemptExplicitHydrationTarget(), attemptReplayContinuousQueuedEvent(), attemptReplayContinuousQueuedEventInMap(), attemptToDispatchEvent(), clearIfContinuousEvent(), createQueuedReplayableEvent() (+23 more)
+Cohesion: 0.06
+Nodes (42): accumulateOrCreateContinuousQueuedReplayableEvent(), assertIsMounted(), attemptExplicitHydrationTarget(), attemptReplayContinuousQueuedEvent(), attemptReplayContinuousQueuedEventInMap(), attemptToDispatchEvent(), batchedEventUpdates(), batchedUpdates() (+34 more)
 
 ### Community 40 - "Community 40"
 Cohesion: 0.08
@@ -769,15 +775,15 @@ Nodes (38): ae(), Ce(), createDefaultEditorState(), de(), display(), E(), Ee(), 
 
 ### Community 42 - "Community 42"
 Cohesion: 0.04
-Nodes (76): addEventBubbleListener(), addEventBubbleListenerWithPassiveFlag(), addEventCaptureListener(), addEventCaptureListenerWithPassiveFlag(), addTrappedEventListener(), assertValidProps(), $c4d155af13ad4d4b$var$search(), createDangerousStringForStyles() (+68 more)
+Nodes (74): addEventBubbleListener(), addEventBubbleListenerWithPassiveFlag(), addEventCaptureListener(), addEventCaptureListenerWithPassiveFlag(), addTrappedEventListener(), assertValidProps(), detachTracker(), diffHydratedProperties() (+66 more)
 
 ### Community 43 - "Community 43"
 Cohesion: 0.06
 Nodes (41): addSubtreeSuspenseContext(), cloneChildFibers(), createFiberFromElement(), createFiberFromFragment(), createFiberFromLegacyHidden(), createFiberFromOffscreen(), createFiberFromProfiler(), createFiberFromSuspense() (+33 more)
 
 ### Community 44 - "Community 44"
-Cohesion: 0.05
-Nodes (42): 3guegas, 7cascadasliri, amanecer-en-el-pico-de-las-tres-güegas-2303m-emtb, aspe-2645m-skimo-por-la-cara-sur, aspe-skimo, barranco-de-las-12-cascadas-de-liri-2, barranco-del-formiga, barranco-forcos (+34 more)
+Cohesion: 0.04
+Nodes (46): 3guegas, 7cascadasliri, amanecer-en-el-pico-de-las-tres-güegas-2303m-emtb, aspe-2645m-skimo-por-la-cara-sur, aspe-skimo, barranco-de-las-12-cascadas-de-liri-2, barranco-del-formiga, barranco-forcos (+38 more)
 
 ### Community 45 - "Community 45"
 Cohesion: 0.04
@@ -792,36 +798,36 @@ Cohesion: 0.05
 Nodes (17): calculateHitRate(), clear(), clearAll(), clearAllCache(), clearAllCache2(), clearCache(), constructor(), destroy() (+9 more)
 
 ### Community 48 - "Community 48"
-Cohesion: 0.15
-Nodes (8): GET(), listAllFiles(), normalizeText(), tokenSet(), astroCacheDir, __dirname, projectRoot, viteCacheDir
+Cohesion: 0.05
+Nodes (40): GET(), listAllFiles(), normalizeText(), tokenSet(), categoriesPath, gpxDirectory, gpxIndex, indexPath (+32 more)
 
 ### Community 49 - "Community 49"
-Cohesion: 0.11
-Nodes (27): $1(), ai(), F1(), Gv(), I1(), Ic(), iL(), jB() (+19 more)
+Cohesion: 0.06
+Nodes (48): $1(), ai(), aq(), create(), DP(), F1(), gG(), I1() (+40 more)
 
 ### Community 50 - "Community 50"
 Cohesion: 0.06
-Nodes (11): formatIconName(), hasRequiredPeriodicity(), hasRequiredPlugin(), isSettingsModalOpen(), onunload(), pathsEqual(), shouldSkipStartupLogic(), trimFileExtension() (+3 more)
+Nodes (16): canSetActiveFileAsHomeBase(), formatIconName(), hasRequiredPeriodicity(), hasRequiredPlugin(), isSupportedExtension(), loadSettings(), migrateLegacySettings(), onload() (+8 more)
 
 ### Community 51 - "Community 51"
 Cohesion: 0.11
 Nodes (43): applyStyles(), areValidElements(), debounce(), detectOverflow(), effect(), effect3(), expandToHashMap(), getBoundingClientRect() (+35 more)
 
 ### Community 52 - "Community 52"
-Cohesion: 0.09
-Nodes (36): addIn(), asyncThrow(), bind(), Bn(), delete(), deleteIn(), detached(), Dn() (+28 more)
+Cohesion: 0.10
+Nodes (39): add(), addIn(), asyncThrow(), becomeConstant(), canonical(), createAlias(), delete(), deleteIn() (+31 more)
 
 ### Community 53 - "Community 53"
-Cohesion: 0.09
-Nodes (38): num(), remarkFolderImages(), remarkImageCaptions(), remarkInternalLinks(), remarkStandardLinks(), remarkWikilinks(), addCommentBefore(), anchorIsValid() (+30 more)
+Cohesion: 0.14
+Nodes (26): num(), addCommentBefore(), addPairToJSMap(), anchorIsValid(), clone(), createSettingsSnapshot(), createStringifyContext(), getTagObject() (+18 more)
 
 ### Community 54 - "Community 54"
 Cohesion: 0.08
-Nodes (48): applyConfiguration(), applyConfigurationInternal(), applySettings(), buildFinalSettings(), canGoBack(), checkPluginConfiguration(), configureObsidianGit(), createApi() (+40 more)
+Nodes (46): applyConfiguration(), applyConfigurationInternal(), applySettings(), buildFinalSettings(), configureObsidianGit(), createApi(), createOrUpdateBaseFile(), disablePlugin() (+38 more)
 
 ### Community 55 - "Community 55"
-Cohesion: 0.07
-Nodes (48): $1a9a8ef576b7773d$var$x(), advanceTimers(), commitUpdate(), completeWork(), createInstance(), createTextInstance(), cutOffTailIfNeeded(), didNotMatchHydratedContainerTextInstance() (+40 more)
+Cohesion: 0.06
+Nodes (51): $1a9a8ef576b7773d$var$x(), advanceTimers(), commitMount(), commitUpdate(), completeWork(), createInstance(), createTextInstance(), cutOffTailIfNeeded() (+43 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.05
@@ -833,7 +839,11 @@ Nodes (22): addKeyboardNavigation(), buildFileCache(), constructor(), createFile
 
 ### Community 58 - "Community 58"
 Cohesion: 0.06
-Nodes (29): buildTemplateVariables(), constructor(), display(), escapeRegExp(), findExternalImages(), formatDate(), formatTime(), generateNameWithSuffix() (+21 more)
+Nodes (26): constructor(), display(), escapeRegExp(), findExternalImages(), getCurrentDevice(), getNestedProperty(), getPropertyValue(), getSettingDefinitions() (+18 more)
+
+### Community 59 - "Community 59"
+Cohesion: 0.10
+Nodes (4): an, nn, pe(), sn
 
 ### Community 60 - "Community 60"
 Cohesion: 0.05
@@ -852,28 +862,28 @@ Cohesion: 0.05
 Nodes (25): constructor(), destroy(), display(), escapeDoubleQuotes(), getCommandName(), getContentHash(), getDefaultTerminalApp(), getIconName() (+17 more)
 
 ### Community 65 - "Community 65"
-Cohesion: 0.11
-Nodes (37): add(), addChild(), bi(), C(), createAlias(), cs(), ee(), has() (+29 more)
+Cohesion: 0.12
+Nodes (31): bi(), C(), createNode(), createPair(), cs(), ee(), ge(), hasAllNullValues() (+23 more)
 
 ### Community 66 - "Community 66"
-Cohesion: 0.04
-Nodes (60): addFileToGitignore(), addLineAuthorInfoSettings(), append(), blame(), bO(), bShouldBeEditable(), bv(), castInput() (+52 more)
+Cohesion: 0.10
+Nodes (28): addToNumericResult(), createDocumentFragment(), D(), done(), emitNamedEntityData(), emitNotTerminatedNamedEntity(), emitNumericEntity(), end() (+20 more)
 
 ### Community 67 - "Community 67"
-Cohesion: 0.06
-Nodes (55): @/config/dev, @/utils/gpx-parser, @/utils/status, @/components/DocumentationCard.astro, @/components/ImageWrapper.astro, @/components/PostCard.astro, { excerpt, wordCount }, image (+47 more)
+Cohesion: 0.07
+Nodes (46): @/config/dev, @/utils/gpx-parser, @/utils/status, @/components/DocumentationCard.astro, @/components/GiscusComments.astro, @/components/ImageWrapper.astro, @/components/LeafletMap.astro, @/components/PostCard.astro (+38 more)
 
 ### Community 68 - "Community 68"
-Cohesion: 0.08
-Nodes (32): an(), attributeChangedCallback(), bD(), bm(), cL(), connectedCallback(), createTextNode(), d4() (+24 more)
+Cohesion: 0.33
+Nodes (7): createTextNode(), d4(), insertBefore(), insertText(), insertTextBefore(), isTextNode(), O4()
 
 ### Community 69 - "Community 69"
 Cohesion: 0.05
 Nodes (36): authorInHistoryView, autoBackupAfterFileChange, autoCommitMessage, autoCommitOnlyStaged, autoPullInterval, autoPullOnBoot, autoPushInterval, autoSaveInterval (+28 more)
 
 ### Community 70 - "Community 70"
-Cohesion: 0.05
-Nodes (61): autoDetectDescriptionProperty(), autoDetectDraftProperty(), autoDetectImageProperty(), autoDetectTagsProperty(), autoDetectTitleProperty(), checkGitIntegration(), configureAstroComposer(), configureGitIgnore() (+53 more)
+Cohesion: 0.08
+Nodes (33): "node_modules/ms/index.js"(), autoDetectDescriptionProperty(), autoDetectDraftProperty(), autoDetectImageProperty(), autoDetectTagsProperty(), autoDetectTitleProperty(), detectConfiguredPlatform(), display() (+25 more)
 
 ### Community 71 - "Community 71"
 Cohesion: 0.06
@@ -884,20 +894,20 @@ Cohesion: 0.06
 Nodes (35): app:go-back, app:go-forward, app:open-help, app:reload, app:toggle-left-sidebar, app:toggle-ribbon, app:toggle-right-sidebar, astro-composer:open-project-terminal (+27 more)
 
 ### Community 73 - "Community 73"
-Cohesion: 0.11
-Nodes (39): add(), addIn(), addMergeToJSMap(), addPairToJSMap(), anchorNames(), applyReviver(), asItemIndex(), assertCollection() (+31 more)
+Cohesion: 0.12
+Nodes (36): remarkFolderImages(), remarkImageCaptions(), add(), addIn(), anchorNames(), applyReviver(), asItemIndex(), assertCollection() (+28 more)
 
 ### Community 74 - "Community 74"
-Cohesion: 0.05
-Nodes (74): abortSignal(), addCached(), cloneSettings(), cloneState(), collect(), consoleDebug(), copyRecoveryCopyText(), copyReport() (+66 more)
+Cohesion: 0.04
+Nodes (78): addValueMatches(), assertNonNullable(), canTransform(), checkIsPromiseLike(), cloneSettings(), cloneState(), close(), collectEntriesInto() (+70 more)
 
 ### Community 75 - "Community 75"
-Cohesion: 0.09
-Nodes (39): @/types, @/utils/base-url, @/utils/images, @/utils/seo, ./Button.astro, sizeClasses, variantClasses, @/components/HomeGraph.astro (+31 more)
+Cohesion: 0.05
+Nodes (61): @/content/especialAneto.jpg, @/content/favicon.png, @/content/logoMiniPlanetas.png, @/content/pano360 favicon-1-180x180.png, @/utils/base-url, @/utils/images, @/utils/instagram, @/utils/markdown (+53 more)
 
 ### Community 76 - "Community 76"
 Cohesion: 0.05
-Nodes (54): b8(), changeToNewFilepath(), ck(), constructor(), create(), demux(), destroy(), dispatch() (+46 more)
+Nodes (52): addLineAuthorInfoSettings(), blame(), bShouldBeEditable(), changeToNewFilepath(), computeLineAuthorInfo(), computeSigns(), createMergeView(), dispatch() (+44 more)
 
 ### Community 77 - "Community 77"
 Cohesion: 0.11
@@ -912,8 +922,8 @@ Cohesion: 0.06
 Nodes (33): imageManager, appendReferral, attachmentLocation, autoConvertRemoteImages, autoRename, convertOnNoteOpen, convertOnNoteSave, customAttachmentPath (+25 more)
 
 ### Community 80 - "Community 80"
-Cohesion: 0.07
-Nodes (29): @/components/Lightbox.astro, @/layouts/PageLayout.astro, seoData, structuredData, toc, ImageInfo, OpenGraphImage, Page (+21 more)
+Cohesion: 0.08
+Nodes (29): CommandPaletteItem, Docs, DocsData, Heading, ImageInfo, LinkedMention, NavigationItem, OpenGraphImage (+21 more)
 
 ### Community 81 - "Community 81"
 Cohesion: 0.06
@@ -921,7 +931,7 @@ Nodes (31): appIcons, biggerIcons, biggerSearchResults, bookmarkIcons, clickable
 
 ### Community 82 - "Community 82"
 Cohesion: 0.12
-Nodes (40): checkRuling(), constructor(), getAppItem(), getBookmarkItems(), getFileItem(), getRibbonItems(), getTabItems(), getTagItems() (+32 more)
+Nodes (39): constructor(), defineRibbonItem(), getAppItem(), getBookmarkItems(), getRibbonItem(), getRibbonItems(), getTabItems(), getTagItems() (+31 more)
 
 ### Community 83 - "Community 83"
 Cohesion: 0.06
@@ -944,32 +954,32 @@ Cohesion: 0.10
 Nodes (30): compose(), composeAlias(), composeCollection(), composeDoc(), composeEmptyNode(), composeNode(), composeScalar(), containsNewline() (+22 more)
 
 ### Community 88 - "Community 88"
-Cohesion: 0.11
-Nodes (17): @/content/especialAneto.jpg, @/content/logoMiniPlanetas.png, @/content/pano360 favicon-1-180x180.png, @/utils/pano360, categorizedPosts, defaultOgImageSrc, latestPostImage, miniFetchHeaders (+9 more)
+Cohesion: 0.53
+Nodes (5): decodeXmlEntities(), FALLBACK_PANO360, getLatestPano360(), getPano360ImageUrl(), parseLatestPano360()
 
 ### Community 90 - "Community 90"
 Cohesion: 0.06
 Nodes (30): autoScroll, commandOnOpen, gitSyncTimeout, hideHomeTabHeader, hideReleaseNotes, homeBaseType, homeBaseValue, manualOpenMode (+22 more)
 
 ### Community 91 - "Community 91"
-Cohesion: 0.06
-Nodes (66): a(), abortSignalComponent(), addNamespaces(), addResource(), addResourceBundle(), addResources(), asyncErrorHandlerComponent(), changeLanguage() (+58 more)
+Cohesion: 0.12
+Nodes (30): abortSignalComponent(), asyncErrorHandlerComponent(), commandHandlerComponent(), consoleDebugComponent(), ensureNonNullable(), formatOperationId(), getFile(), getMandatoryNamedGroup() (+22 more)
 
 ### Community 92 - "Community 92"
-Cohesion: 0.05
-Nodes (55): ac(), addMultipleText(), afterLoad(), bind(), clone(), cloneInstance(), constructor(), contains() (+47 more)
+Cohesion: 0.07
+Nodes (41): ac(), addMultipleText(), afterLoad(), bind(), clone(), cloneInstance(), createSettingsManager(), createSettingsTab() (+33 more)
 
 ### Community 93 - "Community 93"
 Cohesion: 0.01
 Nodes (171): ids, 10477, 105610, 105668, 105802, 105830, 105865, 106039 (+163 more)
 
 ### Community 94 - "Community 94"
-Cohesion: 0.09
-Nodes (37): ao(), As(), ce(), co(), Di(), e(), Fi(), ho() (+29 more)
+Cohesion: 0.06
+Nodes (52): addButton(), addCancelButton(), Ae(), ao(), As(), atDocument(), ce(), ci() (+44 more)
 
 ### Community 95 - "Community 95"
-Cohesion: 0.05
-Nodes (70): A0(), acquireLock(), allocateOperationId(), assertCanCommitLargeFiles(), _c(), canExecute(), checkActive(), cn() (+62 more)
+Cohesion: 0.06
+Nodes (43): addSpaceAfterKeyColons(), buildBugReportIssueFormLink(), buildOperationCommitMessage(), canExecute(), checkActive(), checkCallback(), escapeRegExp(), execute() (+35 more)
 
 ### Community 96 - "Community 96"
 Cohesion: 0.09
@@ -984,12 +994,12 @@ Cohesion: 0.11
 Nodes (22): bloqueAludes(), cargar(), cargarZona(), connectedCallback(), enlazar(), etiquetaDia(), plantilla(), Aludes (+14 more)
 
 ### Community 99 - "Community 99"
-Cohesion: 0.12
-Nodes (21): AH(), As(), CH(), EH(), Es(), Fe(), FH(), Gt() (+13 more)
+Cohesion: 0.13
+Nodes (23): AH(), As(), CH(), EH(), Es(), Fe(), FH(), ga() (+15 more)
 
 ### Community 100 - "Community 100"
 Cohesion: 0.06
-Nodes (40): all(), any(), ci(), closeAndSave(), compareDates(), compareDatetimes(), compareMonthdays(), compareMonths() (+32 more)
+Nodes (49): appendCondition(), ci(), closeAndSave(), colorFilter(), confirmFocus(), definePropertyItem(), defineRule(), defineTagItem() (+41 more)
 
 ### Community 101 - "Community 101"
 Cohesion: 0.07
@@ -1008,8 +1018,8 @@ Cohesion: 0.07
 Nodes (26): Command Palette, Command Palette, Comments System, Configuration, Content Structure, Core Settings, Custom Themes, Customization (+18 more)
 
 ### Community 105 - "Community 105"
-Cohesion: 0.09
-Nodes (5): SKIP, rehypeNormalizeAnchors(), BaseBlockConfig, remarkObsidianComments(), remarkObsidianEmbeds()
+Cohesion: 0.05
+Nodes (15): SKIP, rehypeNormalizeAnchors(), BaseBlockConfig, CalloutMapping, calloutMappings, iconPaths, remarkObsidianComments(), AUDIO_EXTENSIONS (+7 more)
 
 ### Community 106 - "Community 106"
 Cohesion: 0.11
@@ -1028,20 +1038,20 @@ Cohesion: 0.24
 Nodes (26): atLineEnd(), charAt(), continueScalar(), getLine(), hasChars(), isEmpty(), lex(), parseBlockScalar() (+18 more)
 
 ### Community 110 - "Community 110"
-Cohesion: 0.05
-Nodes (54): accumulateEnterLeaveListenersForEvent(), accumulateEnterLeaveTwoPhaseListeners(), accumulateSinglePhaseListeners(), accumulateTwoPhaseListeners(), compare(), constructSelectEvent(), createAndAccumulateChangeEvent(), createDispatchListener() (+46 more)
+Cohesion: 0.06
+Nodes (50): accumulateEnterLeaveListenersForEvent(), accumulateEnterLeaveTwoPhaseListeners(), accumulateSinglePhaseListeners(), accumulateTwoPhaseListeners(), compare(), constructSelectEvent(), createAndAccumulateChangeEvent(), createDispatchListener() (+42 more)
 
 ### Community 111 - "Community 111"
 Cohesion: 0.08
 Nodes (25): defaultOverview, allowDragAndDrop, alwaysCollapse, autoSync, depth, disableCollapseIcon, disableFileTag, fmtpIntegration (+17 more)
 
 ### Community 112 - "Community 112"
-Cohesion: 0.06
-Nodes (46): add(), addCssClasses(), bn(), cancelPendingUpdate(), canTransform(), collectListenerTargets(), constructor(), display() (+38 more)
+Cohesion: 0.04
+Nodes (67): addErrorHandler(), addField(), addPluginCssClasses(), addTypedItem(), adoptSettingEx(), beginRenderCycle(), bind(), broadcastUnloaded() (+59 more)
 
 ### Community 113 - "Community 113"
-Cohesion: 0.05
-Nodes (61): _8(), aL(), ba(), Dv(), f6(), Fd(), fromPayloadSignature(), getEnvVars() (+53 more)
+Cohesion: 0.06
+Nodes (50): _8(), AG(), Ap(), d5(), dr(), exec(), F8(), Fd() (+42 more)
 
 ### Community 114 - "Community 114"
 Cohesion: 0.10
@@ -1052,8 +1062,8 @@ Cohesion: 0.18
 Nodes (25): atIndentedComment(), blockMap(), blockScalar(), blockSequence(), Ct(), decorate(), document(), documentEnd() (+17 more)
 
 ### Community 116 - "Community 116"
-Cohesion: 0.24
-Nodes (26): atLineEnd(), charAt(), continueScalar(), G(), getLine(), hasChars(), lex(), parse() (+18 more)
+Cohesion: 0.30
+Nodes (23): atLineEnd(), charAt(), continueScalar(), G(), getLine(), parseBlockScalar(), parseBlockScalarHeader(), parseBlockStart() (+15 more)
 
 ### Community 117 - "Community 117"
 Cohesion: 0.08
@@ -1064,16 +1074,16 @@ Cohesion: 0.08
 Nodes (23): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Honesty Rules, Interpreter guard for subcommands, Part A - Structural extraction for code files (+15 more)
 
 ### Community 119 - "Community 119"
-Cohesion: 0.12
-Nodes (17): defineBookmarkItem(), defineFileItem(), definePropertyItem(), defineRibbonItem(), flattenBookmarks(), getBookmarkItem(), getPropertyItem(), getRibbonItem() (+9 more)
+Cohesion: 0.18
+Nodes (17): checkRuling(), defineBookmarkItem(), defineFileItem(), flattenBookmarks(), getBookmarkItem(), getFileItem(), getTabItem(), onContextMenu() (+9 more)
 
 ### Community 120 - "Community 120"
-Cohesion: 0.21
-Nodes (17): onFileModify(), refreshManagers(), saveAppIcon(), saveBackup(), saveBookmarkIcon(), saveBookmarkIcons(), saveFileIcon(), saveFileIcons() (+9 more)
+Cohesion: 0.20
+Nodes (18): onFileModify(), refreshManagers(), saveAppIcon(), saveBackup(), saveBookmarkIcon(), saveBookmarkIcons(), saveFileIcon(), saveFileIcons() (+10 more)
 
 ### Community 121 - "Community 121"
-Cohesion: 0.15
-Nodes (21): bv(), canIndexUnsupportedFiles(), Cs(), cv(), dc(), fv(), generateIndexableNonexistingDocument(), getAIImageAnalyzer() (+13 more)
+Cohesion: 0.14
+Nodes (23): bv(), canIndexUnsupportedFiles(), Cs(), cv(), dc(), dv(), fv(), generateIndexableNonexistingDocument() (+15 more)
 
 ### Community 122 - "Community 122"
 Cohesion: 0.09
@@ -1084,12 +1094,12 @@ Cohesion: 0.14
 Nodes (23): ae(), ce(), constructor(), de(), es(), format(), ge(), Ht() (+15 more)
 
 ### Community 124 - "Community 124"
-Cohesion: 0.06
-Nodes (77): announceLoss(), announceWarnings(), applyFullKeyDisplayClass(), B(), bu(), buildUndoMessage(), cancelLossAnnouncement(), Ce() (+69 more)
+Cohesion: 0.05
+Nodes (79): a2(), announceLoss(), announceWarnings(), appendCodeBlock(), appendTextOrFragmentClone(), asCodeBlock(), availability(), cancelLossAnnouncement() (+71 more)
 
 ### Community 125 - "Community 125"
-Cohesion: 0.09
-Nodes (29): addEditButton(), addFiles(), buildFileLinkListLine(), buildFolderLinkListLines(), buildLinkList(), contains(), create(), createCollapseIcon() (+21 more)
+Cohesion: 0.12
+Nodes (22): addFiles(), buildFileLinkListLine(), buildFolderLinkListLines(), buildLinkList(), contains(), createCollapseIcon(), createFileEL(), createFolderEL() (+14 more)
 
 ### Community 126 - "Community 126"
 Cohesion: 0.09
@@ -1144,20 +1154,20 @@ Cohesion: 0.10
 Nodes (20): tablet, animation, bannerRadiusEnabled, borderRadius, enabled, fade, height, iconAlignmentH (+12 more)
 
 ### Community 140 - "Community 140"
-Cohesion: 0.13
-Nodes (23): applySettings(), calculateFontSize(), compute(), createDefaultBannerData(), getActiveView(), getDeviceSettings(), getNestedProperty(), getPropertyValue() (+15 more)
+Cohesion: 0.16
+Nodes (20): applySettings(), calculateFontSize(), compute(), createDefaultBannerData(), getActiveView(), getDeviceSettings(), injectBanners(), isImagePropertiesUpdate() (+12 more)
 
 ### Community 141 - "Community 141"
 Cohesion: 0.19
 Nodes (20): downloadAndSave(), ensureFolderExists(), generateMarkdownLink(), getAttachmentFolder(), getAvailablePath(), getDeduplicatedPath(), getExtension(), getExtensionFromMimeType() (+12 more)
 
 ### Community 142 - "Community 142"
-Cohesion: 0.13
-Nodes (21): areHookInputsEqual(), isSubsetOfLanes(), markWorkInProgressReceivedUpdate(), rerenderDeferredValue(), rerenderOpaqueIdentifier(), rerenderReducer(), rerenderState(), rerenderTransition() (+13 more)
+Cohesion: 0.11
+Nodes (22): containsNode(), getActiveElement(), getActiveElementDeep(), getLeafNode(), getModernOffsetsFromPoints(), getNodeForCharacterOffset(), getOffsets(), getSelection() (+14 more)
 
 ### Community 143 - "Community 143"
-Cohesion: 0.09
-Nodes (36): add(), af(), Au(), cf(), cr(), Cu(), dr(), gf() (+28 more)
+Cohesion: 0.07
+Nodes (48): add(), af(), cf(), clear(), clearAll(), continueInterruptedRenames(), cr(), delete() (+40 more)
 
 ### Community 144 - "Community 144"
 Cohesion: 0.30
@@ -1168,8 +1178,8 @@ Cohesion: 0.12
 Nodes (18): addFileList(), addFolderList(), changeFolderNameInExplorer(), changeFolderNameInPath(), createFolderElements(), fmptUpdateFileName(), fmptUpdateFolderName(), getNewFileName() (+10 more)
 
 ### Community 146 - "Community 146"
-Cohesion: 0.06
-Nodes (12): $254755d3f438722f$export$2e2bcd8739ae039(), $6f57cc9cd54c5aaa$export$2e2bcd8739ae039, $89bd6bb200cc8fef$export$2e2bcd8739ae039, attachPingListener(), $b22cfd0a55410b4f$var$add(), $b22cfd0a55410b4f$var$get(), createEventListenerWrapperWithPriority(), createSyntheticEvent() (+4 more)
+Cohesion: 0.05
+Nodes (17): $254755d3f438722f$export$2e2bcd8739ae039(), $6f57cc9cd54c5aaa$export$2e2bcd8739ae039, $7adb23b0109cc36a$export$2cd8252107eb640b(), $7adb23b0109cc36a$var$fetchJSON(), $7adb23b0109cc36a$var$_init(), $89bd6bb200cc8fef$export$2e2bcd8739ae039, attachPingListener(), $b22cfd0a55410b4f$var$add() (+9 more)
 
 ### Community 147 - "Community 147"
 Cohesion: 0.18
@@ -1192,8 +1202,8 @@ Cohesion: 0.13
 Nodes (18): calculateCardsPerRow(), calculateVisibleRange(), continueDataProcessing(), getDisplayedCount(), loadContentForEntries(), loadImagesForEntries(), loadSnippetsForEntries(), preloadMdxFrontmatter() (+10 more)
 
 ### Community 152 - "Community 152"
-Cohesion: 0.16
-Nodes (18): addPath(), addPlaceholderItem(), deleteFocus(), nextColor(), nudgeFocus(), onOpen(), onRemoveClick(), previousColor() (+10 more)
+Cohesion: 0.05
+Nodes (46): consoleDebug(), createHandle(), createSlot(), createUnavailableError(), defaultOnTimeout(), formatDebugGuideReference(), getDebugger(), getDefinitions() (+38 more)
 
 ### Community 153 - "Community 153"
 Cohesion: 0.09
@@ -1221,23 +1231,23 @@ Nodes (17): enabled, maxNodes, showInSidebar, showOrphanedPosts, enabled, linked
 
 ### Community 159 - "Community 159"
 Cohesion: 0.10
-Nodes (25): addSettingCssClasses(), deleteEvent(), disconnectListeners(), editorCommands(), fileCommands(), handleOverviewBlock(), init(), isEnabled() (+17 more)
+Nodes (26): addEditButton(), addSettingCssClasses(), create(), editorCommands(), fileCommands(), getInitialFiles(), handleLinkList(), handleOverviewBlock() (+18 more)
 
 ### Community 160 - "Community 160"
-Cohesion: 0.10
-Nodes (25): bw(), executeEditor(), getPluginNamePrefixLength(), Gh(), gw(), hs(), keys(), Kh() (+17 more)
+Cohesion: 0.08
+Nodes (35): addNestedOccurrences(), around(), around2(), buildPropertyLineEdit(), checkMatchesContractShape(), createAnchorFromDocumentCenter(), createAnchorFromSelection(), editFieldsInPopover() (+27 more)
 
 ### Community 161 - "Community 161"
 Cohesion: 0.15
 Nodes (17): cleanup(), cleanupSidebarTheme(), onunload(), refresh(), refresh2(), removeDarkScheme(), removeLightScheme(), removeSettings() (+9 more)
 
 ### Community 162 - "Community 162"
-Cohesion: 0.12
-Nodes (17): scripts, build, check-images, dev, generate-deployment-config, generate-deployment-config:dry-run, generate-deployment-config:validate, generate-graph-data (+9 more)
+Cohesion: 0.11
+Nodes (18): scripts, build, check-images, dev, fetch-instagram, generate-deployment-config, generate-deployment-config:dry-run, generate-deployment-config:validate (+10 more)
 
 ### Community 163 - "Community 163"
-Cohesion: 0.19
-Nodes (16): __dirname, extractLinkTextFromUrl(), extractStandardLinks(), extractWikilinks(), __filename, generateGraphData(), generateNodeId(), getMaxNodesFromConfig() (+8 more)
+Cohesion: 0.20
+Nodes (15): __dirname, extractLinkTextFromUrl(), extractStandardLinks(), extractWikilinks(), __filename, generateGraphData(), generateNodeId(), getMaxNodesFromConfig() (+7 more)
 
 ### Community 164 - "Community 164"
 Cohesion: 0.14
@@ -1292,8 +1302,8 @@ Cohesion: 0.17
 Nodes (16): addButtonsToLeaf(), addPageHeaderButton(), buttonsFor(), createOrUpdateExplorerButton(), getCommandFromId(), getFileExtension(), getIconForToggleState(), getTrackedState() (+8 more)
 
 ### Community 177 - "Community 177"
-Cohesion: 0.14
-Nodes (16): addCustomAction(), applyIcon(), applyStyles(), applyVisibilityState(), cleanup(), cleanupTabObserver(), detectOS(), getVaultSwitcherMask() (+8 more)
+Cohesion: 0.18
+Nodes (13): applyDynamicMarkers(), applyIconButtonHides(), applyStyles(), applyVisibilityState(), cleanup(), cleanupTabObserver(), detectOS(), getVaultSwitcherMask() (+5 more)
 
 ### Community 178 - "Community 178"
 Cohesion: 0.15
@@ -1320,8 +1330,8 @@ Cohesion: 0.12
 Nodes (22): downloadImage(), formatPropertyLink(), generateReferralText(), getActiveFile(), getDownloadUrl(), getFrontmatter(), getPropertyName(), getRelativePath() (+14 more)
 
 ### Community 184 - "Community 184"
-Cohesion: 0.10
-Nodes (28): addToNumericResult(), D(), done(), emitNamedEntityData(), emitNotTerminatedNamedEntity(), emitNumericEntity(), end(), Gt() (+20 more)
+Cohesion: 0.06
+Nodes (51): A2(), autolink(), blockquote(), blockTokens(), code(), codespan(), def(), del() (+43 more)
 
 ### Community 185 - "Community 185"
 Cohesion: 0.18
@@ -1380,12 +1390,12 @@ Cohesion: 0.15
 Nodes (13): commandPalette, enabled, placeholder, search, sections, shortcut, docs, pages (+5 more)
 
 ### Community 200 - "Community 200"
-Cohesion: 0.09
-Nodes (25): commitDeletion(), commitDetachRef(), commitHookEffectListUnmount(), commitHydratedContainer(), commitHydratedSuspenseInstance(), commitMutationEffects(), commitPlacement(), commitResetTextContent() (+17 more)
+Cohesion: 0.07
+Nodes (38): a_(), addFileToGitignore(), Bi(), cO(), copy(), dL(), eM(), eR() (+30 more)
 
 ### Community 201 - "Community 201"
-Cohesion: 0.10
-Nodes (24): Ad(), Ca(), createThrottledHeartbeat(), Ed(), Gm(), I0(), Kb(), Ne() (+16 more)
+Cohesion: 0.09
+Nodes (24): checkDependents(), checkForUpdate(), flushChangelogNotices(), getBatchStateWrapper(), getLibraryRecordValue(), getMenuCommands(), hideAll(), isAnyDependentRunning() (+16 more)
 
 ### Community 202 - "Community 202"
 Cohesion: 0.06
@@ -1409,11 +1419,11 @@ Nodes (13): descriptionProperty, hasDraftStatus, template, titleProperty, frontm
 
 ### Community 207 - "Community 207"
 Cohesion: 0.08
-Nodes (35): a5(), AG(), d5(), dr(), exec(), generateEmptyDiff(), generateLineHtml(), generateSingleHtml() (+27 more)
+Nodes (40): addMergeToJSMap(), checkGitIntegration(), configureAstroComposer(), configureGitIgnore(), configureViteIgnore(), detectContentTypes(), detectGitHooks(), detectMdxUsage() (+32 more)
 
 ### Community 209 - "Community 209"
-Cohesion: 0.25
-Nodes (11): apply(), create(), _doUpdateTabHeaders(), remove(), setupTabHeaderObserver(), update(), updateActiveState(), updateMobileButton() (+3 more)
+Cohesion: 0.19
+Nodes (14): apply(), create(), _doUpdateTabHeaders(), onunload(), remove(), setupTabHeaderObserver(), unpatchOpeningBehavior(), unpatchReleaseNotes() (+6 more)
 
 ### Community 210 - "Community 210"
 Cohesion: 0.18
@@ -1433,7 +1443,7 @@ Nodes (11): 19 agosto 2024, 20 agosto 2024, 21 agosto 2024, 22 agosto 2024, 23 a
 
 ### Community 214 - "Community 214"
 Cohesion: 0.05
-Nodes (58): absPluginConfigPath(), adaptTextForFakeCommit(), Ap(), applyPatch(), bF(), by(), computeDom(), createHtmlNode() (+50 more)
+Nodes (44): absPluginConfigPath(), applyPatch(), by(), createPatch(), d6(), dD(), ez(), findNearestHunk() (+36 more)
 
 ### Community 215 - "Community 215"
 Cohesion: 0.18
@@ -1444,8 +1454,8 @@ Cohesion: 0.13
 Nodes (16): applyConfiguration(), applyCurrentConfiguration(), applySiteInformationMarkers(), escapeTsDoubleQuotedString(), flushConfigWrite(), getTemplateChanges(), getTemplateConfig(), getTemplatePreset() (+8 more)
 
 ### Community 217 - "Community 217"
-Cohesion: 0.11
-Nodes (38): bf(), checkConsistency(), convertAllEmbedsPathsToRelative(), convertAllEmbedsPathsToRelativeCurrentNote(), convertAllLinkPathsToRelative(), convertAllLinkPathsToRelativeCurrentNote(), create(), Ea() (+30 more)
+Cohesion: 0.06
+Nodes (72): addComponentSafe(), ap(), Au(), checkConsistency(), convertAllEmbedsPathsToRelative(), convertAllEmbedsPathsToRelativeCurrentNote(), convertAllLinkPathsToRelative(), convertAllLinkPathsToRelativeCurrentNote() (+64 more)
 
 ### Community 218 - "Community 218"
 Cohesion: 0.18
@@ -1460,8 +1470,8 @@ Cohesion: 0.18
 Nodes (10): author, authorUrl, description, fundingUrl, helpUrl, id, isDesktopOnly, minAppVersion (+2 more)
 
 ### Community 222 - "Community 222"
-Cohesion: 0.27
-Nodes (12): configureView(), detachAllLeaves(), findGhostTab(), findGraphGhostTab(), isMarkdownLike(), isPinnedLeaf(), openGraph(), openHomeBaseInGhostTab() (+4 more)
+Cohesion: 0.22
+Nodes (14): configureView(), detachAllLeaves(), findGhostTab(), findGraphGhostTab(), isMarkdownLike(), isPinnedLeaf(), isSettingsModalOpen(), openGraph() (+6 more)
 
 ### Community 223 - "Community 223"
 Cohesion: 0.24
@@ -1472,8 +1482,8 @@ Cohesion: 0.22
 Nodes (11): constructor(), createDefaultPreset(), createPreset(), generatePresetId(), importPresetFromJSON(), isPresetIdUnique(), parseJSON(), sanitizePresetName() (+3 more)
 
 ### Community 225 - "Community 225"
-Cohesion: 0.05
-Nodes (59): addNamespaces(), addOption(), addOptions(), addResource(), addResourceBundle(), addResources(), canTransform(), changeLanguage() (+51 more)
+Cohesion: 0.06
+Nodes (48): bf(), canTransform(), cloneSettingsWrapper(), constructor(), contains(), create(), createDefaultSettings(), createDefaultSettingsWrapper() (+40 more)
 
 ### Community 226 - "Community 226"
 Cohesion: 0.22
@@ -1512,8 +1522,8 @@ Cohesion: 0.27
 Nodes (10): addTags(), applyChanges(), batchProcessFiles(), handlePublish(), handleSetDraft(), removeProperty(), removeTags(), setDraft() (+2 more)
 
 ### Community 235 - "Community 235"
-Cohesion: 0.10
-Nodes (21): ah(), b0(), ensureFileResultPatched(), ensurePropertyMatcherPatched(), ensureSearchResultDomPatched(), focusConvertedList(), focusRowByPath(), g0() (+13 more)
+Cohesion: 0.19
+Nodes (16): checkHasEditAndSave(), configureCommunityPlugin(), disableCommunityPlugin(), enableCommunityPlugin(), fetchCommunityPluginEntries(), findCommunityPluginEntry(), getCommunityPluginRepo(), getLatestReleaseVersion() (+8 more)
 
 ### Community 236 - "Community 236"
 Cohesion: 0.20
@@ -1552,8 +1562,8 @@ Cohesion: 0.20
 Nodes (9): author, authorUrl, description, fundingUrl, id, isDesktopOnly, minAppVersion, name (+1 more)
 
 ### Community 245 - "Community 245"
-Cohesion: 0.10
-Nodes (23): appendCondition(), getPropertyItems(), insertRule(), moveCondition(), newCondition(), onAdd(), onDrag(), onDragEnd() (+15 more)
+Cohesion: 0.14
+Nodes (14): activate(), apply(), D8(), dF(), fM(), fS(), kL(), _L() (+6 more)
 
 ### Community 246 - "Community 246"
 Cohesion: 0.20
@@ -1569,7 +1579,7 @@ Nodes (9): author, authorUrl, description, fundingUrl, id, isDesktopOnly, minApp
 
 ### Community 249 - "Community 249"
 Cohesion: 0.05
-Nodes (29): ALLOWED_HOSTS, @/utils/categories, @/utils/markdown, @/components/DocsSidebar.astro, @/components/TableOfContents.astro, getStaticPaths(), @/layouts/DocumentationLayout.astro, GET() (+21 more)
+Nodes (14): ALLOWED_HOSTS, @/utils/internallinks, @/components/LinkedMentions.astro, GET(), normalizeSiteUrl(), GET(), normalizeSiteUrl(), AspectRatio (+6 more)
 
 ### Community 250 - "Community 250"
 Cohesion: 0.27
@@ -1620,8 +1630,8 @@ Cohesion: 0.22
 Nodes (9): siteInfo, author, defaultOgImageAlt, description, faviconThemeAdaptive, homepageTitle, language, site (+1 more)
 
 ### Community 262 - "Community 262"
-Cohesion: 0.05
-Nodes (48): $26f27c338a96b1a6$export$2e2bcd8739ae039, appendChild(), appendChildToContainer(), appendInitialChild(), cloneElement(), createElement(), createText(), createTextNode() (+40 more)
+Cohesion: 0.04
+Nodes (55): $26f27c338a96b1a6$export$2e2bcd8739ae039, appendChild(), appendChildToContainer(), appendInitialChild(), $c4d155af13ad4d4b$var$search(), cloneElement(), createElement(), createText() (+47 more)
 
 ### Community 263 - "Community 263"
 Cohesion: 0.14
@@ -1653,7 +1663,7 @@ Nodes (9): computeHomeBasePath(), delay(), equalsCaseless(), getFilesInFolder(),
 
 ### Community 270 - "Community 270"
 Cohesion: 0.10
-Nodes (22): @/utils/internallinks, @/components/LinkedMentions.astro, getFeature(), WikilinkMatch, createExcerptAroundWikilink(), createSlugFromTitle(), decodeAnchorText(), extractAllInternalLinks() (+14 more)
+Nodes (23): Post, WikilinkMatch, createExcerptAroundWikilink(), createSlugFromTitle(), decodeAnchorText(), extractAllInternalLinks(), extractExcerptAtPosition(), extractLinkTextFromUrlWithAnchor() (+15 more)
 
 ### Community 271 - "Community 271"
 Cohesion: 0.22
@@ -1696,16 +1706,16 @@ Cohesion: 0.25
 Nodes (7): Download Obsidian, First Launch, Install, Linux, macOS, Next Steps, Windows
 
 ### Community 283 - "Community 283"
-Cohesion: 0.04
-Nodes (81): aj(), applyLineGroupping(), aW(), B3(), bG(), bL(), Bm(), br() (+73 more)
+Cohesion: 0.03
+Nodes (92): a3(), aj(), applyLineGroupping(), aW(), B3(), bG(), bO(), br() (+84 more)
 
 ### Community 284 - "Community 284"
 Cohesion: 0.08
 Nodes (25): AI Agent Workflow, Automated Checks (AI Can Verify), Community Theme Registration, CSS Quality Checks, Developer Policies Adherence, Developer Policies Summary, Documentation Quality, File Requirements (+17 more)
 
 ### Community 285 - "Community 285"
-Cohesion: 0.27
-Nodes (11): basenameWithoutExt(), candidateSlugFromFileName(), decodeXmlEntities(), extractFirstTag(), INDEX_PATH, IS_STRICT_MODE, main(), MANUAL_LINKS_PATH (+3 more)
+Cohesion: 0.23
+Nodes (13): addPath(), addPlaceholderItem(), deleteFocus(), nextColor(), nudgeFocus(), onOpen(), previousColor(), resetColor() (+5 more)
 
 ### Community 286 - "Community 286"
 Cohesion: 0.09
@@ -1716,8 +1726,8 @@ Cohesion: 0.25
 Nodes (7): graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag), Step 7d - MCP server (only if --mcp flag), Step 8 - Token reduction benchmark (only if total_words > 5000)
 
 ### Community 288 - "Community 288"
-Cohesion: 0.11
-Nodes (33): A8(), _accumulate(), byte(), C8(), chunk(), copy(), eof(), fromBuffer() (+25 more)
+Cohesion: 0.15
+Nodes (13): destroy(), initializeServices(), loadSettings(), log(), mergeBannerSettings(), migrateApiKeysToSecrets(), notify(), onload() (+5 more)
 
 ### Community 289 - "Community 289"
 Cohesion: 0.50
@@ -1756,24 +1766,24 @@ Cohesion: 0.20
 Nodes (10): constructor(), getBaseIdentifier(), getSecondaryFromEntry(), getTitleFromEntry(), isEmbeddedView(), renderContents(), setCssProps(), setup() (+2 more)
 
 ### Community 299 - "Community 299"
-Cohesion: 0.15
-Nodes (17): addButton(), addCancelButton(), atDocument(), be(), canonical(), ci(), confirm(), constructor() (+9 more)
+Cohesion: 0.07
+Nodes (30): applyFullKeyDisplayClass(), attachCommandSwitches(), cancelPendingUpdate(), clear(), clipMatches(), collectListenerTargets(), detachChangelogNotice(), detachCommandSwitches() (+22 more)
 
 ### Community 300 - "Community 300"
 Cohesion: 0.43
 Nodes (7): checkKeywordInDescription(), checkKeywordInHeadings(), checkKeywordInSlug(), checkKeywordInTitle(), getSlugFromFile(), keywordMatchesInPlainText(), stripYamlScalarQuotes()
 
 ### Community 301 - "Community 301"
-Cohesion: 0.18
-Nodes (11): initialize(), initializeCustomPresets(), loadRules(), loadSettings(), migrateWorkspaceBorders(), onload(), onVaultConfigChanged(), run() (+3 more)
+Cohesion: 0.09
+Nodes (28): bind(), Bn(), detached(), Dn(), doPull(), Fn(), getJob(), he() (+20 more)
 
 ### Community 302 - "Community 302"
 Cohesion: 0.29
 Nodes (6): collections, docsCollection, pagesCollection, postsCollection, projectsCollection, specialCollection
 
 ### Community 303 - "Community 303"
-Cohesion: 0.06
-Nodes (36): $7adb23b0109cc36a$export$2cd8252107eb640b(), $7adb23b0109cc36a$var$fetchJSON(), $7adb23b0109cc36a$var$_init(), cloneAndReplaceKey(), createContext(), createFactoryWithValidation(), createLegacyRoot(), createPortal() (+28 more)
+Cohesion: 0.08
+Nodes (33): cloneAndReplaceKey(), cloneElementWithValidation(), createContext(), createFactoryWithValidation(), createLegacyRoot(), createPortal(), createPortal$1(), escapeUserProvidedKey() (+25 more)
 
 ### Community 304 - "Community 304"
 Cohesion: 0.33
@@ -1828,8 +1838,8 @@ Cohesion: 0.33
 Nodes (6): banner, properties, hideProperty, hidePropertyEnabled, iconProperty, imageProperty
 
 ### Community 317 - "Community 317"
-Cohesion: 0.14
-Nodes (18): an(), close(), compose(), dt(), forEach(), gr(), In(), lt() (+10 more)
+Cohesion: 0.33
+Nodes (9): bold(), CLEANUP, cyan(), detectPackageManager(), dim(), green(), isEmpty(), main() (+1 more)
 
 ### Community 318 - "Community 318"
 Cohesion: 0.33
@@ -1868,8 +1878,8 @@ Cohesion: 0.40
 Nodes (5): accent, background, themeColors, mode, simpleColors
 
 ### Community 327 - "Community 327"
-Cohesion: 0.12
-Nodes (17): Ar(), becomeConstant(), catchUp(), Cr(), ei(), getValue(), hasBeenRead(), ii() (+9 more)
+Cohesion: 0.25
+Nodes (11): describeBuiltInComponentFrame(), describeClassComponentFrame(), describeFiber(), describeFunctionComponentFrame(), describeNativeComponentFrame(), describeUnknownElementTypeFrameInDEV(), getCurrentFiberStackInDev(), getStackByFiberInDevAndProd() (+3 more)
 
 ### Community 328 - "Community 328"
 Cohesion: 0.40
@@ -1900,8 +1910,8 @@ Cohesion: 0.40
 Nodes (4): A falta de nieve... Buenos son los piñones!!!, El Track, El vídeo, Las fotos
 
 ### Community 335 - "Community 335"
-Cohesion: 0.18
-Nodes (14): createNode(), createPair(), doPull(), Fn(), ge(), isOpen(), isReady(), Jr() (+6 more)
+Cohesion: 0.11
+Nodes (24): asyncCatch(), _chain(), clone(), connect(), create(), createTagPage(), do(), dr() (+16 more)
 
 ### Community 336 - "Community 336"
 Cohesion: 0.40
@@ -1996,8 +2006,8 @@ Cohesion: 0.40
 Nodes (4): Data, ImportMeta, ImportMetaEnv, Window
 
 ### Community 359 - "Community 359"
-Cohesion: 0.07
-Nodes (38): addPostProcessor(), ar(), _b(), bp(), cloneSettings(), copy(), data(), dt() (+30 more)
+Cohesion: 0.05
+Nodes (59): ab(), addNamespaces(), addPostProcessor(), addResource(), addResourceBundle(), addResources(), ar(), _b() (+51 more)
 
 ### Community 360 - "Community 360"
 Cohesion: 0.50
@@ -2036,20 +2046,20 @@ Cohesion: 0.67
 Nodes (3): persistentSettingsTab, afterChangingTab, afterRestart
 
 ### Community 375 - "Community 375"
-Cohesion: 0.25
-Nodes (11): describeBuiltInComponentFrame(), describeClassComponentFrame(), describeFiber(), describeFunctionComponentFrame(), describeNativeComponentFrame(), describeUnknownElementTypeFrameInDEV(), getCurrentFiberStackInDev(), getStackByFiberInDevAndProd() (+3 more)
+Cohesion: 0.05
+Nodes (77): adaptTextForFakeCommit(), _addEntry(), b6(), bF(), ca(), cM(), computeDom(), content() (+69 more)
 
 ### Community 376 - "Community 376"
 Cohesion: 0.33
 Nodes (5): Acumulando experiencia..., AlbertoEpic dixit:, El Track, El Vídeo, Las Fotos
 
 ### Community 390 - "Community 390"
-Cohesion: 0.13
-Nodes (7): AUDIO_EXTENSIONS, IMAGE_EXTENSIONS, PDF_EXTENSIONS, SVG_EXTENSIONS, TWITTER_PATTERNS, VIDEO_EXTENSIONS, YOUTUBE_PATTERNS
+Cohesion: 0.12
+Nodes (19): all(), any(), compareDates(), compareDatetimes(), compareMonthdays(), compareMonths(), compareRelativeDates(), compareTimes() (+11 more)
 
 ### Community 392 - "Community 392"
-Cohesion: 0.15
-Nodes (17): ab(), error(), fb(), Fr(), gn(), lb(), lr(), mb() (+9 more)
+Cohesion: 0.10
+Nodes (31): _a(), addOption(), addOptions(), ag(), am(), bg(), bm(), extractFromKey() (+23 more)
 
 ### Community 393 - "Community 393"
 Cohesion: 0.14
@@ -2060,8 +2070,8 @@ Cohesion: 0.14
 Nodes (14): At(), Bt(), deletePlugin(), en(), getAllReleaseFiles(), loadSettings(), log(), Lt() (+6 more)
 
 ### Community 466 - "Community 466"
-Cohesion: 0.15
-Nodes (13): destroy(), initializeServices(), loadSettings(), log(), mergeBannerSettings(), migrateApiKeysToSecrets(), notify(), onload() (+5 more)
+Cohesion: 0.12
+Nodes (18): errorToString(), generateNestedErrorLines(), getErrorHeader(), getErrorLines(), getErrorStack(), getFallbackErrorString(), getFrontmatterFormattingPreserverWrapper(), getOwnErrorLines() (+10 more)
 
 ### Community 472 - "Community 472"
 Cohesion: 0.26
@@ -2072,12 +2082,12 @@ Cohesion: 0.17
 Nodes (11): author, description, keywords, license, main, name, overrides, @fontsource/inter (+3 more)
 
 ### Community 474 - "Community 474"
-Cohesion: 0.33
-Nodes (9): bold(), CLEANUP, cyan(), detectPackageManager(), dim(), green(), isEmpty(), main() (+1 more)
+Cohesion: 0.19
+Nodes (17): buildNestedPropertyUpdate(), didDeleteNestedProperty(), didRenameNestedProperty(), findKey(), getFrontmatter(), getNestedPropertyValue2(), getNestedValue(), hasNestedPropertyOccurrence() (+9 more)
 
 ### Community 701 - "Community 701"
-Cohesion: 0.20
-Nodes (10): canSetActiveFileAsHomeBase(), isSupportedExtension(), loadSettings(), migrateLegacySettings(), onload(), patchOpeningBehavior(), registerCommands(), saveSettings() (+2 more)
+Cohesion: 0.18
+Nodes (11): initialize(), initializeCustomPresets(), loadRules(), loadSettings(), migrateWorkspaceBorders(), onload(), onVaultConfigChanged(), run() (+3 more)
 
 ### Community 827 - "Community 827"
 Cohesion: 0.20
@@ -2088,8 +2098,8 @@ Cohesion: 0.40
 Nodes (5): mobile, aestheticStyle, toolbarBackgroundColor, toolbarIconColor, toolbarIconSize
 
 ### Community 831 - "Community 831"
-Cohesion: 0.04
-Nodes (79): a_(), add(), _addPattern(), aM(), Bi(), Bt(), clear(), cO() (+71 more)
+Cohesion: 0.05
+Nodes (56): add(), _addPattern(), advance(), aM(), append(), az(), Bt(), Bz() (+48 more)
 
 ### Community 854 - "Community 854"
 Cohesion: 0.33
@@ -2108,16 +2118,16 @@ Cohesion: 0.33
 Nodes (5): El croquis, El Plan 'B', El Track, El Vídeo, Las Fotos
 
 ### Community 946 - "Community 946"
-Cohesion: 0.25
-Nodes (9): colorFilter(), mixToRgb(), setColor(), setEmojiColor(), setIconColor(), setTagColor(), toHslArray(), toRgb() (+1 more)
+Cohesion: 0.32
+Nodes (10): @/components/ThemeSelector.astro, handleKeyDown(), navigateDown(), populateThemeList(), private(), public(), scrollToSelected(), selectCurrentTheme() (+2 more)
 
 ### Community 949 - "Community 949"
-Cohesion: 0.13
-Nodes (20): close(), deleteExcludedFolder(), deletePattern(), deletePattern2(), deleteWhitelistedFolder(), getFileExplorer(), onChooseItem(), onInputChanged() (+12 more)
+Cohesion: 0.14
+Nodes (20): addExcludedFolder(), addWhitelistedFolder(), deleteExcludedFolder(), deletePattern(), deletePattern2(), deleteWhitelistedFolder(), getFileExplorer(), handleTurnNoteIntoFolderNote() (+12 more)
 
 ### Community 950 - "Community 950"
-Cohesion: 0.11
-Nodes (12): @/utils/graph-theme-colors, @/components/GraphModal.astro, @/components/LocalGraph.astro, visiblePosts, GraphData, GraphLink, GraphNode, getContrastingTextColor() (+4 more)
+Cohesion: 0.29
+Nodes (11): copyIfExists(), downloadFile(), fetchJSON(), getCurrentVersion(), log(), logError(), logStep(), main() (+3 more)
 
 ### Community 951 - "Community 951"
 Cohesion: 0.12
@@ -2140,8 +2150,8 @@ Cohesion: 0.40
 Nodes (4): El Track, El vídeo, La Reseña, Las Fotos
 
 ### Community 956 - "Community 956"
-Cohesion: 0.08
-Nodes (38): availability(), Bc(), changeType(), E0(), editAndSave(), enterRow(), exists(), $f() (+30 more)
+Cohesion: 0.19
+Nodes (17): addSibling(), collapse(), consume(), enterRow(), focusFirstStop(), focusParentRow(), getNavigationDirection(), getVisibleFocusStops() (+9 more)
 
 ### Community 957 - "Community 957"
 Cohesion: 0.40
@@ -2156,8 +2166,8 @@ Cohesion: 0.22
 Nodes (9): applyToView(), createSlugTitle(), getContentTypeByPath(), getFolderTitle(), onRename(), refresh(), register(), restore() (+1 more)
 
 ### Community 962 - "Community 962"
-Cohesion: 0.22
-Nodes (8): categoriesPath, gpxDirectory, gpxIndex, indexPath, manualLinksPath, routes, seoData, visiblePosts
+Cohesion: 0.29
+Nodes (7): addCustomAction(), applyIcon(), handleMouseDown(), hidePropertiesSettingChrome(), renderCustomRow(), renderExistingRow(), setCssProps()
 
 ### Community 963 - "Community 963"
 Cohesion: 0.25
@@ -2181,7 +2191,7 @@ Nodes (13): Code Patterns, Common Pitfalls, Complete Settings Tab, Custom View w
 
 ### Community 968 - "Community 968"
 Cohesion: 0.15
-Nodes (13): Alignment, Comments, Diagrams (Mermaid), Footnotes, Horizontal Rules, HTML Content, Nesting Code Blocks, Python example (+5 more)
+Nodes (13): Comments, Default Properties, Diagrams (Mermaid), Footnotes, Horizontal Rules, HTML Content, Nesting Code Blocks, Properties (YAML metadata) (+5 more)
 
 ### Community 969 - "Community 969"
 Cohesion: 0.40
@@ -2228,16 +2238,16 @@ Cohesion: 0.22
 Nodes (8): Code, Code Blocks, Inline Code, Markdown-Style Links, Obsidian File Formats and Syntax, Obsidian Flavored Markdown, Overview, Quotes
 
 ### Community 984 - "Community 984"
-Cohesion: 0.36
-Nodes (7): checkImageExists(), __dirname, extractImageReferences(), __filename, getAllMarkdownFiles(), main(), projectRoot
+Cohesion: 0.17
+Nodes (11): checkImageExists(), __dirname, extractImageReferences(), __filename, getAllMarkdownFiles(), main(), projectRoot, __dirname (+3 more)
 
 ### Community 985 - "Community 985"
 Cohesion: 0.25
 Nodes (8): Embed Audio, Embed Images, Embed Lists, Embed Notes, Embed PDF, Embed Search Results, Embeds, External Images
 
 ### Community 986 - "Community 986"
-Cohesion: 0.21
-Nodes (7): __dirname, files, projectRoot, getDeploymentPlatform(), getThemeIdentifier(), getThemeName(), getThemeVersion()
+Cohesion: 0.60
+Nodes (3): getThemeIdentifier(), getThemeName(), getThemeVersion()
 
 ### Community 987 - "Community 987"
 Cohesion: 0.60
@@ -2280,8 +2290,8 @@ Cohesion: 0.33
 Nodes (5): Important Notes, Manifest rules (`manifest.json`), Optional Fields, Required Fields, Validation Checklist
 
 ### Community 997 - "Community 997"
-Cohesion: 0.50
-Nodes (4): applyDynamicMarkers(), applyIconButtonHides(), markHelpButton(), markSingleTabContainers()
+Cohesion: 0.38
+Nodes (5): getContrastingTextColor(), getGraphThemeColors(), getGraphThemeColorsForTheme(), GraphThemeColors, hexToRgb()
 
 ### Community 998 - "Community 998"
 Cohesion: 0.40
@@ -2316,8 +2326,8 @@ Cohesion: 0.40
 Nodes (4): "Summarize" Command, Summarize Commands, "Summarize for Release" Command, Tips for Better Summaries
 
 ### Community 1007 - "Community 1007"
-Cohesion: 0.04
-Nodes (74): abort(), abortAndReleaseEntries(), assertNotBlocked(), bm(), cc(), clear(), clearCache(), commit() (+66 more)
+Cohesion: 0.03
+Nodes (107): extname(), abortAndReleaseEntries(), around1(), assertNotBlocked(), bypass(), bypassBlockedMutations(), checkExtension(), commit() (+99 more)
 
 ### Community 1008 - "Community 1008"
 Cohesion: 0.50
@@ -2336,16 +2346,16 @@ Cohesion: 0.10
 Nodes (21): @/utils/webcam-share, @/utils/webcam-stream, imageUrl, shareUrl, @/components/ShareCam.astro, @/components/WebcamCard.astro, @/components/WebcamLightbox.astro, closeLightbox() (+13 more)
 
 ### Community 1021 - "Community 1021"
-Cohesion: 0.29
-Nodes (3): CalloutMapping, calloutMappings, iconPaths
+Cohesion: 0.22
+Nodes (10): loadSettings(), onClose(), onExternalSettingsChange(), onload(), onunload(), refreshBody(), restoreBackup(), stopEventListeners() (+2 more)
 
 ### Community 1022 - "Community 1022"
-Cohesion: 0.40
-Nodes (3): BaseConfig, initializeBaseEmbeds(), renderBaseEmbeds()
+Cohesion: 0.28
+Nodes (9): close(), onChooseItem(), onInputChanged(), onSuggestionClick(), onSuggestionMouseover(), selectSuggestion(), setSelectedItem(), setSuggestions() (+1 more)
 
 ### Community 1023 - "Community 1023"
-Cohesion: 0.67
-Nodes (3): Default Properties, Properties (YAML metadata), Property Types
+Cohesion: 0.33
+Nodes (6): getNewTabSettings(), isEmptyTab(), isOnlyTab(), openIfEmpty(), openInLeaf(), replaceEmptyTab()
 
 ### Community 1025 - "Community 1025"
 Cohesion: 0.50
@@ -2354,6 +2364,10 @@ Nodes (4): getDisplayNameSync(), getFrontmatterSync(), handleDragDrop(), resolve
 ### Community 1026 - "Community 1026"
 Cohesion: 0.33
 Nodes (5): El Miniplaneta, El Track, El Vídeo, La idea, Las Fotos
+
+### Community 1027 - "Community 1027"
+Cohesion: 0.40
+Nodes (3): BaseConfig, initializeBaseEmbeds(), renderBaseEmbeds()
 
 ### Community 1028 - "Community 1028"
 Cohesion: 0.40
@@ -2364,16 +2378,24 @@ Cohesion: 0.40
 Nodes (4): El Track, El Vídeo, Intro, Las Fotos
 
 ### Community 1030 - "Community 1030"
-Cohesion: 0.40
-Nodes (4): initialExpandLevel, isFullKeyDisplayEnabled, shouldCommitBulkOperations, shouldConvertFlowCollections
+Cohesion: 0.25
+Nodes (7): lastSeenVersion, initialExpandLevel, isFullKeyDisplayEnabled, __obsidianLib, changelogNotice, shouldCommitBulkOperations, shouldConvertFlowCollections
 
 ### Community 1031 - "Community 1031"
 Cohesion: 0.33
-Nodes (6): getNewTabSettings(), isEmptyTab(), isOnlyTab(), openIfEmpty(), openInLeaf(), replaceEmptyTab()
+Nodes (6): buildTemplateVariables(), formatDate(), formatTime(), generateNameWithSuffix(), generateSuggestedName(), renderTemplate()
+
+### Community 1032 - "Community 1032"
+Cohesion: 0.36
+Nodes (8): blockString(), consumeMoreIndentedLines(), doubleQuotedString(), foldFlowLines(), lineLengthOverLimit(), plainString(), quotedString(), singleQuotedString()
 
 ### Community 1034 - "Community 1034"
-Cohesion: 0.47
-Nodes (5): checkPort(), __dirname, getAvailablePort(), main(), projectRoot
+Cohesion: 0.33
+Nodes (3): GraphData, GraphLink, GraphNode
+
+### Community 1035 - "Community 1035"
+Cohesion: 0.33
+Nodes (6): deleteEvent(), disconnectListeners(), onunload(), removeActiveFolder(), renderFileExplorer(), unregisterFileExplorerObserver()
 
 ### Community 1036 - "Community 1036"
 Cohesion: 0.40
@@ -2384,28 +2406,44 @@ Cohesion: 0.40
 Nodes (4): El Track, El Vídeo, La idea, Las Fotos
 
 ### Community 1038 - "Community 1038"
-Cohesion: 0.50
-Nodes (4): capitalizeFirst(), detectContentType(), detectContentTypesFromFolder(), getTopLevelFolders()
+Cohesion: 0.33
+Nodes (5): El Miniplaneta 6U4R4, El Track, El Vídeo, La idea... al segundo intento!, Las Fotos
+
+### Community 1046 - "Community 1046"
+Cohesion: 0.40
+Nodes (5): @/components/PostShare.astro, encodedTitle, encodedUrl, publicShareUrl, shareLinks
+
+### Community 1047 - "Community 1047"
+Cohesion: 0.40
+Nodes (4): El Track, El Vídeo, La idea, Las Fotos
+
+### Community 1048 - "Community 1048"
+Cohesion: 0.67
+Nodes (3): ./Button.astro, sizeClasses, variantClasses
+
+### Community 1049 - "Community 1049"
+Cohesion: 0.67
+Nodes (3): Alignment, Tables, Using Pipes in Tables
 
 ## Knowledge Gaps
-- **3605 isolated node(s):** `lastFullSync`, `lastSyncSource`, `PreToolUse`, `enabled`, `notifiedAt` (+3600 more)
+- **3628 isolated node(s):** `lastFullSync`, `lastSyncSource`, `PreToolUse`, `enabled`, `notifiedAt` (+3623 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **122 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **120 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `_()` connect `Community 2` to `Community 1`, `Community 4`, `Community 6`, `Community 7`, `Community 9`, `Community 12`, `Community 17`, `Community 22`, `Community 25`, `Community 28`, `Community 37`, `Community 49`, `Community 51`, `Community 184`, `Community 956`, `Community 66`, `Community 68`, `Community 76`, `Community 207`, `Community 95`, `Community 99`, `Community 113`, `Community 121`?**
-  _High betweenness centrality (0.111) - this node is a cross-community bridge._
-- **Why does `getComputedStyle()` connect `Community 51` to `Community 263`, `Community 8`, `Community 170`, `Community 173`, `Community 946`, `Community 950`, `Community 27`, `Community 831`?**
-  _High betweenness centrality (0.093) - this node is a cross-community bridge._
-- **Why does `i` connect `Community 217` to `Community 1`, `Community 2`, `Community 3`, `Community 4`, `Community 6`, `Community 9`, `Community 11`, `Community 12`, `Community 18`, `Community 19`, `Community 23`, `Community 25`, `Community 283`, `Community 27`, `Community 28`, `Community 160`, `Community 37`, `Community 52`, `Community 956`, `Community 317`, `Community 64`, `Community 65`, `Community 76`, `Community 77`, `Community 91`, `Community 92`, `Community 987`, `Community 94`, `Community 225`, `Community 359`?**
-  _High betweenness centrality (0.080) - this node is a cross-community bridge._
+- **Why does `_()` connect `Community 2` to `Community 1`, `Community 4`, `Community 7`, `Community 9`, `Community 12`, `Community 17`, `Community 22`, `Community 28`, `Community 37`, `Community 49`, `Community 51`, `Community 184`, `Community 831`, `Community 66`, `Community 68`, `Community 76`, `Community 113`, `Community 245`, `Community 375`, `Community 121`, `Community 124`?**
+  _High betweenness centrality (0.100) - this node is a cross-community bridge._
+- **Why does `getComputedStyle()` connect `Community 51` to `Community 997`, `Community 263`, `Community 8`, `Community 200`, `Community 170`, `Community 173`, `Community 82`, `Community 27`?**
+  _High betweenness centrality (0.090) - this node is a cross-community bridge._
+- **Why does `i` connect `Community 217` to `Community 1`, `Community 2`, `Community 3`, `Community 4`, `Community 6`, `Community 392`, `Community 9`, `Community 11`, `Community 12`, `Community 15`, `Community 18`, `Community 19`, `Community 23`, `Community 25`, `Community 283`, `Community 27`, `Community 28`, `Community 37`, `Community 301`, `Community 831`, `Community 64`, `Community 65`, `Community 77`, `Community 987`, `Community 92`, `Community 94`, `Community 225`, `Community 359`, `Community 375`?**
+  _High betweenness centrality (0.058) - this node is a cross-community bridge._
 - **What connects `lastFullSync`, `lastSyncSource`, `PreToolUse` to the rest of the system?**
-  _3605 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _3628 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.004024144869215292 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**
-  _Cohesion score 0.007838566329132367 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.007687943262411348 - nodes in this community are weakly interconnected._
 - **Should `Community 2` be split into smaller, more focused modules?**
-  _Cohesion score 0.010925465102500297 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.011135206257157478 - nodes in this community are weakly interconnected._

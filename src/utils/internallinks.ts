@@ -676,6 +676,20 @@ export function resolveWikilink(posts: Post[], linkText: string): Post | null {
   return post || null;
 }
 
+// Resolve only the wikilinks present in `content`, keyed by slug.
+// Layouts pass this small map to the browser instead of the whole posts collection.
+export function resolveWikilinkTargets(
+  posts: Post[],
+  content: string | undefined
+): Record<string, { id: string; title: string }> {
+  const targets: Record<string, { id: string; title: string }> = {};
+  for (const { slug } of extractWikilinks(content ?? "")) {
+    const post = resolveWikilink(posts, slug);
+    if (post) targets[slug] = { id: post.id, title: post.data.title };
+  }
+  return targets;
+}
+
 // Validate wikilinks in content (posts only)
 export function validateWikilinks(
   posts: Post[],

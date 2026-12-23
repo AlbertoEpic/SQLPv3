@@ -6,8 +6,8 @@
   "description": "A flexible blog theme designed for Obsidian users.",
   "main": "index.js",
   "scripts": {
-    "dev": "cross-env ASTRO_CONTENT_COLLECTION_CACHE=false node scripts/setup-dev.mjs && node scripts/sync-images.js && node scripts/process-aliases.js && node scripts/generate-strava-gpx-index.mjs && node scripts/generate-deployment-config.js && node scripts/generate-graph-data.js && node scripts/dev-with-port.js",
-    "build": "node scripts/sync-images.js && node scripts/process-aliases.js && node scripts/generate-strava-gpx-index.mjs && node scripts/generate-graph-data.js --production && node scripts/clean-static-config.js && astro build && node scripts/generate-deployment-config.js",
+    "dev": "cross-env ASTRO_CONTENT_COLLECTION_CACHE=false node scripts/setup-dev.mjs && node scripts/sync-images.js && node scripts/process-aliases.js && node scripts/generate-strava-gpx-index.mjs && node scripts/fetch-instagram.mjs && node scripts/generate-deployment-config.js && node scripts/generate-graph-data.js && node scripts/dev-with-port.js",
+    "build": "node scripts/sync-images.js && node scripts/process-aliases.js && node scripts/generate-strava-gpx-index.mjs && node scripts/fetch-instagram.mjs && node scripts/generate-graph-data.js --production && node scripts/clean-static-config.js && astro build && node scripts/generate-deployment-config.js",
     "preview": "pnpm run build && node scripts/dev-with-port.js preview",
     "sync-images": "node scripts/sync-images.js",
     "process-aliases": "node scripts/process-aliases.js",
@@ -18,6 +18,7 @@
     "generate-strava-gpx-index:strict": "node scripts/generate-strava-gpx-index.mjs --strict",
     "generate-graph-data": "node scripts/generate-graph-data.js",
     "check-images": "node scripts/check-missing-images.js",
+    "fetch-instagram": "node scripts/fetch-instagram.mjs",
     "refresh:instagram-token": "node scripts/refresh-instagram-token.mjs",
     "update": "node scripts/update.mjs",
     "version": "node scripts/get-version.js",

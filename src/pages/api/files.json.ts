@@ -19,11 +19,19 @@ function listAllFiles(dir: string): string[] {
   return results;
 }
 
+// Drafts must not be listed in the public build
+function isDraft(filePath: string): boolean {
+  if (!filePath.toLowerCase().endsWith('.md')) return false;
+  const frontmatter = fs.readFileSync(filePath, 'utf-8').match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/);
+  return !!frontmatter && /^draft:\s*["']?true\b/im.test(frontmatter[1]);
+}
+
 export const GET: APIRoute = async () => {
   try {
     const contentRoot = path.join(process.cwd(), 'src', 'content');
     const files = listAllFiles(contentRoot)
       .filter((p) => !p.includes(`${path.sep}bases${path.sep}`))
+      .filter((p) => import.meta.env.DEV || !isDraft(p))
       .map((p) => {
         const base = path.basename(p);
         if (base.toLowerCase().endsWith('.md')) {

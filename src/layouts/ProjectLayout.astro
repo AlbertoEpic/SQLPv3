@@ -4,7 +4,7 @@ import type { Heading } from '@/types';
 import { siteConfig } from '@/config';
 import { generateProjectSEO } from '@/utils/seo';
 import { optimizePostImagePath, optimizeContentImagePath } from '@/utils/images';
-import { processWikilinksInHTML } from '@/utils/internallinks';
+import { processWikilinksInHTML, resolveWikilinkTargets } from '@/utils/internallinks';
 import { getCollection } from 'astro:content';
 import { shouldShowPost, processPost, generateTOC, getAdjacentPosts, formatDate, formatDateMobile, isValidDate } from '@/utils/markdown';
 import { hasProjectCategories } from '@/utils/categories';
@@ -84,6 +84,7 @@ const structuredData = {
 // Get all posts for wikilink resolution
 const allPosts = await getCollection('posts');
 const visiblePosts = allPosts.filter(p => shouldShowPost(p as any, isDev));
+const wikilinkTargets = resolveWikilinkTargets(visiblePosts as any, project.body);
 
 // Get all projects to check if any have categories
 const allProjectsForCategories = await getCollection('projects');
@@ -356,7 +357,7 @@ const { prev: prevProject, next: nextProject } = getAdjacentPosts(visibleProject
   </div>
 
   <Fragment slot="scripts">
-    <script define:vars={{ posts: visiblePosts, commentsEnabled: siteConfig.postOptions.comments.enabled, postTitle: project.data.title, postSlug: project.id }}>
+    <script define:vars={{ wikilinkTargets, commentsEnabled: siteConfig.postOptions.comments.enabled, postTitle: project.data.title, postSlug: project.id }}>
       // Remove duplicate H1 from project content (since we render it in header)
       document.addEventListener('DOMContentLoaded', function() {
         const projectContent = document.getElementById('project-content');
@@ -444,22 +445,8 @@ const { prev: prevProject, next: nextProject } = getAdjacentPosts(visibleProject
               .replace(/-+/g, '-')
               .replace(/^-+|-+$/g, '');
 
-            // Helper function to create slug from title (same as resolveWikilink logic)
-            const createSlugFromTitle = (title) => {
-              return title.toLowerCase()
-                .replace(/[^a-z0-9\s-]/g, '')
-                .replace(/\s+/g, '-')
-                .replace(/-+/g, '-')
-                .replace(/^-+|-+$/g, '');
-            };
-
-            // First try exact id match (Astro v6 uses id, not slug)
-            let post = posts.find(p => p.id === slug);
-            
-            // If not found, try title match (for wikilinks that use post titles)
-            if (!post) {
-              post = posts.find(p => createSlugFromTitle(p.data.title) === slug);
-            }
+            // Targets are resolved at build time (see resolveWikilinkTargets)
+            const post = wikilinkTargets[slug];
 
           if (post) {
             // Update href
@@ -478,7 +465,7 @@ const { prev: prevProject, next: nextProject } = getAdjacentPosts(visibleProject
               // Keep currentDisplayText as-is
             } else {
               // Naked wikilink: [[link]] - use post title
-              link.textContent = post.data.title;
+              link.textContent = post.title;
             }
           } else {
             // Mark as broken link

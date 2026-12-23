@@ -14,6 +14,7 @@ import especialAnetoBanner from '@/content/especialAneto.jpg';
 import { withBase } from '@/utils/base-url';
 import HomeGraph from '@/components/HomeGraph.astro';
 import { getLatestPano360 } from '@/utils/pano360';
+import { getInstagramPosts } from '@/utils/instagram';
 import type { Post } from '@/types';
 
 const allPosts = await getCollection('posts');
@@ -238,8 +239,7 @@ if (!latestMiniPlanetLink) {
 const instagramLink = siteConfig.navigation.social.find(
   social => /instagram/i.test(social.title)
 )?.url || '#';
-const instagramAccessToken = import.meta.env.PUBLIC_INSTAGRAM_ACCESS_TOKEN || '';
-const instafeedScriptUrl = 'https://unpkg.com/instafeed.js@2.1.0/dist/instafeed.min.js';
+const instagramPosts = getInstagramPosts();
 
 const youtubeLink = siteConfig.navigation.social.find(
   social => /youtube/i.test(social.title)
@@ -345,98 +345,6 @@ const structuredData = {
 <BaseLayout seoData={seoData}>
 
   <Fragment slot="head">
-    <script is:inline define:vars={{ instagramAccessToken, instafeedScriptUrl }}>
-      (() => {
-        const instagramToken = (instagramAccessToken || '').trim();
-        const loadInstafeedScript = () => new Promise((resolve, reject) => {
-          if (window.Instafeed) {
-            resolve(window.Instafeed);
-            return;
-          }
-          const existingScript = document.querySelector('[data-instafeed-script]');
-          if (existingScript) {
-            existingScript.addEventListener('load', () => resolve(window.Instafeed));
-            existingScript.addEventListener('error', reject, { once: true });
-            return;
-          }
-          const script = document.createElement('script');
-          script.src = instafeedScriptUrl;
-          script.async = true;
-          script.defer = true;
-          script.dataset.instafeedScript = 'true';
-          script.onload = () => resolve(window.Instafeed);
-          script.onerror = () => reject(new Error('No se pudo cargar Instafeed.js'));
-          document.head.appendChild(script);
-        });
-
-        const renderInstagramFeed = async () => {
-          const feed = document.querySelector('[data-instagram-feed]');
-          if (!feed) return;
-          const loadingState = feed.querySelector('[data-instagram-loading]');
-          const animateInstagramFeed = () => {
-            const posts = feed.querySelectorAll('.instagram-post');
-            posts.forEach((post, index) => {
-              post.classList.remove('instagram-post-enter');
-              post.style.animationDelay = `${index * 70}ms`;
-            });
-            requestAnimationFrame(() => {
-              posts.forEach((post) => post.classList.add('instagram-post-enter'));
-            });
-          };
-          const fallback = document.querySelector('[data-instagram-fallback]');
-          if (!instagramToken) {
-            if (loadingState) loadingState.classList.add('hidden');
-            if (fallback) fallback.classList.remove('hidden');
-            return;
-          }
-          try {
-            const Instafeed = await loadInstafeedScript();
-            if (!Instafeed) return;
-            feed.innerHTML = '';
-            const instafeed = new Instafeed({
-              accessToken: instagramToken,
-              limit: 5,
-              target: 'home-instafeed',
-              template: `
-                <a href="{{link}}" target="_blank" rel="noopener noreferrer" class="instagram-post" role="listitem" aria-label="Ver {{caption}}">
-                  <img src="{{image}}" alt="{{caption}}" loading="lazy" decoding="async" class="instagram-post-thumb" width="400" height="400" />
-                </a>
-              `,
-              after: () => {
-                animateInstagramFeed();
-                if (loadingState) loadingState.classList.add('hidden');
-                if (fallback) fallback.classList.add('hidden');
-              },
-              error: () => {
-                if (loadingState) loadingState.classList.add('hidden');
-                if (fallback) fallback.classList.remove('hidden');
-              },
-            });
-            instafeed.run();
-          } catch {
-            if (loadingState) loadingState.classList.add('hidden');
-            if (fallback) fallback.classList.remove('hidden');
-          }
-        };
-
-        // Expose a global initializer so BaseLayout can re-run this widget on SPA navigations.
-        function initializeHomeInstagramFeed() {
-          const feed = document.querySelector('[data-instagram-feed]');
-          if (feed) {
-            renderInstagramFeed();
-          }
-        }
-
-        window.initializeHomeInstagramFeed = initializeHomeInstagramFeed;
-
-        // DOMContentLoaded (primera carga)
-        if (document.readyState === 'loading') {
-          document.addEventListener('DOMContentLoaded', initializeHomeInstagramFeed);
-        } else {
-          initializeHomeInstagramFeed();
-        }
-      })();
-    </script>
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
     {latestPostImage && (
       <link rel="preload" as="image" href={latestPostImage.preloadHref} fetchpriority="high" />
@@ -611,24 +519,35 @@ const structuredData = {
             <h3>Instagram</h3>
           </div>
           <p>¿Prefieres el Instagram? Fotos y Reels de Albertroid...</p>
-          <div
-            id="home-instafeed"
-            class="instagram-row"
-            role="list"
-            aria-label="Ultimas publicaciones de Instagram"
-            data-instagram-feed
-          >
-            <p class="instagram-loading" data-instagram-loading>Cargando las últimas publicaciones...</p>
-          </div>
-          <a
-            href={instagramLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="island-link"
-            data-instagram-fallback
-          >
-            <span class="island-cta">Ir a Instagram</span>
-          </a>
+          {instagramPosts.length > 0 ? (
+            <div class="instagram-row" role="list" aria-label="Ultimas publicaciones de Instagram">
+              {instagramPosts.map((post, index) => (
+                <a
+                  href={post.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="instagram-post instagram-post-enter"
+                  style={`animation-delay: ${index * 70}ms`}
+                  role="listitem"
+                  aria-label={`Ver ${post.caption || 'publicación de Instagram'}`}
+                >
+                  <img
+                    src={withBase(post.image)}
+                    alt={post.caption}
+                    loading="lazy"
+                    decoding="async"
+                    class="instagram-post-thumb"
+                    width="400"
+                    height="400"
+                  />
+                </a>
+              ))}
+            </div>
+          ) : (
+            <a href={instagramLink} target="_blank" rel="noopener noreferrer" class="island-link">
+              <span class="island-cta">Ir a Instagram</span>
+            </a>
+          )}
         </div>
 
         <div class="social-island youtube-widget" data-no-swup>
@@ -1270,17 +1189,6 @@ const structuredData = {
     grid-template-columns: repeat(5, minmax(0, 1fr));
     grid-auto-rows: 1fr;
     gap: 0.55rem;
-  }
-
-  .instagram-loading {
-    grid-column: 1 / -1;
-    margin: 0;
-    padding: 0.85rem 0.9rem;
-    border-radius: 0.75rem;
-    border: 1px dashed rgb(var(--color-primary-300));
-    color: rgb(var(--color-primary-700));
-    background: rgb(var(--color-primary-100) / 0.45);
-    font-size: 0.92rem;
   }
 
   :global(.instagram-post) {

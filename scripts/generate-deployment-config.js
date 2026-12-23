@@ -1054,18 +1054,31 @@ async function collectLegacyWordPressRedirects() {
   return rules;
 }
 
-// Cloudflare Workers static assets read dist/_redirects (limit: 2000 static rules)
+// Cloudflare reads _redirects from the published assets directory (limit: 2000 static rules).
+// @astrojs/cloudflare publishes dist/client; plain static builds publish dist.
 async function writeCloudflareLegacyRedirects(aliasRedirects) {
-  const distPath = path.join(__dirname, '..', 'dist');
+  let assetsPath = path.join(__dirname, '..', 'dist');
   try {
-    await fs.access(distPath);
+    await fs.access(assetsPath);
   } catch {
     return; // Not a build run (e.g. dev), nothing to write
   }
+  try {
+    await fs.access(path.join(assetsPath, 'client'));
+    assetsPath = path.join(assetsPath, 'client');
+  } catch {
+    // No client/ folder: static build served directly from dist
+  }
+  const assetsLabel = path.relative(path.join(__dirname, '..'), assetsPath).replaceAll(path.sep, '/');
 
   const rules = await collectLegacyWordPressRedirects();
   for (const redirect of aliasRedirects) {
-    if (redirect.from !== redirect.to) rules.set(redirect.from, redirect.to);
+    // Rules match exactly, so cover the URL with and without trailing slash
+    const from = redirect.from.replace(/\/+$/, '');
+    const to = redirect.to.replace(/\/+$/, '');
+    if (!from || from === to) continue;
+    rules.set(from, `${to}/`);
+    rules.set(`${from}/`, `${to}/`);
   }
 
   const lines = [];
@@ -1078,11 +1091,11 @@ async function writeCloudflareLegacyRedirects(aliasRedirects) {
   }
 
   if (DRY_RUN) {
-    log.info(`📝 [DRY RUN] Would write dist/_redirects with ${lines.length} rules`);
+    log.info(`📝 [DRY RUN] Would write ${assetsLabel}/_redirects with ${lines.length} rules`);
     return;
   }
-  await fs.writeFile(path.join(distPath, '_redirects'), lines.join('\n') + '\n', 'utf-8');
-  log.info(`📝 Wrote dist/_redirects with ${lines.length} rules (WordPress legacy + aliases)`);
+  await fs.writeFile(path.join(assetsPath, '_redirects'), lines.join('\n') + '\n', 'utf-8');
+  log.info(`📝 Wrote ${assetsLabel}/_redirects with ${lines.length} rules (WordPress legacy + aliases)`);
 }
 
 // Run the script

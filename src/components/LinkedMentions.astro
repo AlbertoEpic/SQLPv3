@@ -2,6 +2,7 @@
 import type { Post, LinkedMention } from '@/types';
 import { findLinkedMentions } from '@/utils/internallinks';
 import { getCollection } from 'astro:content';
+import { shouldShowPost } from '@/utils/markdown';
 import { getFeature, siteConfig } from '@/config';
 import Icon from './Icon.astro';
 
@@ -14,7 +15,8 @@ const isCompact = (siteConfig.postOptions.linkedMentions as any).linkedMentionsC
 import { withBase } from '@/utils/base-url';
 
 // Get all posts and pages to find linked mentions
-const posts = await getCollection('posts');
+const isDev = import.meta.env.DEV;
+const posts = (await getCollection('posts')).filter((post) => shouldShowPost(post as any, isDev));
 const pages = await getCollection('pages');
 const linkedMentions = findLinkedMentions(posts as any[], currentSlug, posts as any[], pages as any[]);
 

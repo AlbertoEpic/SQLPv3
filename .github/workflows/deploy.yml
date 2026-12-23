@@ -51,12 +51,12 @@ jobs:
      
       - name: Refresh Instagram token for this build
         env:
-          PUBLIC_INSTAGRAM_ACCESS_TOKEN: ${{ secrets.PUBLIC_INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN || secrets.PUBLIC_INSTAGRAM_ACCESS_TOKEN }}
         run: |
           node <<'NODE'
           const fs = require('node:fs');
 
-          const current = (process.env.PUBLIC_INSTAGRAM_ACCESS_TOKEN || '').trim();
+          const current = (process.env.INSTAGRAM_ACCESS_TOKEN || '').trim();
           const githubEnv = process.env.GITHUB_ENV;
 
           async function main() {
@@ -65,8 +65,8 @@ jobs:
             }
 
             if (!current) {
-              fs.appendFileSync(githubEnv, 'PUBLIC_INSTAGRAM_ACCESS_TOKEN=\n');
-              console.log('PUBLIC_INSTAGRAM_ACCESS_TOKEN is empty. Build will continue without Instagram feed.');
+              fs.appendFileSync(githubEnv, 'INSTAGRAM_ACCESS_TOKEN=\n');
+              console.log('INSTAGRAM_ACCESS_TOKEN is empty. Build will continue without Instagram feed.');
               return;
             }
 
@@ -84,10 +84,11 @@ jobs:
                 throw new Error(err);
               }
 
-              fs.appendFileSync(githubEnv, 'PUBLIC_INSTAGRAM_ACCESS_TOKEN=' + refreshed + '\n');
+              console.log('::add-mask::' + refreshed);
+              fs.appendFileSync(githubEnv, 'INSTAGRAM_ACCESS_TOKEN=' + refreshed + '\n');
               console.log('Instagram token refreshed for this build.');
             } catch (error) {
-              fs.appendFileSync(githubEnv, 'PUBLIC_INSTAGRAM_ACCESS_TOKEN=' + current + '\n');
+              fs.appendFileSync(githubEnv, 'INSTAGRAM_ACCESS_TOKEN=' + current + '\n');
               console.log('Instagram token refresh failed. Using existing token for this build. ' + error.message);
             }
           }

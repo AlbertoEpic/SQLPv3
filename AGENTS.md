@@ -579,6 +579,11 @@ List dynamic endpoint paths in `assets.run_worker_first` so they reach the Worke
 instead of the static `not_found_handling` page.
 Keep `astro/app/manifest` in Vite's `optimizeDeps.include`: the Cloudflare dev
 Worker needs it pre-optimized to avoid replacing an Astro SSR chunk during startup.
+The adapter publishes `dist/client`, so `_redirects` must be written there, not in `dist/`.
+Never pass whole collections to `define:vars`: they are inlined in every page. Wikilinks use
+`resolveWikilinkTargets()` to send only the links present in that page.
+The home Instagram feed is downloaded by `scripts/fetch-instagram.mjs` into `public/instagram/`
+(gitignored). Never read the token from `src/`: anything named `PUBLIC_*` can reach the browser.
 Legacy WordPress query redirects are handled in `src/middleware.ts`. The deployment
 config generator updates Wrangler's `compatibility_date` during builds, so preserve
 the configured date when making manual Wrangler changes.
