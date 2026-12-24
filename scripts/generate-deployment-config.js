@@ -1099,6 +1099,31 @@ async function writeCloudflareLegacyRedirects(aliasRedirects) {
   }
   await fs.writeFile(path.join(assetsPath, '_redirects'), lines.join('\n') + '\n', 'utf-8');
   log.info(`📝 Wrote ${assetsLabel}/_redirects with ${lines.length} rules (WordPress legacy + aliases)`);
+  await writeCloudflareSecurityHeaders(path.join(assetsPath, '_headers'));
+}
+
+// Security headers for every page and asset served by Cloudflare.
+// The CSP has no script-src/frame-src on purpose: posts embed maps and videos from many hosts.
+const CLOUDFLARE_SECURITY_HEADERS = `/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: base-uri 'self'; object-src 'none'; frame-ancestors 'self'
+`;
+
+// Appended after the build, because the Astro adapter writes its own rule for /_assets/* in _headers
+async function writeCloudflareSecurityHeaders(headersPath) {
+  let existing = '';
+  try {
+    existing = await fs.readFile(headersPath, 'utf-8');
+  } catch {
+    // The adapter did not generate the file
+  }
+  if (existing.includes(CLOUDFLARE_SECURITY_HEADERS)) return;
+  const separator = existing ? `${existing.trimEnd()}\n\n` : '';
+  await fs.writeFile(headersPath, separator + CLOUDFLARE_SECURITY_HEADERS, 'utf-8');
+  log.info('📝 Added security headers to _headers');
 }
 
 // Run the script

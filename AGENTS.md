@@ -594,6 +594,9 @@ instead of the static `not_found_handling` page.
 Keep `astro/app/manifest` in Vite's `optimizeDeps.include`: the Cloudflare dev
 Worker needs it pre-optimized to avoid replacing an Astro SSR chunk during startup.
 The adapter publishes `dist/client`, so `_redirects` must be written there, not in `dist/`.
+Security headers are appended to `dist/client/_headers` by `generate-deployment-config.js`. Don't add
+`script-src`/`frame-src` to that CSP without listing every embed host used in posts. The top-level `csp`
+block in `astro.config.mjs` has no effect on the published site.
 Never pass whole collections to `define:vars`: they are inlined in every page. Wikilinks use
 `resolveWikilinkTargets()` to send only the links present in that page.
 The home Instagram feed is downloaded by `scripts/fetch-instagram.mjs` into `public/instagram/`

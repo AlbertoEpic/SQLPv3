@@ -22,6 +22,7 @@ function getAllMarkdownFiles(dir) {
     const fullPath = path.join(dir, item);
     const stat = fs.statSync(fullPath);
     
+    if (item === '.obsidian') continue;
     if (stat.isDirectory()) {
       files.push(...getAllMarkdownFiles(fullPath));
     } else if (item.endsWith('.md')) {
@@ -32,145 +33,96 @@ function getAllMarkdownFiles(dir) {
   return files;
 }
 
+// Paths are compared with their exact case, as the production server (Linux) does
+const publicDir = path.join(projectRoot, 'public');
+const directoryCache = new Map();
+
+function fileExists(filePath) {
+  const dir = path.dirname(filePath);
+  if (!directoryCache.has(dir)) {
+    const names = fs.existsSync(dir) ? fs.readdirSync(dir) : [];
+    directoryCache.set(dir, new Set(names.map((name) => name.normalize('NFC'))));
+  }
+  return directoryCache.get(dir).has(path.basename(filePath).normalize('NFC'));
+}
+
+// sync-images.js publishes a .webp copy of these formats, so posts may reference either one
+const CONVERTIBLE = ['.jpg', '.jpeg', '.png', '.gif', '.bmp', '.tiff', '.tif'];
+
+function imageExists(filePath) {
+  if (fileExists(filePath)) return true;
+  if (!/\.webp$/i.test(filePath)) return false;
+  return CONVERTIBLE.some((ext) => fileExists(filePath.replace(/\.webp$/i, ext)));
+}
+
+// Blank out code, keeping line breaks so line numbers stay correct
+function removeCode(content) {
+  return content
+    .replace(/^(```|~~~)[\s\S]*?^\1/gm, (block) => block.replace(/[^\n]/g, ' '))
+    .replace(/`[^`\n]+`/g, (code) => ' '.repeat(code.length));
+}
+
 // Extract image references from markdown content
-function extractImageReferences(content) {
+function extractImageReferences(rawContent) {
+  const content = removeCode(rawContent.replace(/\r\n/g, '\n'));
   const images = [];
-  
-  // Match markdown images ![alt](src)
-  const markdownImages = content.match(/!\[([^\]]*)\]\(([^)]+)\)/g) || [];
-  for (const match of markdownImages) {
-    const src = match.match(/!\[[^\]]*\]\(([^)]+)\)/)[1];
-    images.push({ type: 'markdown', src, line: content.substring(0, content.indexOf(match)).split('\n').length });
+  const add = (type, src, index) => {
+    images.push({ type, src: src.trim(), line: content.substring(0, index).split('\n').length });
+  };
+
+  // Markdown images ![alt](src "title"), also with Obsidian brackets: ![alt]([[src]])
+  for (const match of content.matchAll(/!\[[^\]]*\]\(((?:[^()\n]|\([^()\n]*\))+)\)/g)) {
+    add('markdown', match[1].replace(/\s+["'][^"']*["']\s*$/, ''), match.index);
   }
-  
-  // Match wikilink images ![[src]]
-  const wikilinkImages = content.match(/!\[\[([^\]]+)\]\]/g) || [];
-  for (const match of wikilinkImages) {
-    const src = match.match(/!\[\[([^\]]+)\]\]/)[1];
-    images.push({ type: 'wikilink', src, line: content.substring(0, content.indexOf(match)).split('\n').length });
+
+  // Wikilink images ![[src]]
+  for (const match of content.matchAll(/!\[\[([^\]]+)\]\]/g)) add('wikilink', match[1], match.index);
+
+  // Frontmatter covers
+  const frontmatter = content.match(/^---\n([\s\S]*?)\n---/)?.[0] ?? '';
+  for (const match of frontmatter.matchAll(/^(?:image|heroImage):[ \t]*(\S.*)$/gm)) {
+    const src = match[1].trim().replace(/^(["'])(.*)\1$/, '$2');
+    if (src) add('frontmatter', src, match.index);
   }
-  
-  // Match frontmatter images
-  const frontmatterMatch = content.match(/^---\n([\s\S]*?)\n---/);
-  if (frontmatterMatch) {
-    const frontmatter = frontmatterMatch[1];
-    const imageMatch = frontmatter.match(/^image:\s*["']?([^"'\n]+)["']?/m);
-    if (imageMatch) {
-      images.push({ type: 'frontmatter', src: imageMatch[1], line: 1 });
-    }
-  }
-  
+
   return images;
 }
 
 // Check if image exists
 function checkImageExists(imageSrc, filePath) {
-  // Handle different image path formats
-  let imagePath = imageSrc;
-  
-  // Remove Obsidian brackets
-  if (imagePath.startsWith('[[') && imagePath.endsWith(']]')) {
-    imagePath = imagePath.slice(2, -2);
+  // Remove Obsidian brackets and size (image.jpg|300)
+  let imagePath = imageSrc.replace(/^\[\[(.*)\]\]$/, '$1').split('|')[0].trim();
+
+  // External URLs and embedded data are not checked
+  if (/^(https?:)?\/\/|^data:/i.test(imagePath)) return { exists: true, path: imagePath };
+
+  imagePath = imagePath.replace(/[?#].*$/, '');
+  try {
+    imagePath = decodeURIComponent(imagePath);
+  } catch {
+    // Not an encoded path (e.g. "100%.jpg"): use it as is
   }
-  
-  // Determine content type and folder structure
-  const isPostsFile = filePath.includes('posts');
-  const isPagesFile = filePath.includes('pages');
-  const isProjectsFile = filePath.includes('projects');
-  const isDocsFile = filePath.includes('docs');
-  const isFolderBasedPost = filePath.endsWith('index.md') && isPostsFile;
-  const isFolderBasedProject = filePath.endsWith('index.md') && isProjectsFile;
-  const isFolderBasedDoc = filePath.endsWith('index.md') && isDocsFile;
-  
-  // 1. Check in the same folder as the markdown file (for folder-based content)
-  if (isFolderBasedPost || isFolderBasedProject || isFolderBasedDoc) {
-    const contentDir = path.dirname(filePath);
-    const sameFolderPath = path.join(contentDir, imagePath);
-    if (fs.existsSync(sameFolderPath)) {
-      return { exists: true, path: sameFolderPath };
-    }
-    
-    // Check in /attachments/ subfolder within the content folder
-    const imagesSubfolderPath = path.join(contentDir, 'images', imagePath);
-    if (fs.existsSync(imagesSubfolderPath)) {
-      return { exists: true, path: imagesSubfolderPath };
-    }
-  }
-  
-  // 2. Check in general images directory for each content type
-  if (isPostsFile) {
-    const generalImagesPath = path.join(projectRoot, 'src', 'content', 'posts', 'images', imagePath);
-    if (fs.existsSync(generalImagesPath)) {
-      return { exists: true, path: generalImagesPath };
-    }
-  }
-  
-  if (isPagesFile) {
-    const generalImagesPath = path.join(projectRoot, 'src', 'content', 'pages', 'images', imagePath);
-    if (fs.existsSync(generalImagesPath)) {
-      return { exists: true, path: generalImagesPath };
-    }
-  }
-  
-  if (isProjectsFile) {
-    const generalImagesPath = path.join(projectRoot, 'src', 'content', 'projects', 'images', imagePath);
-    if (fs.existsSync(generalImagesPath)) {
-      return { exists: true, path: generalImagesPath };
-    }
-  }
-  
-  if (isDocsFile) {
-    const generalImagesPath = path.join(projectRoot, 'src', 'content', 'docs', 'images', imagePath);
-    if (fs.existsSync(generalImagesPath)) {
-      return { exists: true, path: generalImagesPath };
-    }
-  }
-  
-  // 3. Check in public directory (for synced images)
-  if (isFolderBasedPost) {
-    const postSlug = path.basename(path.dirname(filePath));
-    const publicPath = path.join(projectRoot, 'public', 'posts', postSlug, imagePath);
-    if (fs.existsSync(publicPath)) {
-      return { exists: true, path: publicPath };
-    }
-  }
-  
-  if (isFolderBasedProject) {
-    const projectSlug = path.basename(path.dirname(filePath));
-    const publicPath = path.join(projectRoot, 'public', 'projects', projectSlug, imagePath);
-    if (fs.existsSync(publicPath)) {
-      return { exists: true, path: publicPath };
-    }
-  }
-  
-  if (isFolderBasedDoc) {
-    const docSlug = path.basename(path.dirname(filePath));
-    const publicPath = path.join(projectRoot, 'public', 'docs', docSlug, imagePath);
-    if (fs.existsSync(publicPath)) {
-      return { exists: true, path: publicPath };
-    }
-  }
-  
-  // Handle absolute paths (starting with /)
+
+  // Audio, video, PDF and note embeds are not images
+  if (!/\.(jpe?g|png|gif|webp|svg|bmp|tiff?|avif|ico)$/i.test(imagePath)) return { exists: true, path: imagePath };
+
   if (imagePath.startsWith('/')) {
-    const publicPath = path.join(projectRoot, 'public', imagePath);
-    if (fs.existsSync(publicPath)) {
-      return { exists: true, path: publicPath };
-    }
+    const publicPath = path.join(publicDir, imagePath);
+    return { exists: imageExists(publicPath), path: publicPath };
   }
-  
-  // Handle relative paths from public directory
-  const publicPath = path.join(projectRoot, 'public', imagePath);
-  if (fs.existsSync(publicPath)) {
-    return { exists: true, path: publicPath };
-  }
-  
-  // Handle external URLs (don't check these)
-  if (imagePath.startsWith('http://') || imagePath.startsWith('https://')) {
-    return { exists: true, path: imagePath };
-  }
-  
-  return { exists: false, path: imagePath };
+
+  // Same folder as the file, or the attachments folder of its content type (src/content/{type})
+  const contentDir = path.join(projectRoot, 'src', 'content');
+  const fileDir = path.dirname(filePath);
+  const typeDir = path.join(contentDir, path.relative(contentDir, filePath).split(path.sep)[0]);
+  const candidates = [
+    path.join(fileDir, imagePath),
+    path.join(fileDir, 'attachments', imagePath),
+    path.join(typeDir, imagePath),
+    path.join(typeDir, 'attachments', imagePath),
+  ];
+  const found = candidates.find(imageExists);
+  return { exists: Boolean(found), path: found ?? candidates[0] };
 }
 
 // Main function
@@ -178,7 +130,8 @@ function main() {
   console.log('🔍 Checking for missing images...\n');
   
   const contentDir = path.join(projectRoot, 'src', 'content');
-  const markdownFiles = getAllMarkdownFiles(contentDir);
+  // Files directly in src/content are vault notes, not published pages
+  const markdownFiles = getAllMarkdownFiles(contentDir).filter((file) => path.dirname(file) !== contentDir);
   
   let totalImages = 0;
   let missingImages = 0;
@@ -187,6 +140,7 @@ function main() {
   for (const filePath of markdownFiles) {
     const content = fs.readFileSync(filePath, 'utf-8');
     const images = extractImageReferences(content);
+    const isDraft = /^---\r?\n(?:(?!---).*\r?\n)*?draft:\s*true\b/.test(content);
     
     for (const image of images) {
       totalImages++;
@@ -199,6 +153,7 @@ function main() {
           file: relativePath,
           line: image.line,
           type: image.type,
+          isDraft,
           src: image.src,
           expectedPath: result.path
         });
@@ -209,13 +164,14 @@ function main() {
   // Report results
   console.log(`📊 Summary:`);
   console.log(`   Total images: ${totalImages}`);
-  console.log(`   Missing images: ${missingImages}`);
+  const inDrafts = missingImageDetails.filter((detail) => detail.isDraft).length;
+  console.log(`   Missing images: ${missingImages} (${inDrafts} in drafts)`);
   console.log(`   Found images: ${totalImages - missingImages}\n`);
   
   if (missingImages > 0) {
     console.log('❌ Missing images:');
     for (const detail of missingImageDetails) {
-      console.log(`   ${detail.file}:${detail.line} (${detail.type})`);
+      console.log(`   ${detail.file}:${detail.line} (${detail.type})${detail.isDraft ? ' [draft, not published]' : ''}`);
       console.log(`     ${detail.src}`);
       console.log(`     Expected: ${detail.expectedPath}\n`);
     }

@@ -46,7 +46,7 @@ jobs:
       - name: Install pnpm globally via npm
         run: |
           if ! command -v pnpm &> /dev/null; then
-            npm install -g pnpm@12.4.2 || true
+            npm install -g pnpm@12.30.1 || true
           fi
      
       - name: Refresh Instagram token for this build
@@ -108,7 +108,7 @@ jobs:
      
       - name: Install dependencies with pnpm
         run: |
-          npm install -g pnpm@12.4.2
+          npm install -g pnpm@12.30.1
           pnpm install
     
       - name: Type check
