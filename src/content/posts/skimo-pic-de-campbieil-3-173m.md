@@ -1,6 +1,6 @@
 ---
 title: "Skimo: pic de Campbieil (3.173m)"
-heroImage: https://pano360.soloquedalopeor.com/wp-content/uploads/2023/04/Campbieil.jpg
+heroImage: attachments/pic-de-campbieil-3-173m.webp
 pubDate: 2023-04-06T09:07:01Z
 updatedDate: 2023-05-12T09:10:26Z
 draft: false
