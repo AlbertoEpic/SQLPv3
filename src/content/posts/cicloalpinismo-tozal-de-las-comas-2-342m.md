@@ -30,23 +30,6 @@ Y para terminar, te dejamos con unas pocas imágenes de la actividad.
 
 (Muchas gracias a Myriam por sus fotos!)
 
-#gallery-1 {
-margin: auto;
-}
-#gallery-1 .gallery-item {
-float: left;
-margin-top: 10px;
-text-align: center;
-width: 33%;
-}
-#gallery-1 img {
-border: 2px solid #cfcfcf;
-}
-#gallery-1 .gallery-caption {
-margin-left: 0;
-}
-/* see gallery_shortcode() in wp-includes/media.php */
-
 [https://i.imgur.com/8DmhjHg.jpg](https://i.imgur.com/8DmhjHg.jpg)
 
 [https://i.imgur.com/K8xKHQi.jpg](https://i.imgur.com/K8xKHQi.jpg)

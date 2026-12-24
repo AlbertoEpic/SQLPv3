@@ -26,8 +26,9 @@ Un viento bastante desagradable le hace cambiar de opinión: en lugar de seguir 
 Este es el tramo del recorrido de descenso que queda oculto en la anterior foto.
 ![Imagen](https://i.imgur.com/zQtW4xr.jpg)
 Cima del pico Tres GíƒÂ¼egas. Con un inesperado y providencial 'palote' donde colocar el trípode para la foto esférica (A continuación)
-<iframe width="100%" height="400" allowfullscreen style="border-style:none;" src="https://pano360.soloquedalopeor.com/pannellum/pannellum.htm#panorama=https://i.imgur.com/5XBx83x.jpg&title=Pico%20Tres%20GíƒÂ¼egas%20(2.303m)&author=Alberto%20Lafarga&autoLoad=true">
-</iframe>
+
+[Ver la foto esférica: Pico Tres Güegas (2.303m)](https://pano360.soloquedalopeor.com/productos/tres-guegas-2-303m/)
+
 Aprovechamos para adelantarte que SQLP está desarrollando una web dedicada a las fotos esféricas etiquetadas, y podrás disfrutar de ella ení‚Â [pano360.soloquedalopeor.com](http://pano360.soloquedalopeor.com)Hemos añadido el track a nuestra base de datos, por si te apetece repetir la ruta. Puedes verlo a continuación:
 <iframe src="https://www.gpsies.com/mapOnly.do?fileId=mmcjqzjzaxvmpvhc" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
 

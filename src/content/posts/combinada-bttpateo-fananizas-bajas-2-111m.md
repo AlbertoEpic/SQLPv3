@@ -18,7 +18,8 @@ Hace ya dos semanas que el equipo inasequible al desaliento formado por los espe
 El resultado fue la ascensión al pico Fañanizas Bajas. Eso sí, mantuvieron todo lo demás: formato (Aproximación en BTT + Tramo final a pie), foto esférica y videoreportaje a vista de drone. Te ofrecemos a continuación todos estos jugosos contenidos:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/8Ad_VOquHY8" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-<iframe width="600" height="600" allowfullscreen="" style="border-style:none;" src="https://pano360.soloquedalopeor.com/pannellum/pannellum.htm#panorama=https://i.imgur.com/uMfCISK.jpg&title=Fa%C3%B1anizas%20Bajas%20(2.111m)&author=Alberto%20Lafarga&autoLoad=true"></iframe>
+
+[Ver la foto esférica: Fañanizas Bajas (2.111m)](https://pano360.soloquedalopeor.com/productos/fananizas-bajas-2-111m/)
 
 Añadimos a nuestra base de datos el track de la ascensión, pero editado para continuar y llegar hasta el Fañanizas Altas. El regreso, por el mismo camino:
 

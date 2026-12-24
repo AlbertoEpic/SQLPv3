@@ -25,42 +25,9 @@ Ya sólo resta bajar hasta las bicis y disfrutar como enanos sin dar una pedalad
 
 Sobre estas líneas puedes ver un breve videoreportaje de la actividad, incluyendo imágenes aéreas desde la cima... Y debajo, el panorama del que se podía disfrutar allí arriba, una limpia mañana con alerta de tormentas.
 
-<iframe width="100%" height="400" allowfullscreen="" style="border-style:none;" src="https://pano360.soloquedalopeor.com/pannellum/pannellum.htm#panorama=https://i.imgur.com/8g1IIbo.jpg&title=Pico%20Musales%20(2.654m)&author=Alberto%20Lafarga&autoLoad=true">
-</iframe>
+[Ver la foto esférica: Pico Musales (2.654m)](https://pano360.soloquedalopeor.com/productos/pico-musales-2-654m/)
 
 A continuación puedes ver unas fotos de Myriam -Muchas gracias ;-)- realizadas durante la actividad matinal que nos ocupa:
-
-#gallery-1 {
-
-margin: auto;
-
-}
-
-#gallery-1 .gallery-item {
-
-float: left;
-
-margin-top: 10px;
-
-text-align: center;
-
-width: 33%;
-
-}
-
-#gallery-1 img {
-
-border: 2px solid #cfcfcf;
-
-}
-
-#gallery-1 .gallery-caption {
-
-margin-left: 0;
-
-}
-
-/* see gallery_shortcode() in wp-includes/media.php */
 
 [https://i.imgur.com/UTNJAYB.jpg](https://i.imgur.com/UTNJAYB.jpg)
 

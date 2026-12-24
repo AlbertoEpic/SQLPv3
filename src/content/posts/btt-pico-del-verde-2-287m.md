@@ -24,46 +24,13 @@ AlbertoEpic aprovechó para despegar el 'Albertdrone' y captar unas buenas imág
 
 Pero antes aprovechó a sacar una nueva foto esférica. Pretendí­a ser una remasterización a mayor calidad de la que ya constaba en nuestros archivos, pero el cielo muy nuboso impidió un resultado óptimo.
 
-<iframe width="100%" height="400" style="border-style: none;" allowfullscreen="allowfullscreen" src="https://pano360.soloquedalopeor.com/pannellum/pannellum.htm#panorama=https://i.imgur.com/NAHRMn9.jpg&title=Pico%20del%20Verde%20(2.287m)&author=Alberto%20Lafarga&autoLoad=true">
-</iframe>
+[Ver la foto esférica: Pico del Verde (2.287m)](https://pano360.soloquedalopeor.com/productos/pico-del-verde-2-287m-2020/)
 
 Te recordamos que puedes ver esta y muchas más en nuestro portal especí­fico de fotos esféricas:
 ![](attachments/logo_Pano360_600x150-300x80.webp)](https://pano360.soloquedalopeor.com)
 pano360.soloquedalopeor.com
 Y para terminar, te dejamos con unas pocas imágenes de la actividad.
 (Muchas gracias a Myriam por sus fotos!)
-
-#gallery-1 {
-
-margin: auto;
-
-}
-
-#gallery-1 .gallery-item {
-
-float: left;
-
-margin-top: 10px;
-
-text-align: center;
-
-width: 33%;
-
-}
-
-#gallery-1 img {
-
-border: 2px solid #cfcfcf;
-
-}
-
-#gallery-1 .gallery-caption {
-
-margin-left: 0;
-
-}
-
-/* see gallery_shortcode() in wp-includes/media.php */
 
  	[https://i.imgur.com/ZqijM83.jpg](https://i.imgur.com/ZqijM83.jpg)
  	Ascenso en la zona de la Paúl de Enmedio.
