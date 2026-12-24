@@ -6,6 +6,7 @@ import { shouldShowPost, sortPostsByDate, extractTags } from '@/utils/markdown';
 import { optimizePostImagePath } from '@/utils/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { withBase } from '@/utils/base-url';
+import { IMAGE_SIZES, responsiveImage } from '@/utils/responsive-images';
 
 // Get query parameters
 const url = new URL(Astro.request.url);
@@ -118,7 +119,7 @@ const seoData = {
                 data-filter-tags={Array.isArray(post.data.tags) ? post.data.tags.map(tag => tag.toLowerCase()).join('|') : ''}
               >
                 {post.data.image && (
-                  <img src={optimizePostImagePath(post.data.image, '100', post.id)} alt={post.data.imageAlt || post.data.title} class="w-[50px] h-[50px] object-cover rounded shadow-sm flex-shrink-0" loading="lazy" />
+                  <img src={optimizePostImagePath(post.data.image, '100', post.id)} {...responsiveImage(optimizePostImagePath(post.data.image, '100', post.id), IMAGE_SIZES.thumbnail)} alt={post.data.imageAlt || post.data.title} class="w-[50px] h-[50px] object-cover rounded shadow-sm flex-shrink-0" loading="lazy" />
                 )}
                 <div>
                   <h3 class="text-base font-semibold text-primary-900 dark:text-primary-50 group-hover:text-highlight-600 mb-0">{post.data.title}</h3>

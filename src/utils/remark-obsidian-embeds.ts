@@ -3,6 +3,7 @@ import type { Plugin } from 'unified';
 import type { Root, Image, Link } from 'mdast';
 import fs from 'node:fs';
 import path from 'node:path';
+import { IMAGE_SIZES, responsiveImage } from './responsive-images';
 function parseViewsFromBase(content: string) {
   const lines = content.split(/\r?\n/);
   const views: any[] = [];
@@ -215,12 +216,19 @@ export const remarkObsidianEmbeds: Plugin<[], Root> = () => {
           return;
         }
 
-        // For regular external images (including extensionless image endpoints),
+        // For regular images (local paths also reach this point; including extensionless image endpoints),
         // render a plain <img> so Astro does not try to optimize/parse remote image metadata.
         if (!extension || IMAGE_EXTENSIONS.includes(extension)) {
           const escapedUrl = escapeHtmlAttr(url);
           const escapedAlt = escapeHtmlAttr(alt);
-          const html = `<img src="${escapedUrl}" alt="${escapedAlt}" loading="lazy" decoding="async" />`;
+          // Several images in the same paragraph are shown side by side
+          const isGrid = parent.children.filter((child: any) =>
+            child.type === 'image' || (child.type === 'html' && child.value.startsWith('<img '))
+          ).length > 1;
+          const responsive = Object.entries(responsiveImage(url, isGrid ? IMAGE_SIZES.grid : IMAGE_SIZES.content))
+            .map(([name, value]) => ` ${name}="${escapeHtmlAttr(value)}"`)
+            .join('');
+          const html = `<img src="${escapedUrl}"${responsive} alt="${escapedAlt}" loading="lazy" decoding="async" />`;
           parent.children[index] = createHtmlNode(html);
           return;
         }

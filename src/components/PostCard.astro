@@ -4,6 +4,7 @@ import { formatDate, formatDateMobile, processMarkdown, calculateReadingTime, ge
 import { siteConfig, getPostCardAspectRatio } from '../config';
 import { getOptimizedFormat } from '@/utils/images';
 import ImageWrapper from './ImageWrapper.astro';
+import { IMAGE_SIZES } from '@/utils/responsive-images';
 
 interface Props {
   post: CollectionEntry<'posts'>;
@@ -81,6 +82,7 @@ const shouldShowCoverImage = (() => {
     {image && shouldShowCoverImage && (
       <div class="overflow-hidden rounded-t-lg bg-primary-100 dark:bg-primary-800" style={`aspect-ratio: ${getPostCardAspectRatio()};`}>
         <ImageWrapper
+          sizes={IMAGE_SIZES.card}
           src={(() => {
             // Clean the image path by removing Obsidian brackets
             let cleanImagePath = image;

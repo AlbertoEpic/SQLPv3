@@ -10,7 +10,7 @@
     "semantic_hash": ""
   },
   "astro.config.mjs": {
-    "mtime": 1798102149.6896908,
+    "mtime": 1798107582.1458032,
     "ast_hash": "49df3acd2eacfe3b2e224a655f19e42e",
     "semantic_hash": ""
   },
@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1798100169.8532057,
-    "ast_hash": "30c713a3c88ab7123468b31993b044f6",
+    "mtime": 1798107215.4820523,
+    "ast_hash": "cc2e408dfd730a0197e2234dfe6d3d69",
     "semantic_hash": ""
   },
   "public/scripts/category-filtering.js": {
@@ -125,8 +125,8 @@
     "semantic_hash": ""
   },
   "src/components/DocumentationCard.astro": {
-    "mtime": 1780332406.2961009,
-    "ast_hash": "72df728df448b446baa178f6932cc99f",
+    "mtime": 1798107215.4760535,
+    "ast_hash": "52063ef0aa7f55280da19f59ac111849",
     "semantic_hash": ""
   },
   "src/components/Footer.astro": {
@@ -170,8 +170,8 @@
     "semantic_hash": ""
   },
   "src/components/ImageWrapper.astro": {
-    "mtime": 1789842454.2044432,
-    "ast_hash": "6307b6cbe28c82c5443c2a57d6f7641b",
+    "mtime": 1798107215.4750519,
+    "ast_hash": "63a0b2ba51c1da0d1205ac494bff817e",
     "semantic_hash": ""
   },
   "src/components/LeafletMap.astro": {
@@ -200,13 +200,13 @@
     "semantic_hash": ""
   },
   "src/components/PostCard.astro": {
-    "mtime": 1779290939.7081063,
-    "ast_hash": "bafcb111cd6a05069f15064ee0b42287",
+    "mtime": 1798107215.4750519,
+    "ast_hash": "84012b3157bb114945b4b94050985de5",
     "semantic_hash": ""
   },
   "src/components/ProjectCard.astro": {
-    "mtime": 1782899283.9007266,
-    "ast_hash": "4e5c88fe8f2f1dde90b93a7799db91c8",
+    "mtime": 1798107215.4760535,
+    "ast_hash": "c5845fccb55c51774cf2bbd10855a05d",
     "semantic_hash": ""
   },
   "src/components/ProjectCategories.astro": {
@@ -705,23 +705,23 @@
     "semantic_hash": ""
   },
   "src/layouts/DocumentationLayout.astro": {
-    "mtime": 1780332406.2961009,
-    "ast_hash": "407c2b85b3f8a45df784261be02ff1a1",
+    "mtime": 1798107215.4790537,
+    "ast_hash": "cb728fb8eb26508b0cc1fb8aee89a929",
     "semantic_hash": ""
   },
   "src/layouts/PageLayout.astro": {
-    "mtime": 1779290940.6652775,
-    "ast_hash": "4717daa925636fd26a60c0314a958f31",
+    "mtime": 1798107215.4780545,
+    "ast_hash": "a239d2287fd7dd4e631d69f28d413d93",
     "semantic_hash": ""
   },
   "src/layouts/PostLayout.astro": {
-    "mtime": 1798100151.0988646,
-    "ast_hash": "21deddd4a8fc8e9127ff8b833dbe924e",
+    "mtime": 1798107215.4770527,
+    "ast_hash": "90f6cc5d3577a05be4fc2e8f3003222c",
     "semantic_hash": ""
   },
   "src/layouts/ProjectLayout.astro": {
-    "mtime": 1798047263.9477592,
-    "ast_hash": "f9f8f2f7ebcc29f4ffd482d3c325687a",
+    "mtime": 1798107215.4790537,
+    "ast_hash": "dc7282df897d344128571c3197113900",
     "semantic_hash": ""
   },
   "src/middleware.ts": {
@@ -790,8 +790,8 @@
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1798048146.7871475,
-    "ast_hash": "c078d6aa2895f8326815737e8e9559bc",
+    "mtime": 1798107215.4800527,
+    "ast_hash": "9c61b72ea047800d9a6b57e929d3e8b4",
     "semantic_hash": ""
   },
   "src/pages/llms.txt.ts": {
@@ -810,13 +810,13 @@
     "semantic_hash": ""
   },
   "src/pages/posts/filtroposts.astro": {
-    "mtime": 1780332866.509685,
-    "ast_hash": "4d7ea65d4769dfce392e2f4de5050e5a",
+    "mtime": 1798107215.4810524,
+    "ast_hash": "1caf67500971db30b20266f33ca9c4b1",
     "semantic_hash": ""
   },
   "src/pages/posts/index.astro": {
-    "mtime": 1796033607.9583664,
-    "ast_hash": "a3bddcffbee58bc2d29c0798414e11bb",
+    "mtime": 1798107215.4810524,
+    "ast_hash": "aab7326984b1db8daa566f45715ccf11",
     "semantic_hash": ""
   },
   "src/pages/posts/tag/[...tag].astro": {
@@ -930,8 +930,8 @@
     "semantic_hash": ""
   },
   "src/utils/rehype-image-attributes.ts": {
-    "mtime": 1779290940.6892815,
-    "ast_hash": "dccc13cbf3f3992c9f3122ac291803fc",
+    "mtime": 1798107668.6637971,
+    "ast_hash": "adc5821dd1a2e481b51f92b2a2d2655e",
     "semantic_hash": ""
   },
   "src/utils/rehype-mark.ts": {
@@ -985,8 +985,8 @@
     "semantic_hash": ""
   },
   "src/utils/remark-obsidian-embeds.ts": {
-    "mtime": 1779290940.693786,
-    "ast_hash": "c56dd39e99e02202e800017fe92a780f",
+    "mtime": 1798107703.5297132,
+    "ast_hash": "3ed166432f07af0266af0e9b847a66c5",
     "semantic_hash": ""
   },
   "src/utils/remark-obsidian-image-size.ts": {
@@ -1085,8 +1085,8 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1798105793.883185,
-    "ast_hash": "7e95b08d339fe395dfb6044273cc4596",
+    "mtime": 1798107232.0409408,
+    "ast_hash": "867e7fd03eb5596d145814d6bbacf671",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -7440,8 +7440,8 @@
     "semantic_hash": ""
   },
   "src/components/WebcamMap.astro": {
-    "mtime": 1795688435.8945434,
-    "ast_hash": "a309bee699d77908cb226cd0409d2194",
+    "mtime": 1798107703.5297132,
+    "ast_hash": "fc5e9de44eb76885f6c23e9b35d749c0",
     "semantic_hash": ""
   },
   "src/data/webcams.json": {
@@ -7450,8 +7450,8 @@
     "semantic_hash": ""
   },
   "src/pages/webcams.astro": {
-    "mtime": 1796378361.8763149,
-    "ast_hash": "13bb889530b506756f27e8d5db0d7ccd",
+    "mtime": 1798107215.4810524,
+    "ast_hash": "ad1283997308f4b006554e762a26d5d5",
     "semantic_hash": ""
   },
   "src/content/posts/la-tetralog\u00eda-de-a\u00edsa-emtb.md": {
@@ -7495,12 +7495,12 @@
     "semantic_hash": ""
   },
   "public/gpx/index.json": {
-    "mtime": 1798102023.011415,
+    "mtime": 1798107285.4461634,
     "ast_hash": "3715c1a35765055aa9639296d745e0db",
     "semantic_hash": ""
   },
   "public/gpx/manual-links.json": {
-    "mtime": 1798102023.011415,
+    "mtime": 1798107285.4461634,
     "ast_hash": "0ab9779b6c835e08a3391d2b17e3cb52",
     "semantic_hash": ""
   },
@@ -7852,6 +7852,16 @@
   "public/instagram/18102670445397176.webp": {
     "mtime": 1798105226.6607726,
     "ast_hash": "540f79e2869a9d143c648208c603a799",
+    "semantic_hash": ""
+  },
+  "scripts/generate-responsive-images.mjs": {
+    "mtime": 1798107165.2003534,
+    "ast_hash": "883e485838c8b1e053c506878f0a583b",
+    "semantic_hash": ""
+  },
+  "src/utils/responsive-images.ts": {
+    "mtime": 1798107668.6837997,
+    "ast_hash": "1cc961bfb37050eba69538822ba14f60",
     "semantic_hash": ""
   }
 }

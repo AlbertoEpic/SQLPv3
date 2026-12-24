@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { formatDate, processMarkdown, isValidDate } from '../utils/markdown';
 import ImageWrapper from './ImageWrapper.astro';
+import { IMAGE_SIZES } from '@/utils/responsive-images';
 import Icon from './Icon.astro';
 
 interface Props {
@@ -72,6 +73,7 @@ const showCoverImage = shouldShowCoverImage && image && context !== 'home';
       <div class="px-4 pb-2">
         <div class="relative overflow-hidden rounded-md">
           <ImageWrapper
+          sizes={IMAGE_SIZES.card}
             src={(() => {
               // Clean the image path by removing Obsidian brackets
               // Remove Obsidian brackets to get the actual image path

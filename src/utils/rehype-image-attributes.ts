@@ -1,5 +1,6 @@
 import type { Root, Element } from 'hast';
 import { visit } from 'unist-util-visit';
+import { IMAGE_SIZES, getSrcSet } from './responsive-images';
 
 /**
  * Rehype plugin to add loading attributes and optimize image paths in markdown content
@@ -7,7 +8,7 @@ import { visit } from 'unist-util-visit';
  */
 export function rehypeImageAttributes() {
   return (tree: Root) => {
-    visit(tree, 'element', (node: Element) => {
+    visit(tree, 'element', (node: Element, _index, parent) => {
       if (node.tagName === 'img') {
         const properties = node.properties || {};
         const src = (properties.src as string) || '';
@@ -25,6 +26,14 @@ export function rehypeImageAttributes() {
           }
         }
         
+        // Offer smaller versions so phones don't download the full-size photo
+        const srcSet = properties.srcSet ? undefined : getSrcSet(properties.src as string);
+        if (srcSet) {
+          const parentClass = parent?.type === 'element' ? String(parent.properties?.className ?? '') : '';
+          properties.srcSet = srcSet;
+          properties.sizes = parentClass.includes('image-grid') ? IMAGE_SIZES.grid : IMAGE_SIZES.content;
+        }
+
         // Add loading="lazy" if not already set
         if (!properties.loading) {
           properties.loading = 'lazy';

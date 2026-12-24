@@ -14,6 +14,7 @@ public/docs/
 public/projects/
 public/special/
 public/graph/
+public/responsive/
 
 # Local Wrangler state
 .wrangler/

@@ -7,6 +7,7 @@ import { getOptimizedFormat, stripObsidianBrackets } from '@/utils/images';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Icon from '@/components/Icon.astro';
 import ImageWrapper from '@/components/ImageWrapper.astro';
+import { IMAGE_SIZES, responsiveImage, responsivePreload } from '@/utils/responsive-images';
 import faviconLogo from '@/content/favicon.png';
 import logoMiniPlanetas from '@/content/logoMiniPlanetas.png';
 import pano360Favicon from '@/content/pano360 favicon-1-180x180.png';
@@ -347,7 +348,7 @@ const structuredData = {
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
     {latestPostImage && (
-      <link rel="preload" as="image" href={latestPostImage.preloadHref} fetchpriority="high" />
+      <link rel="preload" as="image" href={latestPostImage.preloadHref} {...responsivePreload(latestPostImage.preloadHref, IMAGE_SIZES.card)} fetchpriority="high" />
     )}
   </Fragment>
 
@@ -417,6 +418,7 @@ const structuredData = {
                 <ImageWrapper
                   src={latestPostImage.src}
                   basePath={latestPostImage.basePath}
+                  sizes={IMAGE_SIZES.card}
                   alt={latestPost?.data?.imageAlt || latestPost?.data?.title || 'Ultima entrada del blog'}
                   class="island-post-image rounded-xl mb-3"
                   width={800}
@@ -593,6 +595,7 @@ const structuredData = {
       <a href={withBase('/webcams/')} class="webcams-banner-container" title="Webcams en vivo de montaña">
         <img
           src="/banner-webcams.png"
+          {...responsiveImage('/banner-webcams.png', IMAGE_SIZES.content)}
           alt="Webcams - Vistas en vivo de las montañas"
           class="webcams-banner-fullwidth"
           loading="lazy"
@@ -608,6 +611,7 @@ const structuredData = {
       <a href={withBase('/ntp/')} class="ntp-banner-container" title="No Te Pierdas: mapa 3D interactivo con nuestras rutas .gpx">
         <img
           src="/banner-ntp-home.png"
+          {...responsiveImage('/banner-ntp-home.png', IMAGE_SIZES.content)}
           alt="No Te Pierdas - Mapa 3D de rutas"
           class="ntp-banner-fullwidth"
           loading="lazy"

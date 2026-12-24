@@ -10,6 +10,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import TableOfContents from '@/components/TableOfContents.astro';
 import Lightbox from '@/components/Lightbox.astro';
 import ImageWrapper from '@/components/ImageWrapper.astro';
+import { IMAGE_SIZES, responsivePreload } from '@/utils/responsive-images';
 import DocsSidebar from '@/components/DocsSidebar.astro';
 import Icon from '@/components/Icon.astro';
 import { shouldShowContent, getAdjacentDocs, formatDate } from '@/utils/markdown';
@@ -92,6 +93,7 @@ const structuredData = {
         rel="preload"
         as="image"
         href={optimizeContentImagePath(documentation.data.image, 'documentation', documentation.id, documentation.id)}
+        {...responsivePreload(optimizeContentImagePath(documentation.data.image, 'documentation', documentation.id, documentation.id), IMAGE_SIZES.content)}
         fetchpriority="high"
       />
     )}

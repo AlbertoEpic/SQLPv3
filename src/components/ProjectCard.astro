@@ -4,6 +4,7 @@ import { formatDate, processMarkdown, isValidDate } from '../utils/markdown';
 import { normalizeStatus, getStatusDisplayText, getStatusClasses } from '../utils/status';
 import { getOptimizedFormat } from '../utils/images';
 import ImageWrapper from './ImageWrapper.astro';
+import { IMAGE_SIZES } from '@/utils/responsive-images';
 
 interface Props {
   project: CollectionEntry<'projects'>;
@@ -64,6 +65,7 @@ const shouldShowCoverImage = true;
     {image && shouldShowCoverImage && (
       <div class="absolute inset-0">
         <ImageWrapper
+          sizes={IMAGE_SIZES.card}
           src={(() => {
             // Clean the image path by removing Obsidian brackets
             let cleanImagePath = image;

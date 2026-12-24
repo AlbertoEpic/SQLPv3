@@ -364,6 +364,15 @@ Image resolution:
 - External URL → as-is
 - Cover images auto-convert to `.webp` via the URL resolver (except SVG / existing WebP)
 
+### Responsive versions
+
+`scripts/generate-responsive-images.mjs` runs after `sync-images.js` and writes 240-1600px
+versions to `public/responsive/` (gitignored). Templates must add `responsiveImage(src, sizes)` to
+raw `<img>` tags and `responsivePreload(src, sizes)` to image preloads, from
+`src/utils/responsive-images.ts`; `ImageWrapper` and markdown images already do. A preload and its
+`<img>` need the same `sizes`, or the browser downloads both. Keep `src` as the original: the
+lightbox opens it.
+
 ### Missing images
 
 Dev mode shows placeholders and logs a warning — production builds fail. Run

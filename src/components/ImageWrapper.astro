@@ -1,5 +1,6 @@
 ---
 import path from "node:path";
+import { IMAGE_SIZES, responsiveImage } from "@/utils/responsive-images";
 
 interface Props {
   id?: string;
@@ -17,6 +18,7 @@ interface Props {
   decoding?: "async" | "sync" | "auto";
   fetchpriority?: "high" | "low" | "auto";
   densities?: number[];
+  sizes?: string;
 }
 
 const { 
@@ -31,6 +33,7 @@ const {
   loading = "lazy",
   decoding = "async",
   fetchpriority = "auto",
+  sizes = IMAGE_SIZES.content,
 } = Astro.props;
 
 const className = Astro.props.class;
@@ -107,6 +110,7 @@ const imageStyle = `object-position: ${position}`;
   {resolvedSrc ? (
     <img 
       src={resolvedSrc}
+      {...responsiveImage(resolvedSrc, sizes)}
       alt={alt} 
       class={imageClass} 
       style={imageStyle}

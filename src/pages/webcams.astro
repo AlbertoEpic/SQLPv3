@@ -5,6 +5,7 @@ import WebcamCard from '@/components/WebcamCard.astro';
 import WebcamLightbox from '@/components/WebcamLightbox.astro';
 import webcams from '@/data/webcams.json';
 import { withBase } from '@/utils/base-url';
+import { getLargestVersion } from '@/utils/responsive-images';
 
 const categories = ["Todas", "Pirineo Oscense", "Provincia de Huesca", "Carreteras DGT", "Otros Pirineos", "Otras zonas", "Mundo"];
 
@@ -37,7 +38,7 @@ const seoData = {
 <BaseLayout seoData={seoData}>
   <main class="webcams-cover w-full pb-14">
     <section class="webcams-fullbleed relative min-h-48 overflow-hidden border-b border-primary-200/80 dark:border-primary-700/70 md:min-h-64" aria-label="Paisaje alpino">
-      <div class="webcams-hero-bg absolute inset-0" style={`background-image: url('${withBase('/Webcams en paisajes alpinos.png')}')`} aria-hidden="true"></div>
+      <div class="webcams-hero-bg absolute inset-0" style={`background-image: url('${getLargestVersion(withBase('/Webcams en paisajes alpinos.png'))}')`} aria-hidden="true"></div>
       <div class="webcams-hero-overlay absolute inset-0" aria-hidden="true"></div>
     </section>
 

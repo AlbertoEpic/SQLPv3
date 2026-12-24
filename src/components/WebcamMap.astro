@@ -115,6 +115,8 @@ const data = encodeURIComponent(
     const el = document.getElementById('webcam-map');
     if (!el) return;
     if (isMapFullscreen()) setMapFullscreen(false);
+    // Ya está creado en esta página: recrearlo a mitad de un zoom hace fallar a Leaflet
+    if (map?.getContainer() === el) return;
     if (map) {
       map.remove();
       map = null;
@@ -122,6 +124,8 @@ const data = encodeURIComponent(
     if ((el as any)._leaflet_id) delete (el as any)._leaflet_id;
 
     const L = (await import('leaflet')).default;
+    // Otra llamada pudo crearlo, o se cambió de página, mientras se cargaba Leaflet
+    if (map || !el.isConnected) return;
     const webcams = JSON.parse(decodeURIComponent(el.dataset.webcams || '[]'));
 
     map = L.map(el, { scrollWheelZoom: false }).setView([42.4, -0.3], 8);
