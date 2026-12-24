@@ -21,7 +21,7 @@ on:
       - 'wrangler.toml'
   workflow_dispatch:
   schedule:
-    - cron: '0 4 */20 * *'
+    - cron: '0 4 */3 * *'
 
 permissions:
   contents: read
