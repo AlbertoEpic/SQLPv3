@@ -25,7 +25,7 @@ AlbertoEpic no pierde la oportunidad y saca una nueva foto esférica...
 Foto esférica: pico del Verde
 Procesada!
 100%
-Haz clic aquí para verla: panorámica desde la [cima del pico del Verde (2.287m)](https://soloquedalopeor.com/producto/pico-del-verde-2-287m/)
+Haz clic aquí para verla: panorámica desde la [cima del pico del Verde (2.287m)](https://pano360.soloquedalopeor.com/productos/pico-del-verde-2-287m/)
 
 Regresamos a la bici, y desde allí tenemos cerca de 1.200m de descenso hasta Panticosa! Podemos dividirla en tres partes: primer tramo de 'cicloalpinismo' hasta el ibón y refugio de Sabocos, pequeña remontada para entrar en la estación de esquí de Panticosa. Segundo tramo, un rápido descenso por sus pistas, hasta desviarnos a la izquierda para ir a coger el sendero que recorre el bosque del Yanel (Según el IGN. Yandel, según otras fuentes). Y tercer tramo, el mejor según AlbertoEpic, épico descenso por el sendero que recorre el bosque del Yanel, espectacular en cualquier momento del año.
 

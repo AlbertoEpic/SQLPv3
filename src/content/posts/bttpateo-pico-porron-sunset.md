@@ -52,6 +52,6 @@ Un par de fotos a continuación:
 *Y mientras el sol se poní­a por el W, la luna llena aparecí­a a nuestras espaldas, por el E...*
 
 ## Pano360
-También puedes ver una foto esférica con cimas etiquetadas desde el Porrón realizada durante el dí­a, en otra ocasión anterior, [haciendo click aquí­](https://pano360.soloquedalopeor.com/panorama/el-porron-2-311m/).
+También puedes ver una foto esférica con cimas etiquetadas desde el Porrón realizada durante el dí­a, en otra ocasión anterior, [haciendo click aquí­](https://pano360.soloquedalopeor.com/productos/el-porron-2-311m/).
 
 

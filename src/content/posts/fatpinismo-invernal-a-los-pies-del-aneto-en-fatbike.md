@@ -22,7 +22,7 @@ Comienza a pedalear a las 6:20am. Todo el primer tramo es a la luz del frontal. 
 
 ![Imagen](https://i.imgur.com/LlEsWEu.jpg)
 
-Sin prisa pero de manera fluida se planta en el plan d'Aigualluts. En sus cálculos pensaba llegar sólo hasta aquí­, pero lleva adelanto sobre el horario previsto y decide reconocer el valle de Barrancs. Las condiciones son algo mejores que cuando estuvo aquel [1 de enero en el Mulleres](fatpinismo-invernal-1a-mundial-al-pico-tuc-de-mulleres-3-011m/)...
+Sin prisa pero de manera fluida se planta en el plan d'Aigualluts. En sus cálculos pensaba llegar sólo hasta aquí­, pero lleva adelanto sobre el horario previsto y decide reconocer el valle de Barrancs. Las condiciones son algo mejores que cuando estuvo aquel [1 de enero en el Mulleres](posts/fatpinismo-invernal-1a-mundial-al-pico-tuc-de-mulleres-3-011m)...
 
 ![Imagen](https://i.imgur.com/qaW7C5s.jpg)
 

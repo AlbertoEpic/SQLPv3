@@ -58,7 +58,7 @@ A ver si cuela... lo he subido a Vimeo:
 
 [Fatpinismo invernal: 1 mundial al Pico Mulleres (3.011m)](https://vimeo.com/203623862) from [Alberto Lafarga](https://vimeo.com/user1274287) on [Vimeo](https://vimeo.com).
 
-...Y te recordamos que AlbertoEpic tiene en venta [su primera FatBike](https://soloquedalopeor.com/tienda/#!/Specialized-FATBOY-SE-2016/p/73582629/category=14959220)!
+...Y te recordamos que AlbertoEpic tiene en venta su primera FatBike!
 Por si te interesa, hemos añadido el track del itinerario a la base de datos de tracks de SQLP:
 <iframe src="http://www.gpsies.com/mapOnly.do?fileId=sglcrotjkytuamfy" width="600" height="400" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 

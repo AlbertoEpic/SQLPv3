@@ -20,7 +20,7 @@ Además, así de paso escapábamos a la escandalosa masificación producida este
 
 La ruta comienza en el encantador entorno del refugio de Gabardito, para ascender en circular a la Punta de la Cuta. No existe una senda clara ya que el suelo del bosque está lleno de ramas, así que recomendamos llevar el track que mostramos a continuación:
 <iframe src="https://www.alltrails.com/es/widget/map/activity-6536643415-b986700?scrollZoom=ó&hideName=true&u=m" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" title="AllTrails: Trail Guides and Maps for Hiking, Camping, and Running"></iframe>
-Como viene siendo habitual, puedes ver debajo una representación animada en 3D del itinerario. En la cima, AlbertoEpic no perdió la oportunidad y sacó fotos para componer una nueva [foto esférica etiquetada](https://pano360.soloquedalopeor.com/panorama/punta-de-la-cuta-2-016m/), ya en [Pano360](https://pano360.soloquedalopeor.com/).https://video.relive.cc/34400377478_garmin-health_1617373524246.mp4
+Como viene siendo habitual, puedes ver debajo una representación animada en 3D del itinerario. En la cima, AlbertoEpic no perdió la oportunidad y sacó fotos para componer una nueva [foto esférica etiquetada](https://pano360.soloquedalopeor.com/productos/punta-de-la-cuta-2-016m/), ya en [Pano360](https://pano360.soloquedalopeor.com/).https://video.relive.cc/34400377478_garmin-health_1617373524246.mp4
 
 ![](https://i.imgur.com/eCdepa1.jpg)											Maravilloso bosque al inicio de la ruta
 

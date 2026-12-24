@@ -66,7 +66,7 @@ Su tiempo límite de regreso eran 30min. Por suerte, sus cálculos han sido corr
 [https://i.imgur.com/UbVcj0H.jpg](https://i.imgur.com/UbVcj0H.jpg) AlbertoEpic en la cima del Mondarruego, con el Taillón al fondo.
 
 Saca una foto esférica, ahora sí desde una cima (Permanece atento: en breve será editada y añadida a la [sección correspondiente](https://soloquedalopeor.com/fotos-esfericas/))
-ACTUALIZADO!!!Ya puedes ver la foto esférica haciendo [click aquí](https://soloquedalopeor.com/producto/pico-mondarruego-2-845m/)...
+ACTUALIZADO!!!Ya puedes ver la foto esférica haciendo [click aquí](https://pano360.soloquedalopeor.com/catalogo)...
 El resto ya no tiene mucha historia. Regresa corriendo con el grupo, y descenso 'tertuliano' hasta La Pradera. Ha sido un día redondo para todos!
 
 A continuación puedes ver una animación en 3D del recorrido:

@@ -37,7 +37,7 @@ Tenemos una nueva foto esférica desde la cima del pico, la estamos editando. Cu
 ---
 
 
-ACTUALIZADO! - Ya puedes ver la foto esférica [haciendo click aquí](https://soloquedalopeor.com/producto/pico-de-estos-2-531m/)...
+ACTUALIZADO! - Ya puedes ver la foto esférica [haciendo click aquí](https://pano360.soloquedalopeor.com/catalogo)...
 ---
 
 

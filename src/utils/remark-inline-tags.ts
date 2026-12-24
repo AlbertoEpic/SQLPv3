@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { visit } from 'unist-util-visit';
 import type { Plugin } from 'unified';
 import type { Root, Text } from 'mdast';
@@ -10,9 +12,34 @@ import type { Root, Text } from 'mdast';
  * 
  * Pattern: #tag-name (must start with #, followed by alphanumeric, hyphens, underscores)
  * Tags are matched when they appear at word boundaries (start of text, after whitespace, or after punctuation)
+ * Only tags used in some post's frontmatter are linked: the rest have no /posts/tag/ page.
  */
 
+// Tags in the frontmatter of published posts, either `tags: [a, b]` or a `- a` list
+function loadPostTags(dir = path.resolve('src/content/posts'), tags = new Set<string>()): Set<string> {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const fullPath = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      loadPostTags(fullPath, tags);
+      continue;
+    }
+    if (!entry.name.endsWith('.md')) continue;
+
+    const frontmatter = fs.readFileSync(fullPath, 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1];
+    if (!frontmatter || /^draft:\s*true\b/m.test(frontmatter)) continue;
+
+    const field = frontmatter.match(/^tags:[ \t]*(.*(?:\r?\n[ \t]*-[ \t].*)*)/m)?.[1] ?? '';
+    for (const item of field.replace(/^\[|\]\s*$/g, '').split(/,|\r?\n[ \t]*-[ \t]/)) {
+      const tag = item.trim().replace(/^(["'])(.*)\1$/, '$2').trim();
+      if (tag) tags.add(tag);
+    }
+  }
+  return tags;
+}
+
 const remarkInlineTags: Plugin<[], Root> = () => {
+  const postTags = loadPostTags();
+
   return (tree) => {
     visit(tree, 'text', (node: Text, index, parent) => {
       if (!parent || typeof index !== 'number') return;
@@ -27,6 +54,7 @@ const remarkInlineTags: Plugin<[], Root> = () => {
       let match;
       while ((match = tagPattern.exec(text)) !== null) {
         const tag = match[1];
+        if (!postTags.has(tag)) continue;
         const fullMatch = match[0]; // Includes the # and any preceding character
         const hasPrefix = fullMatch.length > tag.length + 1; // Has a character before #
         const start = match.index + (hasPrefix ? 1 : 0); // Skip prefix char if present

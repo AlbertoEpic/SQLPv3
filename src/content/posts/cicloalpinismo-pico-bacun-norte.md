@@ -33,4 +33,4 @@ Y no perdimos la ocasión para sacar una nueva foto esférica, que pronto editar
 ---
 
 
-ACTUALIZADO!!! - Ya puedes ver la foto esférica [haciendo click aquí...](https://soloquedalopeor.com/producto/pico-bacun-n-2-193m/)
+ACTUALIZADO!!! - Ya puedes ver la foto esférica [haciendo click aquí...](https://pano360.soloquedalopeor.com/productos/bacun-norte/)

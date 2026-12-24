@@ -13,7 +13,7 @@ tags:
   - culebres
   - valle_de_benasque
 ---
-Hace un año realizamos con Morenetti la mí­tica [Integral de Sierra Negra](cicloalpinismo-integral-de-sierra-negra/). Entonces me quedé con ganas de acercarme a los picos Culebres y Vallibierna, dos tresmiles que parecen más cerca de lo que en realidad estánâ‚¬Â¦
+Hace un año realizamos con Morenetti la mí­tica [Integral de Sierra Negra](posts/cicloalpinismo-integral-de-sierra-negra). Entonces me quedé con ganas de acercarme a los picos Culebres y Vallibierna, dos tresmiles que parecen más cerca de lo que en realidad estánâ‚¬Â¦
 
 El pasado sábado tuve la oportunidad. Buscaba a algún avezado que le apeteciera venir a la Integral, pero como al final me quedé solo, no tuve más remedio que recuperar aquellas ganas y probar un poco de Duathlpinismo (Duathlon de alpinismo: Bici + trail running de alta montaña). Así­ que a las 8am partí­a de Linsoles con la bici y las zapatillas de monte en la mochila. Esta vez sin gps con track, para desempolvar mi intuición... :-)
 
@@ -57,7 +57,7 @@ Arriba puedes ver una panorámica de la Sierra Negra desde la cima del pico Esti
 
 Voy mirando atrás de vez en cuando, observando lo curioso de la meteo: sol en la cara norte, y temporal en la sur. Y finalmente, ya con ganas de llegar a merendar a casa, espectacular descenso por un resbaloso y pendiente sendero hasta las inmediaciones del camping Ixeia, por PR hasta Benasque y llegada a Linsoles a las 6pm, 10 horas después de la salida.
 
-Para los que quieran más detalles de la Integral de Sierra Negra, pueden ver [un video en la ruta del año pasado](cicloalpinismo-integral-de-sierra-negra/). Y aquí­ puedes [consultar el track](http://www.gpsies.com/map.do?fileId=zsiarvsrkcdlqvab).
+Para los que quieran más detalles de la Integral de Sierra Negra, pueden ver [un video en la ruta del año pasado](posts/cicloalpinismo-integral-de-sierra-negra). Y aquí­ puedes [consultar el track](http://www.gpsies.com/map.do?fileId=zsiarvsrkcdlqvab).
 
 ![](attachments/QR-Culebres4.webp)
 

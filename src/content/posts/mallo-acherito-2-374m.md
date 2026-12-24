@@ -50,7 +50,7 @@ AlbertoEpic llega a la cima y antes de que se cierre más, saca una foto esféri
 
 
 
-[¿Quieres verla?](https://soloquedalopeor.com/producto/mallo-acherito-2-374m/)
+[¿Quieres verla?](https://pano360.soloquedalopeor.com/catalogo)
 
 
 

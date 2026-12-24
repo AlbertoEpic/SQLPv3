@@ -25,7 +25,7 @@ La meteo era muy buena, totalmente despejado y casi sin vientos, ideal para vola
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Eh-fPYz7W5M" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-Y siguiendo con las buenas costumbres, y como 'bonus' para los más eruditos del monte, dentro de nuestra seccián [Pano360 hemos preparado una foto esfárica](https://pano360.soloquedalopeor.com/panorama/pic-de-la-serrera-2-913m/) desde la cumbre con unas cuantas cimas etiquetadas...
+Y siguiendo con las buenas costumbres, y como 'bonus' para los más eruditos del monte, dentro de nuestra seccián [Pano360 hemos preparado una foto esfárica](https://pano360.soloquedalopeor.com/productos/pic-de-la-serrera-2-913m/) desde la cumbre con unas cuantas cimas etiquetadas...
 
 ![](https://i.imgur.com/y3TfcbE.jpg)Miriam ascendiendo hacia la cumbre con la determinacián caracterástica de los especialistas de SQLP.
 

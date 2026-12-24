@@ -27,7 +27,7 @@ Hasta allí se desplazó el equipo SQLP, ampliando horizontes, para ascender a E
 
 Y como es habitual aquí, podrás ver el itinerario animado sobre un mapa 3D:
 
-En esta ocasión nuestro especialista AlbertoEpic no cargaba con todo el material necesario para una de sus fotos esféricas, por lo que hemos realizado [algo parecido en Pano360](https://pano360.soloquedalopeor.com/panorama/el-castell-roques-de-benet-1-016m/)...
+En esta ocasión nuestro especialista AlbertoEpic no cargaba con todo el material necesario para una de sus fotos esféricas, por lo que hemos realizado [algo parecido en Pano360](https://pano360.soloquedalopeor.com/productos/el-castell-roques-de-benet-1-016m/)...
 
 ![https://i.imgur.com/I3E0qv7.jpg](https://i.imgur.com/I3E0qv7.jpg)Cheles en el tramo inicial de pista, bajo las imponentes Roques de Benet.
 

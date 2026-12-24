@@ -29,7 +29,7 @@ En el siguiente vídeo verás cómo recibimos en SQLP al otoño...
 
 La cima elegida fue Punta Espata. Subida nocturna en BTT hasta el refugio de la Espata, donde se queda la bici y enseguida empieza a clarear, por lo que enseguida se puede apagar el frontal. Llegada a la cima con tiempo para sacar el desayuno con el termo lleno de café con leche calentito y disfrutar de la salida del sol. Conforme va subiendo en el horizonte, llega el momento del dron.
 
-AlbertoEpic no desaprovechó la oportunidad para sacar otra [foto esférica desde la cima](https://pano360.soloquedalopeor.com/panorama/punta-espata-2-202m/?_ga=2.242968258.1103549903.1697530369-839351932.1597524334), que hemos añadido a nuestro catálogo en su web específica, [Pano360](https://pano360.soloquedalopeor.com/).
+AlbertoEpic no desaprovechó la oportunidad para sacar otra [foto esférica desde la cima](https://pano360.soloquedalopeor.com/productos/punta-espata-2-202m/), que hemos añadido a nuestro catálogo en su web específica, [Pano360](https://pano360.soloquedalopeor.com/).
 
 Si te interesa repetir la actividad, te dejamos el track en el mapa a continuación.
 

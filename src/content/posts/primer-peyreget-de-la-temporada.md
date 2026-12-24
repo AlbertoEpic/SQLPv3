@@ -27,5 +27,5 @@ https://video.relive.cc/7309593412_strava_1550085933393.mp4
 
 No añadimos el track a nuestra base de datos, ya que coincide con la bajada del track 'Peyreget en circular' que ya existe en la misma.
 
-Tampoco hizo falta perder el tiempo sacando otra foto esférica, porque ya la tenemos del año pasado. Puedes verla [haciendo click aquí...](https://soloquedalopeor.com/producto/pico-peyreget-2-487m/)
+Tampoco hizo falta perder el tiempo sacando otra foto esférica, porque ya la tenemos del año pasado. Puedes verla [haciendo click aquí...](https://pano360.soloquedalopeor.com/catalogo)
 

@@ -38,4 +38,4 @@ Y simplemente apuntar dos cosas más: la primera, que este pico admite muchas co
 
 Por otro lado, AlbertoEpic y sus manías: tenemos foto esférica de la cima, pero todavía estamos pensando si añadirla a nuestro catálogo debido a las malas condiciones de visibilidad reinantes...
 ACTUALIZADO!!!
-Ya puedes ver la [foto esférica desde la cima](https://soloquedalopeor.com/producto/pico-espelunciecha-2-399m/) en la [sección correspondiente](https://soloquedalopeor.com/fotos-esfericas/).
+Ya puedes ver la [foto esférica desde la cima](https://pano360.soloquedalopeor.com/productos/espelunciecha-2-396m/) en la [sección correspondiente](https://soloquedalopeor.com/fotos-esfericas/).

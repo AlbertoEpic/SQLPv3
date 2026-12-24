@@ -23,7 +23,7 @@ Te dejamos a continuación con el vídeo a vista de dron:
 
 Por supuesto, nuestro especialista no perdió la oportunidad para sacar una nueva foto esférica para procesar en nuestros estudios y etiquetar las cimas circundantes:
 
-[Ver foto esférica en Pano360...](https://pano360.soloquedalopeor.com/panorama/punta-arbenuso-2-353m/)
+[Ver foto esférica en Pano360...](https://pano360.soloquedalopeor.com/productos/punta-arbenuso-2-353m/)
 
 Si te ha gustado y quieres repetir la actividad, te dejamos a continuación con el track añadido a nuestra base de datos.
 

@@ -45,7 +45,7 @@ Haciendo **[click en este enlace](https://miniplanetas.soloquedalopeor.com/plane
 
 ## Pano360
 
-**[Haciendo click aquí](https://pano360.soloquedalopeor.com/panorama/punta-fenias-2-846m/)** accederás a la foto esférica con cimas etiquetadas...
+**[Haciendo click aquí](https://pano360.soloquedalopeor.com/productos/punta-fenias-2-846m/)** accederás a la foto esférica con cimas etiquetadas...
 
 
 ## El track

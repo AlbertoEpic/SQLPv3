@@ -17,7 +17,7 @@ Esto no hace nada más que mejorar dí­a tras dí­a... El quinto dí­a de act
 
 <iframe class="alltrails" src="https://www.alltrails.com/es/widget/map/map-26751be-9?scrollZoom=ó&u=m&sh=w4k06q" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" title="AllTrails: Trail Guides and Maps for Hiking, Camping, and Running"></iframe>
 
-De esta manera, nuestro especialista pudo recrearse con las fotos a la subida, y adelantarse en el último tramo para esperar al grupo en la cima con el dron en el aire. Además, le dio tiempo a sacar una foto esférica que ha sido debidamente procesada por el equipo Pano360 de SQLP para ofrecerte este [panorama esférico con las cimas etiquetadas](https://pano360.soloquedalopeor.com/panorama/rundjfellet-803m-islas-lofoten-noruega/).
+De esta manera, nuestro especialista pudo recrearse con las fotos a la subida, y adelantarse en el último tramo para esperar al grupo en la cima con el dron en el aire. Además, le dio tiempo a sacar una foto esférica que ha sido debidamente procesada por el equipo Pano360 de SQLP para ofrecerte este [panorama esférico con las cimas etiquetadas](https://pano360.soloquedalopeor.com/productos/rundjfellet-803m-islas-lofoten-noruega/).
 
 ![Hoy sí­ que sí­, meteo perfecta!](attachments/P4040548-1024x768.webp)
 
@@ -53,6 +53,6 @@ De esta manera, nuestro especialista pudo recrearse con las fotos a la subida, y
 
 ---
 
-Puedes volver al í­ndice general [haciendo click aquí­](SKIMO-en-las-LOFOTEN).
+Puedes volver al í­ndice general [haciendo click aquí­](posts/skimo-en-las-lofoten).
 
 

@@ -41,6 +41,6 @@ Y puedes ver la jornada concentrada en 1 minuto gracias a este Reel de Instagram
 ---
 
 
-Puedes volver al í­ndice general [haciendo click aquí­](skimo-en-las-lofoten/).
+Puedes volver al í­ndice general [haciendo click aquí­](posts/skimo-en-las-lofoten).
 
 

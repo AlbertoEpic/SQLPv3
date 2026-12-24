@@ -28,7 +28,7 @@ AlbertoEpic estaba emocionado, no paraba de sacar fotos... Y claro, entre tantas
 
 *Sobrevolando el almuerzo...*
 
-![Bien estudiado el terreno, es hora de tomar tierra!](attachments/P3160752-Mejorado-NR-1024x768.webp)](https://soloquedalopeor.com/p3160752-mejorado-nr/)
+![Bien estudiado el terreno, es hora de tomar tierra!](attachments/P3160752-Mejorado-NR-1024x768.webp)
 
 *Bien estudiado el terreno, es hora de tomar tierra!*
 

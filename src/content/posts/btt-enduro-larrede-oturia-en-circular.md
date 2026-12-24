@@ -23,7 +23,7 @@ La cima del Oturia es un excelente mirador y AlbertoEpic aprovechá para sacar u
 Fotografáa esfárica - Cima Monte Oturia
 Terminada!
 100%
-Ver panorama esfárico desde la cima delá[Monte Oturia](https://soloquedalopeor.com/producto/monte-oturia-1-920m/).
+Ver panorama esfárico desde la cima delá[Monte Oturia](https://pano360.soloquedalopeor.com/catalogo).
 
 La bajada es 100% ciclable desde la cima hasta Lárrede, con un tramo inicial en el que se recorre el cordal donde hay que ir atento a los numerosos 'tiburones'; luego entramos en el bosque y recorremos un sendero interminable y con 'flow' hasta Lárrede, sin casi haber tocado tramos de pista. Totalmente recomendable!
 

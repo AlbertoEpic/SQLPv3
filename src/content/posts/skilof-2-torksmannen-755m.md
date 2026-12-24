@@ -29,6 +29,6 @@ En el siguiente Reel puedes ver brevemente cuáles eran las condiciones meteorol
 ---
 
 
-Puedes volver al í­ndice general [haciendo click aquí­](skimo-en-las-lofoten/).
+Puedes volver al í­ndice general [haciendo click aquí­](posts/skimo-en-las-lofoten).
 
 

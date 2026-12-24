@@ -13,7 +13,7 @@ tags:
 
 
 
-[attachments/2lucars1-300x223.webp](attachments/2lucars1-300x223.webp)
+
 
 
 jR, el RaiderMan, con Marga y Laura

@@ -10,5 +10,5 @@ category: Otros
 tags:
   - raid_de_aventura
 ---
-[attachments/orientadoras-con-experiencia.175.webp](attachments/orientadoras-con-experiencia.175.webp)¿qué es un Raid de Aventura? ¿qué hace falta para ser un Rambo a la española? nuestros amigos andaluces han desarrollado el primer [e-Curso de Adiestramiento Básico para Raider Aficionad@s (e-C.A.B.R.A.)](http://andaluciaraid.com/lara/index.php?option=com_content&view=article&id=72:e-curso-on-line-de-raids-para-novatos&catid=3:newsflash&Itemid=30), que puede convertirse en un referente mundial, y si no al tiempo...
+¿qué es un Raid de Aventura? ¿qué hace falta para ser un Rambo a la española? nuestros amigos andaluces han desarrollado el primer [e-Curso de Adiestramiento Básico para Raider Aficionad@s (e-C.A.B.R.A.)](http://andaluciaraid.com/lara/index.php?option=com_content&view=article&id=72:e-curso-on-line-de-raids-para-novatos&catid=3:newsflash&Itemid=30), que puede convertirse en un referente mundial, y si no al tiempo...
 

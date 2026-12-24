@@ -13,7 +13,7 @@ tags:
   - viajes
   - suiza
 ---
-[attachments/fotito.webp](attachments/fotito.webp)Ya está aquí el 2 episodio de la serie Mittelland Route.
+![](attachments/fotito.webp)Ya está aquí el 2 episodio de la serie Mittelland Route.
 
 Los días de lluvia constante han pasado, y ahora, aunque llueve bastante todavía, tenemos ratitos secos, incluso vemos el sol! En dos días más, el 4 y 5 del viaje en bici, vamos desde Brugg hasta Solothurn.
 

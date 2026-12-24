@@ -22,7 +22,7 @@ Formado por el deshielo del glaciar BreiíƒÂ°amerkurjökull hace unos 80 año
 
 ![](https://i.imgur.com/atLtz6h.jpg)La lengua del glaciar BreiíƒÂ°amerkurjökull. Una zodiac regresa de visitar un iceberg.
 
-Lo que hace a Jökulsárlón verdaderamente especial son los enormes icebergs que flotan en sus aguas. Estos bloques de hielo, que se desprenden del glaciar, crean un espectáculo visual asombroso con sus formas caprichosas y tonalidades que van desde el blanco puro hasta el azul intenso. A medida que los icebergs se derriten, muchos de ellos son arrastrados hacia el mar, creando una escena aún más dramática en la cercana [Playa de los Diamantes](diamond-beach-iceland-pills-10/).
+Lo que hace a Jökulsárlón verdaderamente especial son los enormes icebergs que flotan en sus aguas. Estos bloques de hielo, que se desprenden del glaciar, crean un espectáculo visual asombroso con sus formas caprichosas y tonalidades que van desde el blanco puro hasta el azul intenso. A medida que los icebergs se derriten, muchos de ellos son arrastrados hacia el mar, creando una escena aún más dramática en la cercana [Playa de los Diamantes](posts/diamond-beach-iceland-pills-10).
 
 ![](https://i.imgur.com/Ei5dK6o.jpg)Un autobús anfibio cargado de turistas pasando entre dos icebergs.
 

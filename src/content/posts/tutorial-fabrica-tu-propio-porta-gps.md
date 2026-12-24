@@ -12,9 +12,9 @@ tags:
   - "tutorial"
   - "varios"
 ---
-[attachments/IMG_4867-300x225.webp](attachments/IMG_4867-300x225.webp)Hoy te vamos a mostrar lo sencillo y económico que es fabricarte tu propio dispositivo para llevar el gps en tus rutas de bici. En este caso, te enseñamos cómo hacerlo para un garmin eTrex, el gps que llevamos en SoloQuedaLoPeor...
+![](attachments/IMG_4867-300x225.webp)Hoy te vamos a mostrar lo sencillo y económico que es fabricarte tu propio dispositivo para llevar el gps en tus rutas de bici. En este caso, te enseñamos cómo hacerlo para un garmin eTrex, el gps que llevamos en SoloQuedaLoPeor...
 
-[attachments/IMG_4869-300x225.webp](attachments/IMG_4869-300x225.webp)En fin, manos a la obra:
+![](attachments/IMG_4869-300x225.webp)En fin, manos a la obra:
 
 1.- Lo primero de todo, vamos a ver la 'materia prima': necesitas un accesorio portabombas de la sección de ciclismo del Decathlon, y un limpiazapatos Yak (En los supermercados suele haber...)![](attachments/IMG_4867-300x225.webp)
 

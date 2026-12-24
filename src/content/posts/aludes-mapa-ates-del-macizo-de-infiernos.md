@@ -13,7 +13,7 @@ tags:
   - aludes
   - avalanchas
 ---
-Cuando se trata del tema de los aludes, cualquier ayuda debe ser siempre bienvenida. El año pasado te hablábamos delí‚Â [mapa ATES que Prames había sacado del macizo de las Maladetas-Aneto](aludes-mapa-ates-del-macizo-de-maladetas-aneto/).
+Cuando se trata del tema de los aludes, cualquier ayuda debe ser siempre bienvenida. El año pasado te hablábamos delí‚Â [mapa ATES que Prames había sacado del macizo de las Maladetas-Aneto](posts/aludes-mapa-ates-del-macizo-de-maladetas-aneto).
 
 Estamos de enhorabuena porque en este caso nos brindan la cartografía ATES del macizo de Infiernos, cubriendo toda el área de los refugios de Respomuso, Ibones de Bachimaña y Casa de Piedra.
 

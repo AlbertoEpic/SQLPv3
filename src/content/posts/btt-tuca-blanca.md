@@ -18,4 +18,4 @@ Con ese propósito se desplazó hasta allí nuestro especialista, por supuesto c
 <iframe src="https://www.alltrails.com/widget/map/mapa-2bf7e9e--3?scrollZoom=ó&hideName=true&u=m" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" title="AllTrails: Trail Guides and Maps for Hiking, Camping, and Running"></iframe>
 Bien podría etiquetarse como una de nuestras 'cápsulas antiestrés' (Tiempo efectivo en movimiento menor de 2h), pero no vamos a hacerlo porque la subida representa un absoluto estrés para el corazón (6km al máximo) y la bajada, aunque exigente, no es Top debido a realizarse por la estación.
 
-Pero el panorama de la cima merece la pena: [puedes verlo en este enlace](https://pano360.soloquedalopeor.com/panorama/tuca-blanca-2-322m/).
+Pero el panorama de la cima merece la pena: [puedes verlo en este enlace](https://pano360.soloquedalopeor.com/productos/tuca-blanca-2-322m/).

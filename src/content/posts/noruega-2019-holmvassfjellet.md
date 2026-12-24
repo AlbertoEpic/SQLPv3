@@ -26,7 +26,7 @@ Te dejamos a continuación con un breve vídeo de la ruta:í‚Â https://youtu
 ![Imagen](https://i.imgur.com/HrOfs73.jpg)
 AlbertoEpic no pierde la ocasión de sacar una nueva foto esférica desde la cima. 
 
-Puedes verla [haciendo click aquí](https://soloquedalopeor.com/producto/holmvassfjellet-509m/).
+Puedes verla [haciendo click aquí](https://pano360.soloquedalopeor.com/productos/holmvassfjellet-509m/).
 
 Por si le puede servir a alguien, dejamos en nuestra base de datos el track de la ruta:
 <iframe src="https://www.gpsies.com/mapOnly.do?fileId=vwzalasueglmvdpl" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>

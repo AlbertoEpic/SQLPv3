@@ -48,7 +48,7 @@ AlbertoEpic aprovecha y saca otra foto esférica, que próximamente será editad
 
 
 
-[¿Quieres verla?](https://soloquedalopeor.com/producto/pic-casterau-2-227m/)
+[¿Quieres verla?](https://pano360.soloquedalopeor.com/productos/pic-casterau-2-227m/)
 
 
 

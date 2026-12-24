@@ -40,7 +40,7 @@ La jornada comienza con una noche movidita: nos han dado una AC (AutoCaravana) c
 
 *Lugar de la primera noche, en medio de la nada... y sin calefacción! :-)*
 
-Por la tarde, nos da tiempo de ver rápidamente Pingvellir, [Gullfoss](gullfoss-iceland-pills-1/) y [Geysir](strokkur-iceland-pills-2/). Realmente apabullante!
+Por la tarde, nos da tiempo de ver rápidamente Pingvellir, [Gullfoss](posts/gullfoss-iceland-pills-1) y [Geysir](posts/strokkur-iceland-pills-2). Realmente apabullante!
 
 Terminamos la jornada durmiendo en el parking de un supermercado en Selfoss.
 
@@ -53,7 +53,7 @@ Terminamos la jornada durmiendo en el parking de un supermercado en Selfoss.
 
 12.26 am, estamos en la AC tomando un picoteo antes de seguir. Hoy toca día de mala meteo, típica de Islandia: viento y llovizna. Llegando a Vik nos ha atrapado un viento huracanado que amenazaba con volcar la AC (Tuvimos que buscar refugio y esperar 4h parados, esperando que pasara el temporal). La meteo da alerta roja por vientos fuertes, con ráfagas de hasta 100 km/h.
 Lo de ver frailecillos habrá que dejarlo para mañana...
-Por la mañana hemos visto la cascada [Seljalandfoss](seljalandsfoss-iceland-pills-3/).
+Por la mañana hemos visto la cascada [Seljalandfoss](posts/seljalandsfoss-iceland-pills-3).
 Después del huracán, pudimos llegar al camping de Vik.
 
 ![Sami y Cheles después de cruzar tras la cascada de Seljalandfoss...](attachments/Pasted-image-20240829200907-1024x576.webp)
@@ -63,7 +63,7 @@ Después del huracán, pudimos llegar al camping de Vik.
 ## 22 agosto 2024
 ---
 
-Salimos de Vik y retrocedemos un poco a ver lo que no pudimos el día anterior por el viento: [Dyrhólaey](dyrholaey-iceland-pills-4/), con los frailecillos, y la Black Beach junto a las columnas de Basalto. Impresionantes las [Agujas de Reynisdrangar](agujas-de-reynisdrangar/), con leyenda y todo...
+Salimos de Vik y retrocedemos un poco a ver lo que no pudimos el día anterior por el viento: [Dyrhólaey](posts/dyrholaey-iceland-pills-4), con los frailecillos, y la Black Beach junto a las columnas de Basalto. Impresionantes las [Agujas de Reynisdrangar](posts/agujas-de-reynisdrangar), con leyenda y todo...
 Me deja un poco decepcionado, está todo absolutamente masificado, demasiada gente comparado con cuando estuve con la bici hace unos años.
 Y luego continuamos camino hasta Skaftafell.
 
@@ -74,13 +74,13 @@ Y luego continuamos camino hasta Skaftafell.
 ## 23 agosto 2024
 ---
 
-Nos levantamos en el camping de Skaftafell que con tan buen criterio eligió Cheles, y nos vamos primero a dar un paseo hasta la lengua del glaciar [Skaftafellsjökull](skaftafellsjokull-iceland-pills-6/). Espectacular, una pena que no se pudiera volar el dron!
+Nos levantamos en el camping de Skaftafell que con tan buen criterio eligió Cheles, y nos vamos primero a dar un paseo hasta la lengua del glaciar [Skaftafellsjökull](posts/skaftafellsjokull-iceland-pills-6). Espectacular, una pena que no se pudiera volar el dron!
 
 ![Sami y AlbertoEpic con el Skaftafellsjökull al fondo.](attachments/Pasted-image-20240829202047-1024x576.webp)
 
 *Sami y AlbertoEpic con el Skaftafellsjökull al fondo.*
 
-Terminamos ese bucle y lo enlazamos con otro que se acerca a visitar la cercana cascada de [Svartifoss](svartifoss-iceland-pills-7/). Esta zona empieza a estar un poco menos masificada, con un ambiente más montañero y menos turista de masas.
+Terminamos ese bucle y lo enlazamos con otro que se acerca a visitar la cercana cascada de [Svartifoss](posts/svartifoss-iceland-pills-7). Esta zona empieza a estar un poco menos masificada, con un ambiente más montañero y menos turista de masas.
 
 ![Svartifoss.](attachments/Pasted-image-20240830113323-1024x577.webp)
 
@@ -89,21 +89,21 @@ Terminamos ese bucle y lo enlazamos con otro que se acerca a visitar la cercana 
 ## 24 agosto 2024
 ---
 
-Hoy ha sido el mejor día hasta la fecha!!! Hemos salido de Skaftafell a visitar [Jökullsárlón](jokullsarlon-iceland-pills-9/), pero antes de llegar hemos parado en otra lengua glaciar ([Fjallsjökull](fjallsjokull-iceland-pills-7/)) con su laguna llena de pequeños icebergs: Fjallsárlón.
+Hoy ha sido el mejor día hasta la fecha!!! Hemos salido de Skaftafell a visitar [Jökullsárlón](posts/jokullsarlon-iceland-pills-9), pero antes de llegar hemos parado en otra lengua glaciar ([Fjallsjökull](posts/fjallsjokull-iceland-pills-7)) con su laguna llena de pequeños icebergs: Fjallsárlón.
 
 ![Flipando con la laguna glaciar del Fjallsjökull.](attachments/Pasted-image-20240830114502-1024x576.webp)
 
 *Flipando con la laguna glaciar del Fjallsjökull.*
 
-Luego hemos seguido a [Jökullsárlón](jokullsarlon-iceland-pills-9/): simplemente brutal. Glaciar, icebergs, focas, muuuuuchos turistas, y pocos diamantes en la [Diamond Beach](diamond-beach-iceland-pills-10/).
+Luego hemos seguido a [Jökullsárlón](posts/jokullsarlon-iceland-pills-9): simplemente brutal. Glaciar, icebergs, focas, muuuuuchos turistas, y pocos diamantes en la [Diamond Beach](posts/diamond-beach-iceland-pills-10).
 
-Ya de vuelta, hemos parado en otra lengua glaciar ([Svínafellsjökull](svinafellsjokull/)) con laguna, chulísima, con poca gente, y he podido volar el dron sin problemas. Además, no hacía viento.
-Después, nos hemos animado y hemos vuelto hasta el camping de [Vík í Mýrdal](vik-i-myrdal-iceland-pills-12/).
+Ya de vuelta, hemos parado en otra lengua glaciar ([Svínafellsjökull](posts/svinafellsjokull)) con laguna, chulísima, con poca gente, y he podido volar el dron sin problemas. Además, no hacía viento.
+Después, nos hemos animado y hemos vuelto hasta el camping de [Vík í Mýrdal](posts/vik-i-myrdal-iceland-pills-12).
 
 ## 25 agosto 2024
 ---
 
-Hoy nos hemos levantado en el camping de [Vík í Mýrdal](vik-i-myrdal-iceland-pills-12/). Hemos subido andando desde Vik hasta el acantilado que separa Vik de la playa Black Beach. La idea era conseguir fotos de cerca de frailecillos, pero no ha habido suerte. Había muchos, pero anidaban en un acantilado inaccesible y sólo nos pegaban pasadas por delante a toda velocidad. Muy chulos de ver, pero imposibles de fotografiar sin un potente teleobjetivo!!!
+Hoy nos hemos levantado en el camping de [Vík í Mýrdal](posts/vik-i-myrdal-iceland-pills-12). Hemos subido andando desde Vik hasta el acantilado que separa Vik de la playa Black Beach. La idea era conseguir fotos de cerca de frailecillos, pero no ha habido suerte. Había muchos, pero anidaban en un acantilado inaccesible y sólo nos pegaban pasadas por delante a toda velocidad. Muy chulos de ver, pero imposibles de fotografiar sin un potente teleobjetivo!!!
 
 A la vuelta del paseo el cansancio acumulado de los mayores unido al 'aburrimiento' de los pequeños hacen peligrar la agenda marcada! Pero no hay tregua. Comemos un bocata con cuatro cosas del supermercado, un café en el mítico Schoolbus de los Simpsons y como nuevos!
 
@@ -111,7 +111,7 @@ A la vuelta del paseo el cansancio acumulado de los mayores unido al 'aburrimien
 
 *Mítico autobús escolar de los Simpsons, reconvertido en cafetería.*
 
-Tras el café (Sami un 'hot chocolate') hemos partido camino a [Skógafoss](skogafoss-iceland-pills-13/). Una cascada brutal!!!
+Tras el café (Sami un 'hot chocolate') hemos partido camino a [Skógafoss](posts/skogafoss-iceland-pills-13). Una cascada brutal!!!
 Nos ha gustado mucho y nos ha levantado el ánimo. Luego ya hemos seguido para terminar en el camping municipal de Reykjavik.
 
 ![Skógafoss, un caudal de agua sólo superado por el caudal de turistas!](attachments/Pasted-image-20240830120535-1024x576.webp)
@@ -121,7 +121,7 @@ Nos ha gustado mucho y nos ha levantado el ánimo. Luego ya hemos seguido para t
 ## 26 agosto 2024
 ---
 
-Hoy hemos pasado el día en [Reykjavik](un-paseo-por-reykjavik-iceland-pills-14/). Un revival de mi anterior viajeíƒÂ¢í¢â€šÂ¬í‚Â¦ Mismo camping, paseo por el parque botánico, por las calles de Reykjavik, su iglesia, etc.
+Hoy hemos pasado el día en [Reykjavik](posts/un-paseo-por-reykjavik-iceland-pills-14). Un revival de mi anterior viajeíƒÂ¢í¢â€šÂ¬í‚Â¦ Mismo camping, paseo por el parque botánico, por las calles de Reykjavik, su iglesia, etc.
 La nota curiosa: paseando por un parque, de repente llega un dron gigante y entrega un paquete a una señora! Le he preguntado y resulta que era la madre de un tío que se está montando una empresa de entrega de comida mediante drones. He estado hablando con ella, y al final nos ha hecho un pedido de tres fajitas y botellines de zumo.
 
 ![Con nuestra comida repartida vía dron!](attachments/Pasted-image-20240830121448-1024x577.webp)

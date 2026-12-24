@@ -7,7 +7,7 @@ draft: false
 ---
 En esta página se indexan todas las actividades clasificadas por categorías:
 
-- [[../posts/ascensiones]]
-- [[../posts/btt]]
-- [[SKIMO]]
+- [Ascensiones](posts/tag/ascensiones)
+- [BTT](posts/tag/btt)
+- [SKIMO](posts/tag/skimo)
 ---

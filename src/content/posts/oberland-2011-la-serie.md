@@ -21,12 +21,12 @@ No te lo puedes perder.
 
 Añadimos a continuación el enlace a los sucesivos episodios de la serie:
 
-- [Episodio 1: toma de contacto](oberland-2011-episodio-1/).
-- [Episodio 2: Mittaghorn](oberland-2011-episodio-2/).
-- [Episodio 3: Jungfrau (Intento)](oberland-2011-episodio-3/).
-- [Episodio 4: Mönch](oberland-2011-episodio-4/).
-- [Episodio 5: Grosses-Fiescherhorn](oberland-2011-episodio-5/)
-- [Episodio 6: Wyssnollen](oberland-2011-episodio-6/)
-- [Episodio 7: fin de la serie](oberland-2011-episodio-7-fin-de-la-serie/)
+- [Episodio 1: toma de contacto](posts/oberland-2011-episodio-1).
+- [Episodio 2: Mittaghorn](posts/oberland-2011-episodio-2).
+- [Episodio 3: Jungfrau (Intento)](posts/oberland-2011-episodio-3).
+- [Episodio 4: Mönch](posts/oberland-2011-episodio-4).
+- [Episodio 5: Grosses-Fiescherhorn](posts/oberland-2011-episodio-5)
+- [Episodio 6: Wyssnollen](posts/oberland-2011-episodio-6)
+- [Episodio 7: fin de la serie](posts/oberland-2011-episodio-7-fin-de-la-serie)
 
 

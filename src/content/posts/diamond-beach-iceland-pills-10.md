@@ -15,7 +15,7 @@ tags:
 
 ## La Playa de los Diamantes: un Tesoro de Hielo y Arena Negra
 
-En el sur de Islandia, junto a la famosa laguna glacial de [Jökulsárlón](jokullsarlon-iceland-pills-9/), se encuentra uno de los lugares más emblemáticos y fotogénicos del país: la Diamond Beach, o BreiíƒÂ°amerkursandur en islandés. Esta playa de arena negra volcánica es un verdadero tesoro natural, donde los icebergs centenarios se mezclan con la oscuridad del suelo, creando un panorama que parece salido de un cuento de hadas.
+En el sur de Islandia, junto a la famosa laguna glacial de [Jökulsárlón](posts/jokullsarlon-iceland-pills-9), se encuentra uno de los lugares más emblemáticos y fotogénicos del país: la Diamond Beach, o BreiíƒÂ°amerkursandur en islandés. Esta playa de arena negra volcánica es un verdadero tesoro natural, donde los icebergs centenarios se mezclan con la oscuridad del suelo, creando un panorama que parece salido de un cuento de hadas.
 
 Origen y Formación
 

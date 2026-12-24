@@ -13,7 +13,7 @@ tags:
   - ferratas
   - viajes
 ---
-Este verano, el equipo SQLP desechíƒÂ¯¿í‚Â½ la idea inicial de recorrer en valle del Loira en bici (La mitad que les faltaba, ya hicieron el verano anterior su primera incursiíƒÂ¯¿í‚Â½n en tierras galas: [La Loire íƒÂ¯¿í‚Â½ velíƒÂ¯¿í‚Â½](la-loire-a-velo/)), debido al esguince de tobillo de AlbertoEpic, que no le habíƒÂ¯¿í‚Â½a dejado entrenar lo suficiente.
+Este verano, el equipo SQLP desechíƒÂ¯¿í‚Â½ la idea inicial de recorrer en valle del Loira en bici (La mitad que les faltaba, ya hicieron el verano anterior su primera incursiíƒÂ¯¿í‚Â½n en tierras galas: [La Loire íƒÂ¯¿í‚Â½ velíƒÂ¯¿í‚Â½](posts/la-loire-a-vélo)), debido al esguince de tobillo de AlbertoEpic, que no le habíƒÂ¯¿í‚Â½a dejado entrenar lo suficiente.
 
 A cambio, improvisaron un viaje en furgoneta por los Alpes, a conocer la zona de Dolomitas. ReseíƒÂ¯¿í‚Â½amos a continuaciíƒÂ¯¿í‚Â½n una breve críƒÂ¯¿í‚Â½nica por si a alguien le puede servir de referencia...
 
@@ -81,7 +81,7 @@ Continuamos el camino hastaíƒÂ¯¿í‚Â½Madonna di Campiglio, y pasamos al
 
 Anoche subimos a dormir con la furgo junto alíƒÂ¯¿í‚Â½Rifugio Patascoss. Hoy nos toca excursiíƒÂ¯¿í‚Â½n por aquíƒÂ¯¿í‚Â½.
 
-Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](madonna-di-campiglio-patascoss/).
+Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](posts/madonna-di-campiglio-patascoss).
 
 Al terminar el díƒÂ¯¿í‚Â½a, volvemos a la carretera y llegaremos a dormir a Molveno.
 
@@ -99,7 +99,7 @@ Pasamos el díƒÂ¯¿í‚Â½a en Molveno, turisteando, corriendo, explorando,
 
 [https://i.imgur.com/kDFJoeT.jpg](https://i.imgur.com/kDFJoeT.jpg) Para cenar, seguimos con los productos tíƒÂ¯¿í‚Â½picos: pizza!
 
-Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](molveno-la-cara-b-de-madonna-di-campiglio/).
+Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](posts/molveno-la-cara-b-de-madonna-di-campiglio).
 
 [/toggle]
 
@@ -107,7 +107,7 @@ Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](molveno-la-cara-
 
 Amanecemos de nuevo eníƒÂ¯¿í‚Â½Molveno. Hoy toca excursiíƒÂ¯¿í‚Â½n familiar. Empezamos cogiendo el telecabina y posterior telesilla que te suben hasta el Rifugio la Montanara, y regresamos caminando. Un recorrido parecido al de ayer de AlbertoEpic.
 
-Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](molveno-la-cara-b-de-madonna-di-campiglio/).
+Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](posts/molveno-la-cara-b-de-madonna-di-campiglio).
 
 Y a la bajada, toca levantar el campamento y marchamos a visitar Trento.
 
@@ -133,13 +133,13 @@ Atravesamos una zona espectacular, con frondosos bosques y algunos de los míƒ�
 
 Nos levantamos sin prisas, desayunamos y vamos hasta Cortina d'Ampezzo. Un poco de turismo, paseo, comida,... y subimos a dormir al parking junto al Rifugio Auronzo, ya dentro del Parco Naturale Tre Cime (Naturpark Drei Zinnen).
 
-Una vez allíƒÂ¯¿í‚Â½, echo cuentas y salgo pitando para hacer una ferrata al Monte Paterno. Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](paternkofel-monte-paterno-ferratas-de-luca-innerkofler-y-delle-forcelle/).
+Una vez allíƒÂ¯¿í‚Â½, echo cuentas y salgo pitando para hacer una ferrata al Monte Paterno. Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](posts/paternkofel-monte-paterno-ferratas-de-luca-innerkofler-y-delle-forcelle).
 
 [/toggle]
 
 [toggle title="1 de septiembre" open="no"]
 
-Despertamos en el parking, y hoy le toca la ferrata a Luzia.íƒÂ¯¿í‚Â½Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](paternkofel-monte-paterno-ferratas-de-luca-innerkofler-y-delle-forcelle/).
+Despertamos en el parking, y hoy le toca la ferrata a Luzia.íƒÂ¯¿í‚Â½Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](posts/paternkofel-monte-paterno-ferratas-de-luca-innerkofler-y-delle-forcelle).
 
 [https://i.imgur.com/PVTMl8Q.jpg](https://i.imgur.com/PVTMl8Q.jpg) Retorno desde el Col de Mezzo hasta el parking del Rifugio Auronzo.
 
@@ -163,7 +163,7 @@ Aprovechamos para entrar a visitar Nimes, con un interesante pasado de la íƒÂ
 
 Amanecemos en Sant Feliu de Guixols.íƒÂ¯¿í‚Â½Hemos querido venir hasta aquíƒÂ¯¿í‚Â½ para conocer la famosa víƒÂ¯¿í‚Â½a ferrata Cala del MolíƒÂ¯¿í‚Â½.
 
-Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](via-ferrata-cala-del-moli/).
+Puedes ver [míƒÂ¯¿í‚Â½s detalles haciendo click aqui](posts/via-ferrata-cala-del-moli).
 
 YíƒÂ¯¿í‚Â½despuíƒÂ¯¿í‚Â½s de un poco de playa, ferrata y míƒÂ¯¿í‚Â½s playa, ahora síƒÂ¯¿í‚Â½ que síƒÂ¯¿í‚Â½, por fin volvemos a casa. :-(
 

@@ -20,7 +20,7 @@ Puedes ver la representación del itinerario sobre un mapa 3D:https://video.reli
 <iframe src="https://www.gpsies.com/mapOnly.do?fileId=aacrdkscwavydaxb" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
 
 ![Imagen](https://i.imgur.com/YI82QE9.jpg)
-En la cima del vértice de Anayet, un mirador excepcional, AlbertoEpic aprovechó la oportunidad para sacar una nueva foto esférica. Puedes verla [haciendo click aquí](https://soloquedalopeor.com/producto/vertice-del-anayet-2-555m/).
+En la cima del vértice de Anayet, un mirador excepcional, AlbertoEpic aprovechó la oportunidad para sacar una nueva foto esférica. Puedes verla [haciendo click aquí](https://pano360.soloquedalopeor.com/productos/vertice-de-anayet-2-555m/).
 Foto esférica
 Terminada!
 100%

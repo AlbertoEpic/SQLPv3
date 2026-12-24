@@ -20,7 +20,7 @@ A continuación puedes ver un mapa con el track de la ruta:
 
 Y si te aclaras mejor, debajo puedes ver el track animado sobre un mapa en 3D:
 
-AlbertoEpic no perdió la ocasión para sacar una foto esférica desde el mirador que hay a mitad de la via_ferrata de La Mora, con unas excelentes vistas de los Mallos de Riglos y toda la Galliguera. Puedes verla [haciendo click en este enlace](https://pano360.soloquedalopeor.com/panorama/via-ferrata-de-la-mora-pena-rueba-mirador/). No te la pierdas!
+AlbertoEpic no perdió la ocasión para sacar una foto esférica desde el mirador que hay a mitad de la via_ferrata de La Mora, con unas excelentes vistas de los Mallos de Riglos y toda la Galliguera. Puedes verla [haciendo click en este enlace](https://pano360.soloquedalopeor.com/productos/via-ferrata-de-la-mora-pena-rueba-mirador/). No te la pierdas!
 
 ![https://i.imgur.com/smDdPcZ.jpg](https://i.imgur.com/smDdPcZ.jpg)En los primeros tramos de la ferrata Varela-Portillo...
 
@@ -34,5 +34,5 @@ AlbertoEpic no perdió la ocasión para sacar una foto esférica desde el mirado
 
 ![https://i.imgur.com/wN5MKb2.jpg](https://i.imgur.com/wN5MKb2.jpg)July, la mítica componente del SQLP TerreXtrem Team, en pleno descenso de la ferrata de la Mora.
 
-![https://i.imgur.com/MeMUQ6e.jpg](https://i.imgur.com/MeMUQ6e.jpg)Nuestros protagonistas desviándose de la ruta principal para ascender al mirador, desde el cual está sacada [la foto esférica](https://pano360.soloquedalopeor.com/panorama/via-ferrata-de-la-mora-pena-rueba-mirador/)...
+![https://i.imgur.com/MeMUQ6e.jpg](https://i.imgur.com/MeMUQ6e.jpg)Nuestros protagonistas desviándose de la ruta principal para ascender al mirador, desde el cual está sacada [la foto esférica](https://pano360.soloquedalopeor.com/productos/via-ferrata-de-la-mora-pena-rueba-mirador/)...
 

@@ -23,7 +23,7 @@ Durante la subida, AlbertoEpic no dejaba de pensar en la retirada, con un cielo 
 Foto esférica en elaboración...
 Terminada!
 100%
-Ver panorama esférico desde la cima del [pico de Paderna](https://soloquedalopeor.com/producto/pico-de-paderna-2-628m/).
+Ver panorama esférico desde la cima del [pico de Paderna](https://pano360.soloquedalopeor.com/catalogo).
 
 Las condiciones de temperatura y humedad supusieron un descenso con esa fantástica nieve tipo 'pescadería'.
 

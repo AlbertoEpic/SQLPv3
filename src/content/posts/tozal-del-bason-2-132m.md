@@ -31,7 +31,7 @@ Dejamos el coche en el collado de Plana Canal, justo en el límite del PN de Ord
 ## Pano 360º
 
 > [!important] Pano360º
-> Como no podía ser de otra manera, el equipo SQLP arrastró toda la ruta el pesado equipo necesario para poder ofrecerte ahora esta foto esférica con cimas etiquetadas, y que puedas opinar por tí mismo de un lugar único así...  *[Haz click aquí](https://pano360.soloquedalopeor.com/panorama/tozal-de-bason-2-132m/)*
+> Como no podía ser de otra manera, el equipo SQLP arrastró toda la ruta el pesado equipo necesario para poder ofrecerte ahora esta foto esférica con cimas etiquetadas, y que puedas opinar por tí mismo de un lugar único así...  *[Haz click aquí](https://pano360.soloquedalopeor.com/productos/tozal-de-bason-2-132m/)*
 
 ## Las fotos
 
@@ -55,7 +55,7 @@ Dejamos el coche en el collado de Plana Canal, justo en el límite del PN de Ord
 
 *'Bodegón' con mochila y pluma de buitre en la cima del Tozal de San Vicenda.*
 
-![Regresando por la pista desde el refugio de San Vicenda al cuello de Plana Canal. Características formaciones geológicas del Cañón de Añisclo, con [los Sestrales](https://pano360.soloquedalopeor.com/panorama/sestral-alto-2-101m/) a la izquierda...](attachments/P6210134-Mejorado-NR-1024x768.webp)
+![Regresando por la pista desde el refugio de San Vicenda al cuello de Plana Canal. Características formaciones geológicas del Cañón de Añisclo, con [los Sestrales](https://pano360.soloquedalopeor.com/productos/sestral-alto-2-101m/) a la izquierda...](attachments/P6210134-Mejorado-NR-1024x768.webp)
 
 *Regresando por la pista desde el refugio de San Vicenda al cuello de Plana Canal. Características formaciones geológicas del Cañón de Añisclo, con los Sestrales a la izquierda...*
 

@@ -35,7 +35,7 @@ Si te ha motivado y estás interesado en ir tras los pasos de nuestro equipo, te
 
 ## El Miniplaneta
 ![](attachments/Tendenera_planeta2-150x150.webp)
-Por supuesto no podí­a faltar una de nuestras fotos esféricas desde la cumbre, con infinidad de cimas etiquetadas!!! Haz [**click aquí**](https://pano360.soloquedalopeor.com/panorama/tendenera-2-845m/) para verla en nuestra web dedicada: 
+Por supuesto no podí­a faltar una de nuestras fotos esféricas desde la cumbre, con infinidad de cimas etiquetadas!!! Haz [**click aquí**](https://pano360.soloquedalopeor.com/productos/tendenera-2-845m/) para verla en nuestra web dedicada: 
 https://pano360.soloquedalopeor.com
 
 La jornada resultó como viene siendo habitual en un dí­a de esquí­ de primavera: desde el momento "yo no salgo del coche! No hay nieve, hace mucho frí­o, un viento racheado muy desagradable... (Ande vamo, zeñorita, ande vamo?)", pasando por momentos de silencioso esfuerzo mantenido, alegrí­a contenida en una cima totalmente invernal tras una concentrada subida con cuchillas por la nieve helada, y terminando con una jubilosa bajada por la nieve 'mantequilla'!

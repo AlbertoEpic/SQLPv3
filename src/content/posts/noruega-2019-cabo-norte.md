@@ -21,7 +21,7 @@ Al dí­a siguiente llegan a Cabo Norte. Tí­pica visita de turisteo con muchas
 ![Imagen](https://i.imgur.com/ZwQGcms.jpg)
 Para variar, AlbertoEpic no desaprovecha la oportunidad y saca una foto esférica en Cabo Norte.
 
-Puedes verlaÂ [haciendo click aquí­](https://soloquedalopeor.com/producto/cabo-norte-nordkapp-noruega/)...
+Puedes verlaÂ [haciendo click aquí­](https://pano360.soloquedalopeor.com/catalogo)...
 Ascensión al Skipsfjordutsikten en circular
 El 19 de agosto, antes de comenzar a bajar hacia el sur, disponen de una ventana matinal de buen tiempo para empezar a 'mover las patitas' un poco, que ya apetece... Hace muuucho viento, así­ que desde el camping alzan la vista al horizonte... y la punta más apetecible que se ve resulta ser el Skipsfjordutsikten.
 

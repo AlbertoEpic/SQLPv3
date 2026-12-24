@@ -35,5 +35,5 @@ Aunque en el comienzo de la ruta se va siguiendo un tendido eléctrico que le qu
 
 ![](https://i.imgur.com/mIAYDpY.jpg)											Y sin mayores novedades regresamos al parking de la explanada del monasterio nuevo.
 
-Has podido ver la versión para niños de la ruta. Pero si eres también fanático del enduro BTT, te gustará recorrer estos senderos con tu bici. Te sugerimos ver esta ruta: [BTT Enduro: Miradores de San Juan de la Peña](btt-enduro-miradores-de-san-juan-de-la-pena/)
+Has podido ver la versión para niños de la ruta. Pero si eres también fanático del enduro BTT, te gustará recorrer estos senderos con tu bici. Te sugerimos ver esta ruta: [BTT Enduro: Miradores de San Juan de la Peña](posts/btt-enduro-miradores-de-san-juan-de-la-pena)
 

@@ -21,7 +21,7 @@ Con más tiempo, una excelente opción endurera es bajar por el sendero desde el
 A continuación puedes ver el track con la ruta de ascensión.
 <iframe src="https://www.alltrails.com/widget/recording/activity-5129622790-d7c1871?u=m" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" title="AllTrails: Trail Guides and Maps for Hiking, Camping, and Running"></iframe>
 Nuestros dos especialistas van mejorando en su faceta como reporteros gráficos. A continuación puedes ver un ví­deo-reportaje con las imágenes de la memorable tarde pasada a las puertas del PN Ordesa.https://youtu.be/kBUkxWxZYogA destacar que AlbertoEpic no perdió la oportunidad para sacar una nueva foto esférica: se hizo sitio entre un millar de moscas que le disputaban la posición en la misma cima del Tozal y plantó el trí­pode sobre las rocas que marcan la máxima altura.
-[https://pano360.soloquedalopeor.com/panorama/tozal-de-las-comas-2-342m/](https://pano360.soloquedalopeor.com/panorama/tozal-de-las-comas-2-342m/)Tozal de Las Comas
+[https://pano360.soloquedalopeor.com/productos/tozal-de-las-comas-2-342m/](https://pano360.soloquedalopeor.com/productos/tozal-de-las-comas-2-342m/)Tozal de Las Comas
 
 Te recordamos que puedes ver esta y muchas más en nuestro portal especí­fico de fotos esféricas:
 ![](attachments/logo_Pano360_600x150-300x80.webp)](https://pano360.soloquedalopeor.com)pano360.soloquedalopeor.com

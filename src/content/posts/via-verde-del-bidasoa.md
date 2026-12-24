@@ -12,7 +12,7 @@ tags:
   - val_de_zafan
 ---
 Un finde, una vía verde, dos globeros y dos globeritos...
-El pasado finde, Chus y AlbertoEpic hicieron coincidir por fin sus coordenadas espaciotemporales y marcharon con Iván y Sami a hacer la [Vía Verde del Bidasoa](http://www.viasverdes.com/itinerarios/itinerario.asp?id=92). Tras el éxito de [la del Plazaola](via-verde-del-plazaola/), Sami ya estaba 'enganchao' a esto de las vías verdes, y parece que ahora se ha unido también Iván! :-)
+El pasado finde, Chus y AlbertoEpic hicieron coincidir por fin sus coordenadas espaciotemporales y marcharon con Iván y Sami a hacer la [Vía Verde del Bidasoa](http://www.viasverdes.com/itinerarios/itinerario.asp?id=92). Tras el éxito de [la del Plazaola](posts/via-verde-del-plazaola), Sami ya estaba 'enganchao' a esto de las vías verdes, y parece que ahora se ha unido también Iván! :-)
 
 El plan original era ir el viernes al salir del cole a domir a Santesteban (Inicio de la ruta), sábado vía verde hasta Irún, dormir allí y domingo de playa. Pero por problemas de agenda la actividad se limitó a llegar a dormir el sábado a Santesteban.
 

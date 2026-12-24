@@ -66,6 +66,6 @@ Y como era un dí­a muy 'escénico', en SQLP hemos preparado otro Reel para sin
 ---
 
 
-Puedes volver al í­ndice general [haciendo click aquí­](skimo-en-las-lofoten/).
+Puedes volver al í­ndice general [haciendo click aquí­](posts/skimo-en-las-lofoten).
 
 

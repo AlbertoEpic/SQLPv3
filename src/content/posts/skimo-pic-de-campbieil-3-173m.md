@@ -18,6 +18,6 @@ El 6 de abril de 2023, Los especialistas Xavi, Miriam y AlbertoEpic realizaron l
 
 [http://bit.ly/campbieil](http://bit.ly/campbieil)
 
-Nuestro especialista AlbertoEpic no perdió la ocasión de sacar una foto esférica para nuestra web específica [pano360.soloquedalopeor.com](https://pano360.soloquedalopeor.com/panorama/pic-de-campbieil-3-173m/).
+Nuestro especialista AlbertoEpic no perdió la ocasión de sacar una foto esférica para nuestra web específica [pano360.soloquedalopeor.com](https://pano360.soloquedalopeor.com/productos/pic-de-campbieil-3-173m/).
 Puedes verla con las cimas etiquetadas [haciendo click aquí](http://bit.ly/campbieil) o en la imagen de la izquierda...
 

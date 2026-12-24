@@ -18,5 +18,5 @@ No llegamos al pico que habíamos pensado, se hacía tarde, pero daba igual. El 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/BuzDNM9BvRg" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-[(*)](atasco-computacional-necesario-mecenazgo/) Nuevamente, la calidad del video-documental queda limitada por las características del equipo de edición. Seguimos ahorrando para un ordenador más potente...
+[(*)](posts/atasco-computacional-necesario-mecenazgo) Nuevamente, la calidad del video-documental queda limitada por las características del equipo de edición. Seguimos ahorrando para un ordenador más potente...
 

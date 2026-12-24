@@ -39,7 +39,7 @@ Puedes ver a continuación un breve vídeo de la actividad:https://youtu.be/hVia
 ![Imagen](https://i.imgur.com/BT5XOTC.jpg)
 AlbertoEpic no pierde la ocasión de sacar una nueva foto esférica desde la cima alcanzada...
 
-Puedes verlaí‚Â haciendo [click aquí](https://soloquedalopeor.com/producto/reinebringen/).
+Puedes verlaí‚Â haciendo [click aquí](https://pano360.soloquedalopeor.com/catalogo).
 
 Por si le puede servir a alguien, dejamos en nuestra base de datos el track de la ruta:
 <iframe src="https://www.gpsies.com/mapOnly.do?fileId=uwcikldojbhsdfol" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>

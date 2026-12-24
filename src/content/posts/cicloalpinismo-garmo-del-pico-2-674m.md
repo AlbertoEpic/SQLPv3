@@ -22,8 +22,8 @@ Antes de mostrártelos, añadimos a continuación el track de la actividad para 
 A continuación te dejamos con las siempre jugosas imágenes registradas por el drone:
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/lcHfZU0fCfg" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-[https://pano360.soloquedalopeor.com/panorama/garmo-del-pico-2-674m/](https://pano360.soloquedalopeor.com/panorama/garmo-del-pico-2-674m/)
-[Garmo del Pico - Foto esférica](https://pano360.soloquedalopeor.com/panorama/garmo-del-pico-2-674m/)
+[https://pano360.soloquedalopeor.com/productos/garmo-del-pico-2-674m/](https://pano360.soloquedalopeor.com/productos/garmo-del-pico-2-674m/)
+[Garmo del Pico - Foto esférica](https://pano360.soloquedalopeor.com/productos/garmo-del-pico-2-674m/)
 Aquí puedes acceder a la foto esférica en la sección específica de nuestra web, Pano360.soloquedalopeor.com
 
 ![](https://i.imgur.com/Spj2a5I.jpg)AlbertoEpic en la cima S del Garmo del Pico.

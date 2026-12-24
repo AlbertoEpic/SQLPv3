@@ -21,5 +21,5 @@ A destacar la performance de Coco, que en su bautismo con la fatbike demostró s
 A continuación, os dejamos con el video de la actividad.
 <iframe src="https://www.youtube.com/embed/pWxwSWZNfsA?showinfo=0" width="669" height="376" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 
-Te recordamos que, si te ha gustado el video y quisierasí‚Â emular a los especialistas de SQLP, ahora tienes una gran oportunidad!!! La Specialized FatBoy SE (La que lleva Coco en el video), un auténtico monstruo de la flotabilidad y control sobre nieve, está en venta. [Puedes consultarlo aquí.](https://soloquedalopeor.com/tienda/#!/Specialized-FATBOY-SE-2016/p/73582629/category=14959220)
+Te recordamos que, si te ha gustado el video y quisierasí‚Â emular a los especialistas de SQLP, ahora tienes una gran oportunidad!!! La Specialized FatBoy SE (La que lleva Coco en el video), un auténtico monstruo de la flotabilidad y control sobre nieve, está en venta. Puedes consultarlo aquí.
 

@@ -17,7 +17,7 @@ tags:
 
 
 
-[attachments/SierraNegra.webp](attachments/SierraNegra.webp)
+
 
 
 Pedaleando por el lomo de la Sierra Negra. Foto: Rafa Moreno

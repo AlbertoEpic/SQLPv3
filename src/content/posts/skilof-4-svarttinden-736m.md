@@ -55,6 +55,6 @@ El cuarto dí­a de skimo en las islas Lofoten, subimos al Svarttinden, al princ
 
 ---
 
-Puedes volver al í­ndice general [haciendo click aquí­](skimo-en-las-lofoten/).
+Puedes volver al í­ndice general [haciendo click aquí­](posts/skimo-en-las-lofoten).
 
 

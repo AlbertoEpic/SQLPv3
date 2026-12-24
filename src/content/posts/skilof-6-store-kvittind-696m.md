@@ -17,7 +17,7 @@ Esta es nuestra última actividad en Noruega. Mañana toca avión y para casa. E
 
 <iframe class="alltrails" src="https://www.alltrails.com/es/widget/map/map-ff450ba-11?scrollZoom=ó&u=m&sh=w4k06q" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" title="AllTrails: Trail Guides and Maps for Hiking, Camping, and Running"></iframe>
 
-Un dí­a más, buenas condiciones para fotos y drone, el pobre AlbertoEpic va sobrepasado por los acontecimientos... Ascienden al Store Kvittind, desde donde se aprovecha para sacar una nueva foto esférica desde el dron. Como siempre, procesada debidamente por [Pano360](https://pano360.soloquedalopeor.com/) para obtener esta [foto esférica con cimas etiquetadas](https://pano360.soloquedalopeor.com/panorama/store-kvittind-696m-islas-lofoten-noruega/).
+Un dí­a más, buenas condiciones para fotos y drone, el pobre AlbertoEpic va sobrepasado por los acontecimientos... Ascienden al Store Kvittind, desde donde se aprovecha para sacar una nueva foto esférica desde el dron. Como siempre, procesada debidamente por [Pano360](https://pano360.soloquedalopeor.com/) para obtener esta [foto esférica con cimas etiquetadas](https://pano360.soloquedalopeor.com/productos/store-kvittind-696m-islas-lofoten-noruega/).
 
 ![Desde el borde de la carretera, en el lugar donde comenzamos hoy.](attachments/P4051054-1024x768.webp)
 
@@ -53,6 +53,6 @@ Un dí­a más, buenas condiciones para fotos y drone, el pobre AlbertoEpic va s
 
 ---
 
-Puedes volver al í­ndice general [haciendo click aquí­](skimo-en-las-lofoten/).
+Puedes volver al í­ndice general [haciendo click aquí­](posts/skimo-en-las-lofoten).
 
 

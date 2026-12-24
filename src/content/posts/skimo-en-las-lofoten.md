@@ -32,19 +32,19 @@ Y bueno, tras sus palabras, aquí­ va un ví­deo resumen de la semana, con im�
 ## El índice
 A continuación detallamos brevemente las actividades, dí­a a dí­a. En una serie que vamos a llamar 'SkiLof' (Skimo en las Lofoten):
 
-- [SkiLof 1 - Varden (700m)](skilof-1-varden-700m/)
+- [SkiLof 1 - Varden (700m)](posts/skilof-1-varden-700m)
 - [skilof-1-varden-700m](skilof-1-varden-700m.md)
 
-- [SkiLof 2 - Torksmannen (755m)](skilof-2-torksmannen-755m/)
+- [SkiLof 2 - Torksmannen (755m)](posts/skilof-2-torksmannen-755m)
 - [SkiLof 2 - Torksmannen (755m)](posts/skilof-2-torksmannen-755m.md)
 
-- [SkiLof 3 - Paseo desde el Trollfjord](skilof-3-un-garbeo-desde-el-trollfjord/)
+- [SkiLof 3 - Paseo desde el Trollfjord](posts/skilof-3-un-garbeo-desde-el-trollfjord)
 
-- [SkiLof 4 - Svarttinden (736m)](skilof-4-svarttinden-736m/)
+- [SkiLof 4 - Svarttinden (736m)](posts/skilof-4-svarttinden-736m)
 
-- [SkiLof 5 - Rundfjellet (803m)](skilof-5-rundfjellet-803m/)
+- [SkiLof 5 - Rundfjellet (803m)](posts/skilof-5-rundfjellet-803m)
 
-- [SkiLof 6 - Store Kvittind (696m)](skilof-6-store-kvittind-696m/)
+- [SkiLof 6 - Store Kvittind (696m)](posts/skilof-6-store-kvittind-696m)
 
 ## Las fotos
 

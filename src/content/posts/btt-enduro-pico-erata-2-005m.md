@@ -37,7 +37,7 @@ Los tiempos incluyen breves paradas para fotos y disfrute del paisaje... Hemos a
 ![Imagen](https://i.imgur.com/CWjYdNP.jpg)
 Pese a no ser el mejor día para ello debido a la abundante nubosidad, AlbertoEpic sacó una nueva foto esférica que puedes ver en la sección correspondiente de nuestra web:
 
-[PanoSphere: Pico Erata](https://soloquedalopeor.com/producto/pico-erata-2-005m/)
+[PanoSphere: Pico Erata](https://pano360.soloquedalopeor.com/catalogo)
 
 Y a continuación algunas fotos para que veas la calidad de la ruta...
 ![Imagen](https://i.imgur.com/WMq9xSJ.jpg)

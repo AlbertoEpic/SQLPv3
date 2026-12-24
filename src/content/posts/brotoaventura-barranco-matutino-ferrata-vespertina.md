@@ -36,5 +36,5 @@ Tienes toda la información de la mismaÂ [en este enlace](https://deandar.com/
 
 ![](https://i.imgur.com/kL5JTZX.jpg)											AlbertoEpic haciendo el canelo después del puente tibetano
 
-De ocasiones anteriores, y relacionado con el contenido de este post, puedes ver el ví­deo del [descenso del Sorrosal haciendo click aquí­](barranco-de-sorrosal/) y un ví­deo de laÂ [cascada del Sorrosal a vista de dron haciendo click aquí­](https://www.youtube.com/watch?v=ilXhjZ-c0nQ).
+De ocasiones anteriores, y relacionado con el contenido de este post, puedes ver el ví­deo del [descenso del Sorrosal haciendo click aquí­](posts/barranco-de-sorrosal) y un ví­deo de laÂ [cascada del Sorrosal a vista de dron haciendo click aquí­](https://www.youtube.com/watch?v=ilXhjZ-c0nQ).
 

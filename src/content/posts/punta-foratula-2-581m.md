@@ -37,5 +37,5 @@ AlbertoEpic en los últimos metros para la cima.
 
 Por supuesto, las condiciones fueron buenas para poder sacar otra foto esférica. En estos momentos la tenemos 'en el horno', la factoría SQLP está trabajando para poder ofreceros cuanto antes una nueva foto esférica con etiquetas en su [sección correspondiente](https://soloquedalopeor.com/fotos-esfericas/)...
 ****************ACTUALIZADO****************
-Ya está lista la foto esférica 360... Puedes verla haciendo [click en este enlace](https://soloquedalopeor.com/producto/punta-foratula-2-581m/).
+Ya está lista la foto esférica 360... Puedes verla haciendo [click en este enlace](https://pano360.soloquedalopeor.com/catalogo).
 

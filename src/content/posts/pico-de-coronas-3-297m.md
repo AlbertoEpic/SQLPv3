@@ -18,7 +18,7 @@ tags:
 
 El pasado sábado, y sin estar muy convencidos, en SQLP decidimos dar por concluída la temporada de skimo '24/25. Por arriba sigue quedando mucha nieve, sí... pero las temperaturas en el llano hacen que la bici nos mire con ojitos cada vez que pasamos por su lado en el garage ;-)
 
-Y en este caso se daban las condiciones para realizar una actividad que nos deje buen sabor de boca hasta el próximo invierno: porteo breve, hasta La Renclusa, buena meteo y mejor compañía. Se reunieron [tres históricos de SQLP](skimo-pic-de-neouvielle-3-091m/) (Miriam, Silvia y AlbertoEpic) junto con un nuevo y prometedor fichaje, Elena.
+Y en este caso se daban las condiciones para realizar una actividad que nos deje buen sabor de boca hasta el próximo invierno: porteo breve, hasta La Renclusa, buena meteo y mejor compañía. Se reunieron [tres históricos de SQLP](posts/skimo-pic-de-neouvielle-3-091m) (Miriam, Silvia y AlbertoEpic) junto con un nuevo y prometedor fichaje, Elena.
 
 ## El vídeo
 A continuación puedes ver el vídeo de la actividad, gracias a Producciones SQLP:

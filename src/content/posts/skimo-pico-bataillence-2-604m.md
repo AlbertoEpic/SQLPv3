@@ -44,7 +44,7 @@ En la cima, AlbertoEpic aprovechó para sacar una nueva foto esférica. Está en
 Foto esférica en elaboración...
 Terminada!
 100%
-Ver panorama esférico desde la cima del [pico Bataillence](https://soloquedalopeor.com/producto/pico-bataillence-2-604m/).
+Ver panorama esférico desde la cima del [pico Bataillence](https://pano360.soloquedalopeor.com/catalogo).
 
 Hemos añadido el track a nuestra base de datos. A continuación puedes consultar el track y descargarlo. ¿Te interesa una actividad sin compromisos que deja un gran sabor de boca? Esta es la tuya!
 <iframe src="https://www.gpsies.com/mapOnly.do?fileId=eeoeaovgtphetusb" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>

@@ -12,7 +12,7 @@ tags:
   - pico_del_verde
   - valle_de_tena
 ---
-Tras el éxito con el formato de la [actividad del Musales](cicloalpinismo-pico-musales-2-654m/), Myriam y AlbertoEpic repiten concepto en el pico del Verde. Salen de Panticosa en BTT, suben por la pista de La Ripera, el Rincón del Verde hasta la Collada de Sabocos/del Verde. A partir de allí­, toca empujar la bici hasta la base de la cúpula final (Desde allí­ la bajada es ciclable). Sólo les falta culminar a pie la ascensión hasta la cima de la Montaña del Verde.
+Tras el éxito con el formato de la [actividad del Musales](posts/cicloalpinismo-pico-musales-2-654m), Myriam y AlbertoEpic repiten concepto en el pico del Verde. Salen de Panticosa en BTT, suben por la pista de La Ripera, el Rincón del Verde hasta la Collada de Sabocos/del Verde. A partir de allí­, toca empujar la bici hasta la base de la cúpula final (Desde allí­ la bajada es ciclable). Sólo les falta culminar a pie la ascensión hasta la cima de la Montaña del Verde.
 
 A continuación puedes ver el mapa con el track:
 

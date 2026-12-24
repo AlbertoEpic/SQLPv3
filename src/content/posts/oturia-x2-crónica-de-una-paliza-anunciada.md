@@ -17,7 +17,7 @@ Hoy hacemos un importante anuncio en SQLP: nuestro especialista AlbertoEpic acab
 ## Reflexiones
 Te dejamos con algunos retazos de sus pensamientos tras las primeras pruebas:
 
-> Cuando tienes un nuevo juguete ([[BTT]] a pilas) te asomas a un mundo totalmente nuevo. Es imposible asemejar una bici eléctrica a una bici 'acústica'. Es un deporte totalmente diferente. Cualquier parecido entre las dos es pura coincidencia, como que las dos coinciden en el número de ruedas...
+> Cuando tienes un nuevo juguete ([BTT](posts/tag/btt) a pilas) te asomas a un mundo totalmente nuevo. Es imposible asemejar una bici eléctrica a una bici 'acústica'. Es un deporte totalmente diferente. Cualquier parecido entre las dos es pura coincidencia, como que las dos coinciden en el número de ruedas...
 > Desde el punto de vista del ciclismo como deporte, como búsqueda del rendimiento físico personal, una e-bike es una abominación: ¿cómo es eso de que puedes subir un puerto sin sudar? Donde antes subías durante horas a más de 160ppm, ahora paseas en la mitad de tiempo ¡sin pasar de 110ppm!
 > Está claro que puedes limitar el nivel de asistencia a un mínimo para que pedalear con motor se asemeje a pedalear en una bici real (Que la ayuda elimine el sobrepeso extra del sistema eléctrico), pero entonces... ¿Qué sentido tiene la inversión económica extra que supone una e-bike?
 > - Si quieres disfrutar de las ventajas de una bici normal (Ligereza, simplicidad, polivalencia, autonomía, autosuperación...), cómprate una bici normal.

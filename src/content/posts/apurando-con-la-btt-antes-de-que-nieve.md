@@ -10,7 +10,7 @@ category: Bicicleta de montaña
 tags:
   - btt
 ---
-Producciones Soloquedalopeor agradece páblicamente a los mecenas que están apoyando su causa. Ya hemos encargado [la estatua del primero de ellos](atasco-computacional-necesario-mecenazgo/) para nuestro jardán...
+Producciones Soloquedalopeor agradece páblicamente a los mecenas que están apoyando su causa. Ya hemos encargado [la estatua del primero de ellos](posts/atasco-computacional-necesario-mecenazgo) para nuestro jardán...
 
 Por el momento todaváa no hemos reunido suficiente dinero para el nuevo ordenador, asá que hemos 'desevolucionado' (áSe dice asá? 'Involucionado'? Un paso p'atrás?) un poco, olvidado nuestros gadgets de áltima generacián y nos hemos lanzado al monte a por un reportaje con material pesado y voluminoso, a la antigua usanza: cámara de video grande, fiambrera con tortilla y pan abundante.
 

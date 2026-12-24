@@ -20,7 +20,7 @@ Se basa en la nueva ruta del [Centro BTT Pirineos Alto Gállego](http://www.bttp
 Como AlbertoEpic buscaba algo más que la ruta marcada por el track, un poco de cicloalpinismo, porteo y una nueva cima donde sacar una esférica... Pues no había duda: estando en esa zona, lo mejor era subir al pico Tarmañones. Hemos añadido a nuestra base de datos el track de la ruta original modificado con el ascenso hasta el pico Tarmañones.
 Al llegar a la cima de la Punta de los Calcines, una rápida valoración de la situación lo hizo detenerse allí. Estaba a 15min del Tarmañones, pero el descenso desde éste hasta aquí no era ciclable, y la parte final era sobre nieve helada (Regulero sin crampones). Faltaba por delante un largo descenso difícil de seguir, y las sombras se alargaban ya demasiado anunciando el anochecer.
 
-La decisión fue fácil: [panorámica desde la Punta de los Calcines](https://pano360.soloquedalopeor.com/panorama/punta-de-los-calcines-1-923m/)!
+La decisión fue fácil: [panorámica desde la Punta de los Calcines](https://pano360.soloquedalopeor.com/productos/punta-de-los-calcines-1-923m/)!
 
 Puedes ver el track a continuación:
 <iframe src="https://www.alltrails.com/widget/map/ibones-de-la-partacua-tarmanones-2297607?hideName=true&u=m" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" title="AllTrails: Trail Guides and Maps for Hiking, Camping, and Running"></iframe>

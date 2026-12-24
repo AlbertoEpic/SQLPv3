@@ -11,5 +11,5 @@ tags:
   - "Uncategorized"
 ---
 Contenido original en Flash (no compatible actualmente):
-https://www.soloquedalopeor.com/flash/fn2010.swf
+`https://www.soloquedalopeor.com/flash/fn2010.swf`
 

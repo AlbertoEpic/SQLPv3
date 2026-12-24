@@ -12,5 +12,5 @@ tags:
   - skimo
   - sobrarbe
 ---
-Hola globeros, por fin está listo el video de la ascensión al pico Barrosa, el pasado día de San Vicente. Podéis verlo en el [post de ese día...](pico-barrosa-2-742m/)
+Hola globeros, por fin está listo el video de la ascensión al pico Barrosa, el pasado día de San Vicente. Podéis verlo en el [post de ese día...](posts/pico-barrosa-2-742m)
 

@@ -27,7 +27,7 @@ Debido al intenso frío, las condiciones eran idóneas para que se empañara el 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Eh-fPYz7W5M" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-Y siguiendo con las buenas costumbres, y como 'bonusí¢â‚¬â„¢ para los más eruditos del monte, dentro de nuestra seccióní‚Â [Pano360 hemos preparado una foto esférica](https://pano360.soloquedalopeor.com/panorama/pic-de-casamanya-w-2-740m/)í‚Â desde la cumbre con unas cuantas cimas etiquetadas...
+Y siguiendo con las buenas costumbres, y como 'bonusí¢â‚¬â„¢ para los más eruditos del monte, dentro de nuestra seccióní‚Â [Pano360 hemos preparado una foto esférica](https://pano360.soloquedalopeor.com/productos/pic-de-casamanya-w-2-740m/)í‚Â desde la cumbre con unas cuantas cimas etiquetadas...
 
 ![](https://i.imgur.com/pmn0Bcc.jpg)Este es el [Tamarro Nilo](https://visitandorra.com/ca/natura/troba-el-tamarro/#media), en el parking inicio de la ruta...
 
@@ -35,5 +35,5 @@ Y siguiendo con las buenas costumbres, y como 'bonusí¢â‚¬â„¢ para los 
 
 ![](https://i.imgur.com/Pmot2NN.jpg)Nuestros especialistas Miriam y AlbertoEpic, en la cima del Pic de Casamanya (2.740m)
 
-![](https://i.imgur.com/xL8gTyF.jpg)Desde el dron, los tres Casamanya's alineados: Casamanya Oest (Casamanya a secas), del Mig y Norte (Paredes rocosas, ver [foto esférica](https://pano360.soloquedalopeor.com/panorama/pic-de-casamanya-w-2-740m/)).
+![](https://i.imgur.com/xL8gTyF.jpg)Desde el dron, los tres Casamanya's alineados: Casamanya Oest (Casamanya a secas), del Mig y Norte (Paredes rocosas, ver [foto esférica](https://pano360.soloquedalopeor.com/productos/pic-de-casamanya-w-2-740m/)).
 

@@ -34,7 +34,7 @@ Por supuesto, AlbertoEpic no perdió la oportunidad de sacar una nueva foto esf�
 Foto esférica en proceso...
 Terminada!
 100%
-Panorámica esférica desde la cima [FITES DE PERDIGUERET](https://soloquedalopeor.com/producto/fites-de-perdigueret-2-454m/)
+Panorámica esférica desde la cima [FITES DE PERDIGUERET](https://pano360.soloquedalopeor.com/catalogo)
 
 Como antes te comentábamos, hemos añadido a nuestra base de datos el track optimizado de la ruta:
 <iframe src="https://www.gpsies.com/mapOnly.do?fileId=kkbbrjbhgwwfdgig" width="100%" height="400" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>

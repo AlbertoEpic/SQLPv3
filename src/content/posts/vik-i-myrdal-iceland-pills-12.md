@@ -22,7 +22,7 @@ Nos reservamos un día para dar un paseo contemplativo por lo alto de sus acanti
 
 ![](https://i.imgur.com/JJO2koh.jpg)
 
-Sami y Cheles, con [Dyrhólaey](dyrholaey-iceland-pills-4/) al fondo.
+Sami y Cheles, con [Dyrhólaey](posts/dyrholaey-iceland-pills-4) al fondo.
 
 ![](https://i.imgur.com/HR7wS8u.jpg)
 
@@ -34,7 +34,7 @@ En los acantilados no cabe un pajarico más...
 
 ![](https://i.imgur.com/kgKKz7Z.jpg)
 
-Sami y Cheles, mirando hacia el W: playa de Reynisfjara, [Dyrhólaey](dyrholaey-iceland-pills-4/) al fondo.
+Sami y Cheles, mirando hacia el W: playa de Reynisfjara, [Dyrhólaey](posts/dyrholaey-iceland-pills-4) al fondo.
 
 ![](https://i.imgur.com/XWIiJBe.jpg)
 
@@ -42,13 +42,13 @@ Una pareja solitaria pasea por la playa de Reynisfjara.
 
 ![](https://i.imgur.com/SAUDWml.jpg)
 
-La playa de Reynisfjara, con los arcos de [Dyrhólaey](dyrholaey-iceland-pills-4/) al fondo.
+La playa de Reynisfjara, con los arcos de [Dyrhólaey](posts/dyrholaey-iceland-pills-4) al fondo.
 
 ![](https://i.imgur.com/qVlzWJw.jpg)
 
-Arcos de [Dyrhólaey](dyrholaey-iceland-pills-4/), detalle.
+Arcos de [Dyrhólaey](posts/dyrholaey-iceland-pills-4), detalle.
 
-Ese día no pudimos conseguir ninguna foto decente de los frailecillos sin poner en riesgo nuestra integridad física al borde de los acantilados sobre las [agujas Reynisdrangar](agujas-de-reynisdrangar/), pero nos contentamos con acumular un buen número de fotos de 'gaviotas':
+Ese día no pudimos conseguir ninguna foto decente de los frailecillos sin poner en riesgo nuestra integridad física al borde de los acantilados sobre las [agujas Reynisdrangar](posts/agujas-de-reynisdrangar), pero nos contentamos con acumular un buen número de fotos de 'gaviotas':
 
 ---
 
