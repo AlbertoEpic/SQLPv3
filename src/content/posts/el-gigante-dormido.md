@@ -10,7 +10,7 @@ category: Otros
 tags:
   - sierra_de_guara
 ---
-![](attachments/el-gigante-dormido.webp)
+![](attachments/el-gigante-dormido-300x98.webp)
 
 
 
@@ -22,7 +22,7 @@ Para llegar a la nariz ya se complica un poco más la cosa, de hecho hay globero
 
 Otros globeros apuntan la existencia de otro gigante en la sierra (Leyendas del Pirineo, de Rafael Andolz, pag 51), el hombre muerto de Guara, con Fragineto por cabeza y Guara son las manos en el pecho.
 
-![](attachments/el-gigante-dormido-2.webp)
+![](attachments/el-gigante-dormido-2-300x178.webp)
 
 Aquí­ hay distintos enfoques, yo sigo viendo más claro el primer gigante, bien es cierto que la segunda foto probablemente no hace justicia al retratado.... y tú ¿cómo lo ves?
 

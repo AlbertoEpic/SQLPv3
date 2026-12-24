@@ -588,7 +588,7 @@ works but isn't recommended.
 
 Cloudflare Workers use `@astrojs/cloudflare` with static output by default. Keep routes
 static unless they explicitly set `prerender = false`; Wrangler's `main` points to
-`@astrojs/cloudflare/entrypoints/server` and `assets.directory` remains `./dist`.
+`worker.js`, which wraps the adapter's handler, and `assets.directory` remains `./dist`.
 List dynamic endpoint paths in `assets.run_worker_first` so they reach the Worker
 instead of the static `not_found_handling` page.
 Keep `astro/app/manifest` in Vite's `optimizeDeps.include`: the Cloudflare dev
@@ -601,7 +601,8 @@ The home Instagram feed is downloaded by `scripts/fetch-instagram.mjs` into `pub
 Login tokens, which use different hosts. Never read the token from `src/`: anything named `PUBLIC_*` can reach the browser.
 The only sitemap is `src/pages/sitemap.xml.ts`; add pages outside content collections there by hand.
 CI runs `astro check` before building, so type errors block the deployment.
-Legacy WordPress query redirects are handled in `src/middleware.ts`. The deployment
+Legacy WordPress query redirects (`/?p=ID`) are handled in `worker.js`, not in `src/middleware.ts`:
+the adapter serves prerendered pages without running middleware. The deployment
 config generator updates Wrangler's `compatibility_date` during builds, so preserve
 the configured date when making manual Wrangler changes.
 

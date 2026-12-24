@@ -11,7 +11,7 @@ tags:
   - trail_running
   - sierra_de_guara
 ---
-![](attachments/javichus.webp)![](attachments/carlos.webp)![](attachments/0marga.webp)![](attachments/0natachus.webp)![](attachments/0jr.webp)
+![](attachments/javichus-300x225.webp)![](attachments/carlos-300x225.webp)![](attachments/0marga-300x225.webp)![](attachments/0natachus-300x225.webp)![](attachments/0jr-300x225.webp)
 
 
 
@@ -49,5 +49,5 @@ ChusSin duda con cosas así­ uno se siente orgulloso de pertenecer al clan de l
 
 A destacar el 6 puesto del doctor LaTrek, un globero consagrado del ultrafondo en raids y btt, ahora también en las carreras a pie.
 
-![](attachments/0monrasin.webp)Gracias a Monrasin: corredor, fotógrafo, cronista, bloguero,...
+![](attachments/0monrasin-300x225.webp)Gracias a Monrasin: corredor, fotógrafo, cronista, bloguero,...
 

@@ -10,7 +10,7 @@ category: Otros
 tags:
   - Videos
 ---
-![](attachments/CAMINO-AL-CIELO.webp)
+![](attachments/CAMINO-AL-CIELO-300x225.webp)
 
 Todos nos hemos preguntado alguna vez. ¿Que pasa cuando un dí­a todo acaba?. ¿Habrá cielo?. ¿Cómo será?.
 

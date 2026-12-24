@@ -25,9 +25,9 @@ Y retrocediendo hacia atrás en el tiempo, el sábado el grupo formado por Marco
 
 
 
-![](attachments/btt_Torla1.webp)
+![](attachments/btt_Torla1-300x225.webp)
 
-![](attachments/btt_Torla2.webp)
+![](attachments/btt_Torla2-300x225.webp)
 
-![](attachments/btt_Torla3.webp)
+![](attachments/btt_Torla3-300x225.webp)
 

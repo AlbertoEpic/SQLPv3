@@ -20,6 +20,8 @@ const { project, eager = false, showCategories = true } = Astro.props;
 const { excerpt } = processMarkdown(project.body || '');
 
 const { title, description: rawDescription, date, image: rawImage, imageAlt } = project.data;
+// Subpages (folder/page) share the images of their project folder, as in ProjectLayout
+const projectAssetId = project.id.split('/')[0] || project.id;
 
 // Process Obsidian bracket syntax in image field (copy from PostCard)
 const image = (() => {
@@ -113,7 +115,7 @@ const shouldShowCoverImage = true;
             // 4. Folder-based project - sync script copies images to project folder root
             // Safety check: ensure project.id exists before using it
             if (project.id) {
-              return `/projects/${project.id}/`;
+              return `/projects/${projectAssetId}/`;
             } else {
               // Fallback to attachments directory if project.id is undefined
               return '/projects/attachments/';

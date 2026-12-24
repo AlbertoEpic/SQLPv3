@@ -10,7 +10,7 @@ category: Otros
 tags:
   - tri-neu
 ---
-![](attachments/trineu1.webp)
+![](attachments/trineu1-300x300.webp)
 
 *AlbertoEpic.*
 
@@ -18,7 +18,7 @@ El pasado domingo se disputó en Benasque una competición novedosa, consistente
 
 Se organizaba la prueba un poco a modo de experimento, sin saber muy bien cuál serí­a la acogida de algo así­. Podí­a hacerse en dos modalidades: individual y por equipos de tres, corriendo cada uno en una disciplina.
 
-![](attachments/trineu2.webp)
+![](attachments/trineu2-226x300.webp)
 
 *Luzia comenzando el sector de esquí­ de montaña.*
 
@@ -30,7 +30,7 @@ Si sientes curiosidad, aquí­ puedes marujear los resultados:
 
 [http://p-guara.com/esquiMon/2012/04-15/resultados.htm](http://p-guara.com/esquiMon/2012/04-15/resultados.htm)
 
-![](attachments/trineu3.webp)
+![](attachments/trineu3-300x208.webp)
 
 *Luzia es entrevistada tras cruzar la lí­nea de meta.*
 
@@ -42,7 +42,7 @@ Hizo un dí­a de perros, viento, frí­o, una nevada cada vez más intensa... e
 
 Como ya es habitual, una excelente organización a cargo de Peña Guara, que cada prueba se supera.
 
-![](attachments/DSC_0091.webp)
+![](attachments/DSC_0091-300x169.webp)
 
 *Pódium femenino: Luzia, Gurutze y Amaia.*
 

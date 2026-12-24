@@ -8,8 +8,8 @@ name = "sqlpv3"
 compatibility_date = "2026-11-23"
 compatibility_flags = ["nodejs_compat"]
 
-# The Astro adapter handles requests; legacy WordPress redirects are in src/middleware.ts.
-main = "@astrojs/cloudflare/entrypoints/server"
+# worker.js redirects legacy WordPress links (/?p=ID) and passes the rest to the Astro adapter.
+main = "./worker.js"
 
 [assets]
   directory = "./dist"

@@ -11,7 +11,7 @@ tags:
   - escalada
   - riglos
 ---
-![](attachments/Copia-de-DSC06957.webp)En esta época, ideal para pedalear, en soloquedalopeor estamos que nos subimos por las paredes; además de la btt, necesitamos llenar el hueco que nos dejan los barrancos (Demasiado frí­o ahora) y el esquí­ de travesí­a (Demasiado calor ahora). Así­ que, el otro dí­a, decidimos subir al mallo Frechí­n, en Riglos, por la ví­a J.A. Sanz (220m, 6a+, V oblig.).
+![](attachments/Copia-de-DSC06957-225x300.webp)En esta época, ideal para pedalear, en soloquedalopeor estamos que nos subimos por las paredes; además de la btt, necesitamos llenar el hueco que nos dejan los barrancos (Demasiado frí­o ahora) y el esquí­ de travesí­a (Demasiado calor ahora). Así­ que, el otro dí­a, decidimos subir al mallo Frechí­n, en Riglos, por la ví­a J.A. Sanz (220m, 6a+, V oblig.).
 
 
 
@@ -23,9 +23,9 @@ Lo mejor de la tarde de escalada: las pasadas de los buitres con el tren de ater
 
 ![](attachments/4frechin.webp)
 
-![](attachments/Copia-de-DSC06985.webp)
+![](attachments/Copia-de-DSC06985-287x300.webp)
 
-![](attachments/Copia-de-DSC06994.webp)
+![](attachments/Copia-de-DSC06994-300x156.webp)
 
 
 

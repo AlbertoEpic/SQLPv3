@@ -12,7 +12,7 @@ tags:
   - enduro
   - valle_de_tena
 ---
-![](attachments/IMG_1756.webp)
+![](attachments/IMG_1756-300x225.webp)
 
 Este pasado sábado unos globeros estuvieron haciendo una ruta de btt por el Pirineo: El Pueyo de Jaca - Hoz de Jaca - Ibón de Sabocos - La Ripera - PR a Panticosa - PR a El Pueyo.
 
@@ -22,11 +22,11 @@ Prácticamente todo el descenso por PR, es una variante que hace ganar muchos en
 
  
 
-![](attachments/IMG_1742.webp)
+![](attachments/IMG_1742-300x225.webp)
 
-![](attachments/IMG_1763.webp)
+![](attachments/IMG_1763-300x225.webp)
 
-![](attachments/IMG_1767.webp)
+![](attachments/IMG_1767-225x300.webp)
 
 
 

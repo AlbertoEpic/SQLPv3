@@ -22,9 +22,9 @@ Aprovechamos un claro sin nieve para estar un buen rato gozando del silencio de 
 
 Un poco antes de la cima, Marta decide quedarse esperando, disfrutando de un dí­a espectacular: 'no wind, no clouds, summit day!'.
 
-![](attachments/Pico-Collarada-282.876m-29-005.webp)Así­ que me pego un sofocón para no tardar mucho, y me acerco a la cima, para mí­ solo, silencio total, sólo un quebrantahuesos me observa desde las alturas.
+![](attachments/Pico-Collarada-282.876m-29-005-300x225.webp)Así­ que me pego un sofocón para no tardar mucho, y me acerco a la cima, para mí­ solo, silencio total, sólo un quebrantahuesos me observa desde las alturas.
 
-![](attachments/Pico-Collarada-282.876m-29-021.webp)
+![](attachments/Pico-Collarada-282.876m-29-021-300x225.webp)
 
 
 ---

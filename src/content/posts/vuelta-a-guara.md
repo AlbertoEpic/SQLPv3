@@ -1,6 +1,6 @@
 ---
 title: Vuelta a Guara
-heroImage: attachments/2008-04-09-Vuelta-a-Guara-01b-02b_peq-300x150.webp
+heroImage: attachments/2008-04-09-Vuelta-a-Guara-01b-02b_peq.webp
 pubDate: 2009-04-10T16:14:00Z
 updatedDate: 2015-04-06T10:29:05Z
 draft: false

@@ -22,23 +22,23 @@ Pero está por todo el trazado. Acabo de regresar de dar un paseo por el Peiro, 
 
 Aquí puedes ver algunas fotos:
 
-![](attachments/borrame1.webp)El maravilloso hayedo del Peiro, convertido en la atracción 'Recorre el bosque' de Port Aventura...
+![](attachments/borrame1-300x169.webp)El maravilloso hayedo del Peiro, convertido en la atracción 'Recorre el bosque' de Port Aventura...
 
-![](attachments/borrame2.webp)¿Eran necesarios tantos palitos?
+![](attachments/borrame2-169x300.webp)¿Eran necesarios tantos palitos?
 
-![](attachments/borrame3.webp)Ya veremos la pinta que tiene esto en un par de años, con todos los troncos podridos, rotos y sin mantenimiento.
+![](attachments/borrame3-300x169.webp)Ya veremos la pinta que tiene esto en un par de años, con todos los troncos podridos, rotos y sin mantenimiento.
 
-![](attachments/borrame4.webp)El precipicio al otro lado de las sirgas es espeluznante...
+![](attachments/borrame4-300x207.webp)El precipicio al otro lado de las sirgas es espeluznante...
 
-![](attachments/borrame5.webp)Este punto es famoso por haberse despeñado una o ninguna personas antes de instalar  las sirgas...
+![](attachments/borrame5-265x300.webp)Este punto es famoso por haberse despeñado una o ninguna personas antes de instalar  las sirgas...
 
-![](attachments/borrame6.webp)Y metros y metros inútiles de sirgas...
+![](attachments/borrame6-285x300.webp)Y metros y metros inútiles de sirgas...
 
-![](attachments/borrame7.webp)
+![](attachments/borrame7-300x169.webp)
 
-![](attachments/borrame8.webp)El sendero en pendiente era muy aburrido. Sin embargo, esta escalera será un punto muy resbaladizo y divertido cuando lleguen las humedades del invierno.
+![](attachments/borrame8-272x300.webp)El sendero en pendiente era muy aburrido. Sin embargo, esta escalera será un punto muy resbaladizo y divertido cuando lleguen las humedades del invierno.
 
-![](attachments/borrame9.webp)¿Esto no es impacto medioambiental?
+![](attachments/borrame9-191x300.webp)¿Esto no es impacto medioambiental?
 
 
 

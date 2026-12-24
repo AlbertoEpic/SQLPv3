@@ -18853,7 +18853,7 @@
       "source_location": "L93",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_zh",
-      "community": 3,
+      "community": 143,
       "norm_label": "zh()"
     },
     {
@@ -18863,7 +18863,7 @@
       "source_location": "L93",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_gr",
-      "community": 3,
+      "community": 143,
       "norm_label": "gr()"
     },
     {
@@ -18963,7 +18963,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ef",
-      "community": 3,
+      "community": 143,
       "norm_label": "ef()"
     },
     {
@@ -19003,7 +19003,7 @@
       "source_location": "L96",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_of",
-      "community": 92,
+      "community": 217,
       "norm_label": "of()"
     },
     {
@@ -19083,7 +19083,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_contains",
-      "community": 113,
+      "community": 143,
       "norm_label": "contains()"
     },
     {
@@ -19093,7 +19093,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_count",
-      "community": 92,
+      "community": 18,
       "norm_label": "count()"
     },
     {
@@ -19103,7 +19103,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_get",
-      "community": 92,
+      "community": 18,
       "norm_label": "get()"
     },
     {
@@ -19113,7 +19113,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_keys",
-      "community": 92,
+      "community": 18,
       "norm_label": "keys()"
     },
     {
@@ -19123,7 +19123,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_remove",
-      "community": 92,
+      "community": 18,
       "norm_label": "remove()"
     },
     {
@@ -19193,7 +19193,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_tt",
-      "community": 27,
+      "community": 3,
       "norm_label": "tt()"
     },
     {
@@ -19203,7 +19203,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ee",
-      "community": 27,
+      "community": 143,
       "norm_label": "ee()"
     },
     {
@@ -19233,7 +19233,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_rc",
-      "community": 217,
+      "community": 142,
       "norm_label": "rc()"
     },
     {
@@ -19253,7 +19253,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_hs",
-      "community": 217,
+      "community": 142,
       "norm_label": "hs()"
     },
     {
@@ -19263,7 +19263,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_sr",
-      "community": 92,
+      "community": 18,
       "norm_label": "sr()"
     },
     {
@@ -19273,7 +19273,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_off",
-      "community": 92,
+      "community": 18,
       "norm_label": "off()"
     },
     {
@@ -19283,7 +19283,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_offref",
-      "community": 92,
+      "community": 18,
       "norm_label": "offref()"
     },
     {
@@ -19293,7 +19293,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_on",
-      "community": 92,
+      "community": 18,
       "norm_label": "on()"
     },
     {
@@ -19303,7 +19303,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_once",
-      "community": 92,
+      "community": 18,
       "norm_label": "once()"
     },
     {
@@ -19313,7 +19313,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_trigger",
-      "community": 217,
+      "community": 142,
       "norm_label": "trigger()"
     },
     {
@@ -19333,7 +19333,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_trytrigger",
-      "community": 217,
+      "community": 142,
       "norm_label": "trytrigger()"
     },
     {
@@ -19373,7 +19373,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_vr",
-      "community": 217,
+      "community": 142,
       "norm_label": "vr()"
     },
     {
@@ -19383,7 +19383,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ur",
-      "community": 217,
+      "community": 142,
       "norm_label": "ur()"
     },
     {
@@ -19393,7 +19393,7 @@
       "source_location": "L104",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_pe",
-      "community": 217,
+      "community": 142,
       "norm_label": "pe()"
     },
     {
@@ -19403,7 +19403,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_wt",
-      "community": 143,
+      "community": 37,
       "norm_label": "wt()"
     },
     {
@@ -19423,7 +19423,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_oc",
-      "community": 217,
+      "community": 142,
       "norm_label": "oc()"
     },
     {
@@ -19433,7 +19433,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ph",
-      "community": 143,
+      "community": 37,
       "norm_label": "ph()"
     },
     {
@@ -19443,7 +19443,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ms",
-      "community": 217,
+      "community": 142,
       "norm_label": "ms()"
     },
     {
@@ -19453,7 +19453,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_lc",
-      "community": 3,
+      "community": 27,
       "norm_label": "lc()"
     },
     {
@@ -19503,7 +19503,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_we",
-      "community": 27,
+      "community": 225,
       "norm_label": "we()"
     },
     {
@@ -19513,7 +19513,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_lr",
-      "community": 143,
+      "community": 225,
       "norm_label": "lr()"
     },
     {
@@ -19523,7 +19523,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_wr",
-      "community": 225,
+      "community": 142,
       "norm_label": "wr()"
     },
     {
@@ -19533,7 +19533,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_pc",
-      "community": 225,
+      "community": 142,
       "norm_label": "pc()"
     },
     {
@@ -19563,7 +19563,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_bs",
-      "community": 3,
+      "community": 283,
       "norm_label": "bs()"
     },
     {
@@ -19693,7 +19693,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_gc",
-      "community": 113,
+      "community": 18,
       "norm_label": "gc()"
     },
     {
@@ -19703,7 +19703,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_oh",
-      "community": 113,
+      "community": 18,
       "norm_label": "oh()"
     },
     {
@@ -19763,7 +19763,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ye",
-      "community": 18,
+      "community": 225,
       "norm_label": "ye()"
     },
     {
@@ -19803,7 +19803,7 @@
       "source_location": "L385",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_sf",
-      "community": 225,
+      "community": 142,
       "norm_label": "sf()"
     },
     {
@@ -19813,7 +19813,7 @@
       "source_location": "L385",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_te",
-      "community": 217,
+      "community": 142,
       "norm_label": "te()"
     },
     {
@@ -19823,7 +19823,7 @@
       "source_location": "L385",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_af",
-      "community": 225,
+      "community": 142,
       "norm_label": "af()"
     },
     {
@@ -19833,7 +19833,7 @@
       "source_location": "L385",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_zr",
-      "community": 113,
+      "community": 143,
       "norm_label": "zr()"
     },
     {
@@ -19843,7 +19843,7 @@
       "source_location": "L385",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_xn",
-      "community": 217,
+      "community": 142,
       "norm_label": "xn()"
     },
     {
@@ -19853,7 +19853,7 @@
       "source_location": "L385",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_y",
-      "community": 18,
+      "community": 143,
       "norm_label": "y()"
     },
     {
@@ -19873,7 +19873,7 @@
       "source_location": "L389",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_lf",
-      "community": 217,
+      "community": 142,
       "norm_label": "lf()"
     },
     {
@@ -19883,7 +19883,7 @@
       "source_location": "L389",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_cf",
-      "community": 217,
+      "community": 142,
       "norm_label": "cf()"
     },
     {
@@ -19893,7 +19893,7 @@
       "source_location": "L389",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ti",
-      "community": 217,
+      "community": 142,
       "norm_label": "ti()"
     },
     {
@@ -19913,7 +19913,7 @@
       "source_location": "L395",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_cr",
-      "community": 217,
+      "community": 142,
       "norm_label": "cr()"
     },
     {
@@ -19923,7 +19923,7 @@
       "source_location": "L395",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_dr",
-      "community": 217,
+      "community": 142,
       "norm_label": "dr()"
     },
     {
@@ -20023,7 +20023,7 @@
       "source_location": "L395",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_mf",
-      "community": 113,
+      "community": 18,
       "norm_label": "mf()"
     },
     {
@@ -20033,7 +20033,7 @@
       "source_location": "L395",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_gf",
-      "community": 217,
+      "community": 142,
       "norm_label": "gf()"
     },
     {
@@ -20063,7 +20063,7 @@
       "source_location": "L395",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_yf",
-      "community": 225,
+      "community": 142,
       "norm_label": "yf()"
     },
     {
@@ -20073,7 +20073,7 @@
       "source_location": "L395",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_kf",
-      "community": 225,
+      "community": 142,
       "norm_label": "kf()"
     },
     {
@@ -20083,7 +20083,7 @@
       "source_location": "L397",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_xf",
-      "community": 225,
+      "community": 142,
       "norm_label": "xf()"
     },
     {
@@ -20103,7 +20103,7 @@
       "source_location": "L397",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_sn",
-      "community": 225,
+      "community": 142,
       "norm_label": "sn()"
     },
     {
@@ -20113,7 +20113,7 @@
       "source_location": "L397",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ni",
-      "community": 225,
+      "community": 142,
       "norm_label": "ni()"
     },
     {
@@ -20123,7 +20123,7 @@
       "source_location": "L397",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_vf",
-      "community": 225,
+      "community": 142,
       "norm_label": "vf()"
     },
     {
@@ -20133,7 +20133,7 @@
       "source_location": "L397",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_is",
-      "community": 217,
+      "community": 142,
       "norm_label": "is()"
     },
     {
@@ -20153,7 +20153,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_zc",
-      "community": 217,
+      "community": 92,
       "norm_label": "zc()"
     },
     {
@@ -20173,7 +20173,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_vc",
-      "community": 18,
+      "community": 143,
       "norm_label": "vc()"
     },
     {
@@ -20183,7 +20183,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ls",
-      "community": 217,
+      "community": 142,
       "norm_label": "ls()"
     },
     {
@@ -20193,7 +20193,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_q",
-      "community": 113,
+      "community": 143,
       "norm_label": "q()"
     },
     {
@@ -20213,7 +20213,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_qc",
-      "community": 92,
+      "community": 18,
       "norm_label": "qc()"
     },
     {
@@ -20263,7 +20263,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_error",
-      "community": 143,
+      "community": 37,
       "norm_label": "error()"
     },
     {
@@ -20323,7 +20323,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_clone",
-      "community": 92,
+      "community": 37,
       "norm_label": "clone()"
     },
     {
@@ -20333,7 +20333,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_emit",
-      "community": 225,
+      "community": 283,
       "norm_label": "emit()"
     },
     {
@@ -20343,7 +20343,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_addnamespaces",
-      "community": 225,
+      "community": 283,
       "norm_label": "addnamespaces()"
     },
     {
@@ -20353,7 +20353,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_removenamespaces",
-      "community": 3,
+      "community": 283,
       "norm_label": "removenamespaces()"
     },
     {
@@ -20363,7 +20363,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_getresource",
-      "community": 3,
+      "community": 283,
       "norm_label": "getresource()"
     },
     {
@@ -20373,7 +20373,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_addresource",
-      "community": 225,
+      "community": 283,
       "norm_label": "addresource()"
     },
     {
@@ -20383,7 +20383,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_addresources",
-      "community": 225,
+      "community": 283,
       "norm_label": "addresources()"
     },
     {
@@ -20393,7 +20393,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_addresourcebundle",
-      "community": 225,
+      "community": 283,
       "norm_label": "addresourcebundle()"
     },
     {
@@ -20403,7 +20403,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_removeresourcebundle",
-      "community": 3,
+      "community": 283,
       "norm_label": "removeresourcebundle()"
     },
     {
@@ -20413,7 +20413,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_hasresourcebundle",
-      "community": 3,
+      "community": 283,
       "norm_label": "hasresourcebundle()"
     },
     {
@@ -20423,7 +20423,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_getresourcebundle",
-      "community": 3,
+      "community": 283,
       "norm_label": "getresourcebundle()"
     },
     {
@@ -20463,7 +20463,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_addpostprocessor",
-      "community": 37,
+      "community": 225,
       "norm_label": "addpostprocessor()"
     },
     {
@@ -20493,7 +20493,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_changelanguage",
-      "community": 225,
+      "community": 283,
       "norm_label": "changelanguage()"
     },
     {
@@ -20773,7 +20773,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_queueload",
-      "community": 37,
+      "community": 92,
       "norm_label": "queueload()"
     },
     {
@@ -20783,7 +20783,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_loaded",
-      "community": 225,
+      "community": 283,
       "norm_label": "loaded()"
     },
     {
@@ -20803,7 +20803,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_prepareloading",
-      "community": 37,
+      "community": 92,
       "norm_label": "prepareloading()"
     },
     {
@@ -20823,7 +20823,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_reload",
-      "community": 37,
+      "community": 92,
       "norm_label": "reload()"
     },
     {
@@ -20863,7 +20863,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_reloadresources",
-      "community": 37,
+      "community": 92,
       "norm_label": "reloadresources()"
     },
     {
@@ -20873,7 +20873,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_use",
-      "community": 37,
+      "community": 225,
       "norm_label": "use()"
     },
     {
@@ -20973,7 +20973,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_cloneinstance",
-      "community": 92,
+      "community": 37,
       "norm_label": "cloneinstance()"
     },
     {
@@ -21003,7 +21003,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_onopen",
-      "community": 92,
+      "community": 3,
       "norm_label": "onopen()"
     },
     {
@@ -21043,7 +21043,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_qs",
-      "community": 225,
+      "community": 283,
       "norm_label": "qs()"
     },
     {
@@ -21133,7 +21133,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_onload",
-      "community": 217,
+      "community": 92,
       "norm_label": "onload()"
     },
     {
@@ -21193,7 +21193,7 @@
       "source_location": "L399",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_waitforlifecycleevent",
-      "community": 217,
+      "community": 142,
       "norm_label": "waitforlifecycleevent()"
     },
     {
@@ -21333,7 +21333,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_yi",
-      "community": 18,
+      "community": 143,
       "norm_label": "yi()"
     },
     {
@@ -21393,7 +21393,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_cu",
-      "community": 217,
+      "community": 142,
       "norm_label": "cu()"
     },
     {
@@ -21403,7 +21403,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_au",
-      "community": 217,
+      "community": 142,
       "norm_label": "au()"
     },
     {
@@ -21433,7 +21433,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_xu",
-      "community": 225,
+      "community": 142,
       "norm_label": "xu()"
     },
     {
@@ -21473,7 +21473,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_mn",
-      "community": 3,
+      "community": 27,
       "norm_label": "mn()"
     },
     {
@@ -21493,7 +21493,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_fu",
-      "community": 27,
+      "community": 3,
       "norm_label": "fu()"
     },
     {
@@ -21503,7 +21503,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_zf",
-      "community": 225,
+      "community": 142,
       "norm_label": "zf()"
     },
     {
@@ -21513,7 +21513,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ki",
-      "community": 3,
+      "community": 27,
       "norm_label": "ki()"
     },
     {
@@ -21533,7 +21533,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_mr",
-      "community": 143,
+      "community": 225,
       "norm_label": "mr()"
     },
     {
@@ -22123,7 +22123,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_aa",
-      "community": 27,
+      "community": 3,
       "norm_label": "aa()"
     },
     {
@@ -22143,7 +22143,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ca",
-      "community": 27,
+      "community": 3,
       "norm_label": "ca()"
     },
     {
@@ -22163,7 +22163,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_kg",
-      "community": 3,
+      "community": 27,
       "norm_label": "kg()"
     },
     {
@@ -22193,7 +22193,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_da",
-      "community": 27,
+      "community": 3,
       "norm_label": "da()"
     },
     {
@@ -22203,7 +22203,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_cg",
-      "community": 27,
+      "community": 3,
       "norm_label": "cg()"
     },
     {
@@ -22223,7 +22223,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_zu",
-      "community": 27,
+      "community": 3,
       "norm_label": "zu()"
     },
     {
@@ -22233,7 +22233,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_td",
-      "community": 3,
+      "community": 27,
       "norm_label": "td()"
     },
     {
@@ -22243,7 +22243,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_pa",
-      "community": 3,
+      "community": 27,
       "norm_label": "pa()"
     },
     {
@@ -22263,7 +22263,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_vg",
-      "community": 3,
+      "community": 27,
       "norm_label": "vg()"
     },
     {
@@ -22343,7 +22343,7 @@
       "source_location": "L407",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_rn",
-      "community": 27,
+      "community": 3,
       "norm_label": "rn()"
     },
     {
@@ -22353,7 +22353,7 @@
       "source_location": "L407",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ld",
-      "community": 27,
+      "community": 3,
       "norm_label": "ld()"
     },
     {
@@ -22483,7 +22483,7 @@
       "source_location": "L413",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ba",
-      "community": 27,
+      "community": 3,
       "norm_label": "ba()"
     },
     {
@@ -22493,7 +22493,7 @@
       "source_location": "L413",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_wa",
-      "community": 27,
+      "community": 143,
       "norm_label": "wa()"
     },
     {
@@ -22683,7 +22683,7 @@
       "source_location": "L429",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ea",
-      "community": 3,
+      "community": 27,
       "norm_label": "ea()"
     },
     {
@@ -22763,7 +22763,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_zi",
-      "community": 143,
+      "community": 225,
       "norm_label": "zi()"
     },
     {
@@ -22803,7 +22803,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_path",
-      "community": 143,
+      "community": 225,
       "norm_label": "path()"
     },
     {
@@ -22853,7 +22853,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_tostring",
-      "community": 27,
+      "community": 18,
       "norm_label": "tostring()"
     },
     {
@@ -22873,7 +22873,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_copy",
-      "community": 37,
+      "community": 225,
       "norm_label": "copy()"
     },
     {
@@ -22883,7 +22883,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_data",
-      "community": 37,
+      "community": 225,
       "norm_label": "data()"
     },
     {
@@ -22973,7 +22973,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ra",
-      "community": 37,
+      "community": 225,
       "norm_label": "ra()"
     },
     {
@@ -23003,7 +23003,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_eb",
-      "community": 143,
+      "community": 225,
       "norm_label": "eb()"
     },
     {
@@ -23013,7 +23013,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_tb",
-      "community": 143,
+      "community": 225,
       "norm_label": "tb()"
     },
     {
@@ -23043,7 +23043,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_zd",
-      "community": 37,
+      "community": 225,
       "norm_label": "zd()"
     },
     {
@@ -23053,7 +23053,7 @@
       "source_location": "L432",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_wi",
-      "community": 143,
+      "community": 37,
       "norm_label": "wi()"
     },
     {
@@ -23073,7 +23073,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_de",
-      "community": 27,
+      "community": 143,
       "norm_label": "de()"
     },
     {
@@ -23083,7 +23083,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_hi",
-      "community": 27,
+      "community": 143,
       "norm_label": "hi()"
     },
     {
@@ -23093,7 +23093,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_np",
-      "community": 225,
+      "community": 142,
       "norm_label": "np()"
     },
     {
@@ -23113,7 +23113,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ja",
-      "community": 92,
+      "community": 217,
       "norm_label": "ja()"
     },
     {
@@ -23133,7 +23133,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_sp",
-      "community": 92,
+      "community": 217,
       "norm_label": "sp()"
     },
     {
@@ -23193,7 +23193,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ap",
-      "community": 92,
+      "community": 217,
       "norm_label": "ap()"
     },
     {
@@ -23213,7 +23213,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_qi",
-      "community": 18,
+      "community": 225,
       "norm_label": "qi()"
     },
     {
@@ -23233,7 +23233,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_tr",
-      "community": 92,
+      "community": 217,
       "norm_label": "tr()"
     },
     {
@@ -23243,7 +23243,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_fr",
-      "community": 143,
+      "community": 225,
       "norm_label": "fr()"
     },
     {
@@ -23253,7 +23253,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ab",
-      "community": 143,
+      "community": 225,
       "norm_label": "ab()"
     },
     {
@@ -23263,7 +23263,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_lb",
-      "community": 143,
+      "community": 225,
       "norm_label": "lb()"
     },
     {
@@ -23283,7 +23283,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_cb",
-      "community": 27,
+      "community": 143,
       "norm_label": "cb()"
     },
     {
@@ -23293,7 +23293,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ub",
-      "community": 143,
+      "community": 225,
       "norm_label": "ub()"
     },
     {
@@ -23333,7 +23333,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_fb",
-      "community": 143,
+      "community": 37,
       "norm_label": "fb()"
     },
     {
@@ -23343,7 +23343,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_mb",
-      "community": 143,
+      "community": 225,
       "norm_label": "mb()"
     },
     {
@@ -23513,7 +23513,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_kn",
-      "community": 143,
+      "community": 225,
       "norm_label": "kn()"
     },
     {
@@ -23523,7 +23523,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_xb",
-      "community": 27,
+      "community": 225,
       "norm_label": "xb()"
     },
     {
@@ -23543,7 +23543,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_sb",
-      "community": 143,
+      "community": 225,
       "norm_label": "sb()"
     },
     {
@@ -23573,7 +23573,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_bp",
-      "community": 27,
+      "community": 225,
       "norm_label": "bp()"
     },
     {
@@ -23583,7 +23583,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_nb",
-      "community": 18,
+      "community": 225,
       "norm_label": "nb()"
     },
     {
@@ -23593,7 +23593,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ob",
-      "community": 143,
+      "community": 225,
       "norm_label": "ob()"
     },
     {
@@ -23603,7 +23603,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_rb",
-      "community": 143,
+      "community": 37,
       "norm_label": "rb()"
     },
     {
@@ -23613,7 +23613,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_b",
-      "community": 143,
+      "community": 225,
       "norm_label": "_b()"
     },
     {
@@ -23693,7 +23693,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_has",
-      "community": 217,
+      "community": 142,
       "norm_label": "has()"
     },
     {
@@ -23703,7 +23703,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_keytostring",
-      "community": 217,
+      "community": 142,
       "norm_label": "keytostring()"
     },
     {
@@ -23723,7 +23723,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_handledelete",
-      "community": 18,
+      "community": 217,
       "norm_label": "handledelete()"
     },
     {
@@ -23733,7 +23733,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_handlemetadatadeleted",
-      "community": 18,
+      "community": 217,
       "norm_label": "handlemetadatadeleted()"
     },
     {
@@ -23743,7 +23743,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_handlerename",
-      "community": 18,
+      "community": 217,
       "norm_label": "handlerename()"
     },
     {
@@ -23773,7 +23773,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_shouldinvokehandler",
-      "community": 18,
+      "community": 217,
       "norm_label": "shouldinvokehandler()"
     },
     {
@@ -23783,7 +23783,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_wraplinkupdateshandler",
-      "community": 92,
+      "community": 18,
       "norm_label": "wraplinkupdateshandler()"
     },
     {
@@ -23923,7 +23923,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_no",
-      "community": 92,
+      "community": 3,
       "norm_label": "no()"
     },
     {
@@ -23983,7 +23983,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_array",
-      "community": 217,
+      "community": 18,
       "norm_label": "array()"
     },
     {
@@ -23993,7 +23993,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_ispathignored",
-      "community": 18,
+      "community": 217,
       "norm_label": "ispathignored()"
     },
     {
@@ -24033,7 +24033,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_qb",
-      "community": 217,
+      "community": 18,
       "norm_label": "qb()"
     },
     {
@@ -24083,7 +24083,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_onopenasync",
-      "community": 92,
+      "community": 3,
       "norm_label": "onopenasync()"
     },
     {
@@ -24113,7 +24113,7 @@
       "source_location": "L434",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_yb",
-      "community": 92,
+      "community": 18,
       "norm_label": "yb()"
     },
     {
@@ -24143,7 +24143,7 @@
       "source_location": "L437",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_fl",
-      "community": 217,
+      "community": 18,
       "norm_label": "fl()"
     },
     {
@@ -24153,7 +24153,7 @@
       "source_location": "L437",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_nr",
-      "community": 217,
+      "community": 18,
       "norm_label": "nr()"
     },
     {
@@ -24173,7 +24173,7 @@
       "source_location": "L439",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_invokeasync",
-      "community": 217,
+      "community": 18,
       "norm_label": "invokeasync()"
     },
     {
@@ -24183,7 +24183,7 @@
       "source_location": "L439",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_canexecute",
-      "community": 217,
+      "community": 18,
       "norm_label": "canexecute()"
     },
     {
@@ -24483,7 +24483,7 @@
       "source_location": "L439",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_moveattachmenttoproperfolder",
-      "community": 92,
+      "community": 18,
       "norm_label": "moveattachmenttoproperfolder()"
     },
     {
@@ -24503,7 +24503,7 @@
       "source_location": "L448",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_convertallnoteembedspathstorelative",
-      "community": 18,
+      "community": 217,
       "norm_label": "convertallnoteembedspathstorelative()"
     },
     {
@@ -24513,7 +24513,7 @@
       "source_location": "L448",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_convertallnotelinkspathstorelative",
-      "community": 18,
+      "community": 217,
       "norm_label": "convertallnotelinkspathstorelative()"
     },
     {
@@ -24523,7 +24523,7 @@
       "source_location": "L448",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_getcachednotesthathavelinktofile",
-      "community": 92,
+      "community": 18,
       "norm_label": "getcachednotesthathavelinktofile()"
     },
     {
@@ -24553,7 +24553,7 @@
       "source_location": "L448",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_updatechangedpathsinnote",
-      "community": 18,
+      "community": 217,
       "norm_label": "updatechangedpathsinnote()"
     },
     {
@@ -24563,7 +24563,7 @@
       "source_location": "L448",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_convertallnoterefpathstorelative",
-      "community": 18,
+      "community": 217,
       "norm_label": "convertallnoterefpathstorelative()"
     },
     {
@@ -24593,7 +24593,7 @@
       "source_location": "L448",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_updatelinks",
-      "community": 18,
+      "community": 217,
       "norm_label": "updatelinks()"
     },
     {
@@ -24773,7 +24773,7 @@
       "source_location": "L454",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_haskey",
-      "community": 217,
+      "community": 142,
       "norm_label": "haskey()"
     },
     {
@@ -24783,7 +24783,7 @@
       "source_location": "L454",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_hasvalue",
-      "community": 217,
+      "community": 142,
       "norm_label": "hasvalue()"
     },
     {
@@ -24793,7 +24793,7 @@
       "source_location": "L454",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_values",
-      "community": 92,
+      "community": 18,
       "norm_label": "values()"
     },
     {
@@ -25053,7 +25053,7 @@
       "source_location": "L454",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_zp",
-      "community": 3,
+      "community": 27,
       "norm_label": "zp()"
     },
     {
@@ -25063,7 +25063,7 @@
       "source_location": "L454",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_do",
-      "community": 113,
+      "community": 143,
       "norm_label": "do()"
     },
     {
@@ -25133,7 +25133,7 @@
       "source_location": "L454",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_iselementordescendantactive",
-      "community": 113,
+      "community": 143,
       "norm_label": "iselementordescendantactive()"
     },
     {
@@ -25303,7 +25303,7 @@
       "source_location": "L454",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_setlanguage",
-      "community": 92,
+      "community": 18,
       "norm_label": "setlanguage()"
     },
     {
@@ -25773,7 +25773,7 @@
       "source_location": "L456",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_handledeletedmetadata",
-      "community": 18,
+      "community": 225,
       "norm_label": "handledeletedmetadata()"
     },
     {
@@ -25803,7 +25803,7 @@
       "source_location": "L456",
       "_origin": "ast",
       "id": "consistent_attachments_and_links_main_showbackupwarning",
-      "community": 113,
+      "community": 3,
       "norm_label": "showbackupwarning()"
     },
     {
@@ -28873,7 +28873,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "editing_toolbar_main_no",
-      "community": 390,
+      "community": 21,
       "norm_label": "no"
     },
     {
@@ -28883,7 +28883,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "editing_toolbar_main_no_constructor",
-      "community": 390,
+      "community": 21,
       "norm_label": ".constructor()"
     },
     {
@@ -28893,7 +28893,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "editing_toolbar_main_no_onopen",
-      "community": 390,
+      "community": 21,
       "norm_label": ".onopen()"
     },
     {
@@ -28903,7 +28903,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "editing_toolbar_main_no_onclose",
-      "community": 390,
+      "community": 21,
       "norm_label": ".onclose()"
     },
     {
@@ -28913,7 +28913,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "editing_toolbar_main_no_show",
-      "community": 390,
+      "community": 21,
       "norm_label": ".show()"
     },
     {
@@ -35853,7 +35853,7 @@
       "source_location": "L179",
       "_origin": "ast",
       "id": "folder_notes_main_onopen",
-      "community": 393,
+      "community": 1035,
       "norm_label": "onopen()"
     },
     {
@@ -35873,7 +35873,7 @@
       "source_location": "L234",
       "_origin": "ast",
       "id": "folder_notes_main_applytemplate",
-      "community": 393,
+      "community": 1035,
       "norm_label": "applytemplate()"
     },
     {
@@ -35883,7 +35883,7 @@
       "source_location": "L267",
       "_origin": "ast",
       "id": "folder_notes_main_gettemplateplugins",
-      "community": 393,
+      "community": 1035,
       "norm_label": "gettemplateplugins()"
     },
     {
@@ -36753,7 +36753,7 @@
       "source_location": "L2037",
       "_origin": "ast",
       "id": "folder_notes_main_rendersuggestion",
-      "community": 393,
+      "community": 1035,
       "norm_label": "rendersuggestion()"
     },
     {
@@ -41773,7 +41773,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_oniconclick",
-      "community": 299,
+      "community": 100,
       "norm_label": "oniconclick()"
     },
     {
@@ -41833,7 +41833,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_onsourcechange",
-      "community": 299,
+      "community": 100,
       "norm_label": "onsourcechange()"
     },
     {
@@ -41843,7 +41843,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_onoperatorchange",
-      "community": 299,
+      "community": 100,
       "norm_label": "onoperatorchange()"
     },
     {
@@ -41863,7 +41863,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_onremove",
-      "community": 299,
+      "community": 100,
       "norm_label": "onremove()"
     },
     {
@@ -41873,7 +41873,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_ondragstart",
-      "community": 299,
+      "community": 100,
       "norm_label": "ondragstart()"
     },
     {
@@ -41883,7 +41883,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_ondrag",
-      "community": 299,
+      "community": 100,
       "norm_label": "ondrag()"
     },
     {
@@ -41893,7 +41893,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_ondragend",
-      "community": 299,
+      "community": 100,
       "norm_label": "ondragend()"
     },
     {
@@ -41903,7 +41903,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_appendcondition",
-      "community": 299,
+      "community": 100,
       "norm_label": "appendcondition()"
     },
     {
@@ -41913,7 +41913,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_setconditionsource",
-      "community": 299,
+      "community": 100,
       "norm_label": "setconditionsource()"
     },
     {
@@ -41933,7 +41933,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_setconditionvalue",
-      "community": 299,
+      "community": 100,
       "norm_label": "setconditionvalue()"
     },
     {
@@ -41943,7 +41943,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_newcondition",
-      "community": 299,
+      "community": 100,
       "norm_label": "newcondition()"
     },
     {
@@ -41953,7 +41953,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_movecondition",
-      "community": 299,
+      "community": 100,
       "norm_label": "movecondition()"
     },
     {
@@ -41963,7 +41963,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_removecondition",
-      "community": 100,
+      "community": 266,
       "norm_label": "removecondition()"
     },
     {
@@ -41973,7 +41973,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_updatematchesbutton",
-      "community": 100,
+      "community": 266,
       "norm_label": "updatematchesbutton()"
     },
     {
@@ -42163,7 +42163,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_onrename",
-      "community": 299,
+      "community": 100,
       "norm_label": "onrename()"
     },
     {
@@ -42173,7 +42173,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_ontoggle",
-      "community": 299,
+      "community": 100,
       "norm_label": "ontoggle()"
     },
     {
@@ -42183,7 +42183,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_oneditclick",
-      "community": 299,
+      "community": 100,
       "norm_label": "oneditclick()"
     },
     {
@@ -42193,7 +42193,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_onadd",
-      "community": 299,
+      "community": 100,
       "norm_label": "onadd()"
     },
     {
@@ -42203,7 +42203,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_onduplicate",
-      "community": 299,
+      "community": 100,
       "norm_label": "onduplicate()"
     },
     {
@@ -42213,7 +42213,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_onedgecheck",
-      "community": 299,
+      "community": 100,
       "norm_label": "onedgecheck()"
     },
     {
@@ -42223,7 +42223,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_onedgemove",
-      "community": 299,
+      "community": 100,
       "norm_label": "onedgemove()"
     },
     {
@@ -42243,7 +42243,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_toggleeditable",
-      "community": 299,
+      "community": 100,
       "norm_label": "toggleeditable()"
     },
     {
@@ -42253,7 +42253,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_refreshrules",
-      "community": 285,
+      "community": 100,
       "norm_label": "refreshrules()"
     },
     {
@@ -42263,7 +42263,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_insertrule",
-      "community": 299,
+      "community": 100,
       "norm_label": "insertrule()"
     },
     {
@@ -42273,7 +42273,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_newrule",
-      "community": 120,
+      "community": 299,
       "norm_label": "newrule()"
     },
     {
@@ -42313,7 +42313,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_starttriggertimer",
-      "community": 397,
+      "community": 120,
       "norm_label": "starttriggertimer()"
     },
     {
@@ -42323,7 +42323,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_getrules",
-      "community": 285,
+      "community": 100,
       "norm_label": "getrules()"
     },
     {
@@ -42333,7 +42333,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_getrule",
-      "community": 100,
+      "community": 299,
       "norm_label": "getrule()"
     },
     {
@@ -42343,7 +42343,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_getrulebases",
-      "community": 120,
+      "community": 299,
       "norm_label": "getrulebases()"
     },
     {
@@ -42353,7 +42353,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_getpageicon",
-      "community": 100,
+      "community": 299,
       "norm_label": "getpageicon()"
     },
     {
@@ -42363,7 +42363,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_definerule",
-      "community": 100,
+      "community": 299,
       "norm_label": "definerule()"
     },
     {
@@ -42373,7 +42373,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_newruleid",
-      "community": 120,
+      "community": 299,
       "norm_label": "newruleid()"
     },
     {
@@ -42383,7 +42383,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_duplicaterule",
-      "community": 120,
+      "community": 299,
       "norm_label": "duplicaterule()"
     },
     {
@@ -42393,7 +42393,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_moverule",
-      "community": 120,
+      "community": 299,
       "norm_label": "moverule()"
     },
     {
@@ -42403,7 +42403,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_saverule",
-      "community": 120,
+      "community": 299,
       "norm_label": "saverule()"
     },
     {
@@ -42413,7 +42413,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_deleterule",
-      "community": 120,
+      "community": 299,
       "norm_label": "deleterule()"
     },
     {
@@ -42433,7 +42433,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_updaterulings",
-      "community": 120,
+      "community": 299,
       "norm_label": "updaterulings()"
     },
     {
@@ -42443,7 +42443,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_updatetriggers",
-      "community": 120,
+      "community": 299,
       "norm_label": "updatetriggers()"
     },
     {
@@ -42453,7 +42453,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_distinguish",
-      "community": 120,
+      "community": 299,
       "norm_label": "distinguish()"
     },
     {
@@ -42473,7 +42473,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_judgefiles",
-      "community": 100,
+      "community": 266,
       "norm_label": "judgefiles()"
     },
     {
@@ -42483,7 +42483,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_judgefolders",
-      "community": 100,
+      "community": 266,
       "norm_label": "judgefolders()"
     },
     {
@@ -42493,7 +42493,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_judgefile",
-      "community": 100,
+      "community": 266,
       "norm_label": "judgefile()"
     },
     {
@@ -42503,7 +42503,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_unwrapregex",
-      "community": 100,
+      "community": 266,
       "norm_label": "unwrapregex()"
     },
     {
@@ -42513,7 +42513,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_comparedatetimes",
-      "community": 100,
+      "community": 266,
       "norm_label": "comparedatetimes()"
     },
     {
@@ -42523,7 +42523,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_comparetimes",
-      "community": 100,
+      "community": 266,
       "norm_label": "comparetimes()"
     },
     {
@@ -42533,7 +42533,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_comparedates",
-      "community": 100,
+      "community": 266,
       "norm_label": "comparedates()"
     },
     {
@@ -42543,7 +42543,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_comparerelativedates",
-      "community": 100,
+      "community": 266,
       "norm_label": "comparerelativedates()"
     },
     {
@@ -42553,7 +42553,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_compareweekdays",
-      "community": 100,
+      "community": 266,
       "norm_label": "compareweekdays()"
     },
     {
@@ -42563,7 +42563,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_comparemonthdays",
-      "community": 100,
+      "community": 266,
       "norm_label": "comparemonthdays()"
     },
     {
@@ -42573,7 +42573,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_comparemonths",
-      "community": 100,
+      "community": 266,
       "norm_label": "comparemonths()"
     },
     {
@@ -42583,7 +42583,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_compareyears",
-      "community": 100,
+      "community": 266,
       "norm_label": "compareyears()"
     },
     {
@@ -42593,7 +42593,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_all",
-      "community": 100,
+      "community": 266,
       "norm_label": "all()"
     },
     {
@@ -42603,7 +42603,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_any",
-      "community": 100,
+      "community": 266,
       "norm_label": "any()"
     },
     {
@@ -42613,7 +42613,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_none",
-      "community": 100,
+      "community": 266,
       "norm_label": "none()"
     },
     {
@@ -43003,7 +43003,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_onfilemodify",
-      "community": 397,
+      "community": 120,
       "norm_label": "onfilemodify()"
     },
     {
@@ -43023,7 +43023,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_refreshmanagers",
-      "community": 397,
+      "community": 120,
       "norm_label": "refreshmanagers()"
     },
     {
@@ -43103,7 +43103,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_getfileitems",
-      "community": 100,
+      "community": 266,
       "norm_label": "getfileitems()"
     },
     {
@@ -43213,7 +43213,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "iconic_main_getpropertyitems",
-      "community": 299,
+      "community": 100,
       "norm_label": "getpropertyitems()"
     },
     {
@@ -44573,7 +44573,7 @@
       "source_location": "L185",
       "_origin": "ast",
       "id": "image_manager_main_mergebannersettings",
-      "community": 827,
+      "community": 58,
       "norm_label": "mergebannersettings()"
     },
     {
@@ -44593,7 +44593,7 @@
       "source_location": "L266",
       "_origin": "ast",
       "id": "image_manager_main_getsettingdefinitions",
-      "community": 58,
+      "community": 390,
       "norm_label": "getsettingdefinitions()"
     },
     {
@@ -44603,7 +44603,7 @@
       "source_location": "L888",
       "_origin": "ast",
       "id": "image_manager_main_setcontrolvalue",
-      "community": 827,
+      "community": 58,
       "norm_label": "setcontrolvalue()"
     },
     {
@@ -44623,7 +44623,7 @@
       "source_location": "L899",
       "_origin": "ast",
       "id": "image_manager_main_display",
-      "community": 58,
+      "community": 390,
       "norm_label": "display()"
     },
     {
@@ -44633,7 +44633,7 @@
       "source_location": "L910",
       "_origin": "ast",
       "id": "image_manager_main_rendergeneralsettings",
-      "community": 58,
+      "community": 390,
       "norm_label": "rendergeneralsettings()"
     },
     {
@@ -44643,7 +44643,7 @@
       "source_location": "L947",
       "_origin": "ast",
       "id": "image_manager_main_renderimageservicessettings",
-      "community": 58,
+      "community": 390,
       "norm_label": "renderimageservicessettings()"
     },
     {
@@ -44653,7 +44653,7 @@
       "source_location": "L1056",
       "_origin": "ast",
       "id": "image_manager_main_renderpropertysettings",
-      "community": 58,
+      "community": 390,
       "norm_label": "renderpropertysettings()"
     },
     {
@@ -44663,7 +44663,7 @@
       "source_location": "L1117",
       "_origin": "ast",
       "id": "image_manager_main_renderconversionsettings",
-      "community": 58,
+      "community": 390,
       "norm_label": "renderconversionsettings()"
     },
     {
@@ -44673,7 +44673,7 @@
       "source_location": "L1154",
       "_origin": "ast",
       "id": "image_manager_main_renderrenamesettings",
-      "community": 58,
+      "community": 390,
       "norm_label": "renderrenamesettings()"
     },
     {
@@ -44683,7 +44683,7 @@
       "source_location": "L1235",
       "_origin": "ast",
       "id": "image_manager_main_getcurrentdevice",
-      "community": 58,
+      "community": 390,
       "norm_label": "getcurrentdevice()"
     },
     {
@@ -44693,7 +44693,7 @@
       "source_location": "L1247",
       "_origin": "ast",
       "id": "image_manager_main_refreshwithscrollpreserve",
-      "community": 58,
+      "community": 390,
       "norm_label": "refreshwithscrollpreserve()"
     },
     {
@@ -44703,7 +44703,7 @@
       "source_location": "L1257",
       "_origin": "ast",
       "id": "image_manager_main_renderbannersettings",
-      "community": 58,
+      "community": 390,
       "norm_label": "renderbannersettings()"
     },
     {
@@ -44713,7 +44713,7 @@
       "source_location": "L1455",
       "_origin": "ast",
       "id": "image_manager_main_renderadvancedsettings",
-      "community": 58,
+      "community": 390,
       "norm_label": "renderadvancedsettings()"
     },
     {
@@ -44893,7 +44893,7 @@
       "source_location": "L1775",
       "_origin": "ast",
       "id": "image_manager_main_istemplatemeaningful",
-      "community": 58,
+      "community": 471,
       "norm_label": "istemplatemeaningful()"
     },
     {
@@ -44903,7 +44903,7 @@
       "source_location": "L1779",
       "_origin": "ast",
       "id": "image_manager_main_escaperegexp",
-      "community": 58,
+      "community": 471,
       "norm_label": "escaperegexp()"
     },
     {
@@ -45163,7 +45163,7 @@
       "source_location": "L2405",
       "_origin": "ast",
       "id": "image_manager_main_log",
-      "community": 827,
+      "community": 58,
       "norm_label": "log()"
     },
     {
@@ -45623,7 +45623,7 @@
       "source_location": "L3595",
       "_origin": "ast",
       "id": "image_manager_main_registereventhandlers",
-      "community": 827,
+      "community": 58,
       "norm_label": "registereventhandlers()"
     },
     {
@@ -45843,7 +45843,7 @@
       "source_location": "L4247",
       "_origin": "ast",
       "id": "image_manager_main_destroy",
-      "community": 827,
+      "community": 58,
       "norm_label": "destroy()"
     },
     {
@@ -45973,7 +45973,7 @@
       "source_location": "L4653",
       "_origin": "ast",
       "id": "image_manager_main_notify",
-      "community": 827,
+      "community": 58,
       "norm_label": "notify()"
     },
     {
@@ -45983,7 +45983,7 @@
       "source_location": "L4663",
       "_origin": "ast",
       "id": "image_manager_main_onload",
-      "community": 827,
+      "community": 58,
       "norm_label": "onload()"
     },
     {
@@ -45993,7 +45993,7 @@
       "source_location": "L4672",
       "_origin": "ast",
       "id": "image_manager_main_onunload",
-      "community": 827,
+      "community": 58,
       "norm_label": "onunload()"
     },
     {
@@ -46003,7 +46003,7 @@
       "source_location": "L4681",
       "_origin": "ast",
       "id": "image_manager_main_migrateapikeystosecrets",
-      "community": 827,
+      "community": 58,
       "norm_label": "migrateapikeystosecrets()"
     },
     {
@@ -46013,7 +46013,7 @@
       "source_location": "L4729",
       "_origin": "ast",
       "id": "image_manager_main_initializeservices",
-      "community": 827,
+      "community": 58,
       "norm_label": "initializeservices()"
     },
     {
@@ -46023,7 +46023,7 @@
       "source_location": "L4848",
       "_origin": "ast",
       "id": "image_manager_main_registercommands",
-      "community": 827,
+      "community": 58,
       "norm_label": "registercommands()"
     },
     {
@@ -46033,7 +46033,7 @@
       "source_location": "L4966",
       "_origin": "ast",
       "id": "image_manager_main_loadsettings",
-      "community": 827,
+      "community": 58,
       "norm_label": "loadsettings()"
     },
     {
@@ -46043,7 +46043,7 @@
       "source_location": "L4975",
       "_origin": "ast",
       "id": "image_manager_main_savesettings",
-      "community": 827,
+      "community": 58,
       "norm_label": "savesettings()"
     },
     {
@@ -46363,7 +46363,7 @@
       "source_location": "L116",
       "_origin": "ast",
       "id": "nested_properties_main_isboolean",
-      "community": 100,
+      "community": 266,
       "norm_label": "isboolean()"
     },
     {
@@ -50253,7 +50253,7 @@
       "source_location": "L1145",
       "_origin": "ast",
       "id": "nested_properties_main_selectsuggestion",
-      "community": 1007,
+      "community": 74,
       "norm_label": "selectsuggestion()"
     },
     {
@@ -50293,7 +50293,7 @@
       "source_location": "L1146",
       "_origin": "ast",
       "id": "nested_properties_main_flushqueue",
-      "community": 152,
+      "community": 184,
       "norm_label": "flushqueue()"
     },
     {
@@ -50703,7 +50703,7 @@
       "source_location": "L1154",
       "_origin": "ast",
       "id": "nested_properties_main_close",
-      "community": 1007,
+      "community": 74,
       "norm_label": "close()"
     },
     {
@@ -50763,7 +50763,7 @@
       "source_location": "L1156",
       "_origin": "ast",
       "id": "nested_properties_main_markclosed",
-      "community": 1007,
+      "community": 74,
       "norm_label": "markclosed()"
     },
     {
@@ -50813,7 +50813,7 @@
       "source_location": "L1159",
       "_origin": "ast",
       "id": "nested_properties_main_list",
-      "community": 1007,
+      "community": 74,
       "norm_label": "list()"
     },
     {
@@ -50833,7 +50833,7 @@
       "source_location": "L1159",
       "_origin": "ast",
       "id": "nested_properties_main_withstore",
-      "community": 1007,
+      "community": 74,
       "norm_label": "withstore()"
     },
     {
@@ -50903,7 +50903,7 @@
       "source_location": "L1161",
       "_origin": "ast",
       "id": "nested_properties_main_savedata",
-      "community": 74,
+      "community": 124,
       "norm_label": "savedata()"
     },
     {
@@ -51133,7 +51133,7 @@
       "source_location": "L1170",
       "_origin": "ast",
       "id": "nested_properties_main_restorerecoverycopy",
-      "community": 74,
+      "community": 124,
       "norm_label": "restorerecoverycopy()"
     },
     {
@@ -51173,7 +51173,7 @@
       "source_location": "L1171",
       "_origin": "ast",
       "id": "nested_properties_main_setproperty",
-      "community": 74,
+      "community": 1007,
       "norm_label": "setproperty()"
     },
     {
@@ -51403,7 +51403,7 @@
       "source_location": "L1181",
       "_origin": "ast",
       "id": "nested_properties_main_handleok",
-      "community": 1007,
+      "community": 74,
       "norm_label": "handleok()"
     },
     {
@@ -51423,7 +51423,7 @@
       "source_location": "L1182",
       "_origin": "ast",
       "id": "nested_properties_main_marktouched",
-      "community": 1007,
+      "community": 74,
       "norm_label": "marktouched()"
     },
     {
@@ -52443,7 +52443,7 @@
       "source_location": "L1220",
       "_origin": "ast",
       "id": "nested_properties_main_getmenucommands",
-      "community": 160,
+      "community": 124,
       "norm_label": "getmenucommands()"
     },
     {
@@ -52453,7 +52453,7 @@
       "source_location": "L1220",
       "_origin": "ast",
       "id": "nested_properties_main_hideall",
-      "community": 160,
+      "community": 124,
       "norm_label": "hideall()"
     },
     {
@@ -52623,7 +52623,7 @@
       "source_location": "L1229",
       "_origin": "ast",
       "id": "nested_properties_main_getsettingdefinitions",
-      "community": 20,
+      "community": 124,
       "norm_label": "getsettingdefinitions()"
     },
     {
@@ -52653,7 +52653,7 @@
       "source_location": "L1229",
       "_origin": "ast",
       "id": "nested_properties_main_setcontrolvalue",
-      "community": 74,
+      "community": 1007,
       "norm_label": "setcontrolvalue()"
     },
     {
@@ -52673,7 +52673,7 @@
       "source_location": "L1229",
       "_origin": "ast",
       "id": "nested_properties_main_getsettingdefinitionitems",
-      "community": 20,
+      "community": 124,
       "norm_label": "getsettingdefinitionitems()"
     },
     {
@@ -52693,7 +52693,7 @@
       "source_location": "L1231",
       "_origin": "ast",
       "id": "nested_properties_main_settingex",
-      "community": 20,
+      "community": 124,
       "norm_label": "settingex()"
     },
     {
@@ -52713,7 +52713,7 @@
       "source_location": "L1231",
       "_origin": "ast",
       "id": "nested_properties_main_settingsmanagementex",
-      "community": 20,
+      "community": 124,
       "norm_label": "settingsmanagementex()"
     },
     {
@@ -52733,7 +52733,7 @@
       "source_location": "L1231",
       "_origin": "ast",
       "id": "nested_properties_main_changelognoticerows",
-      "community": 112,
+      "community": 124,
       "norm_label": "changelognoticerows()"
     },
     {
@@ -52743,7 +52743,7 @@
       "source_location": "L1232",
       "_origin": "ast",
       "id": "nested_properties_main_commandswitchesrows",
-      "community": 112,
+      "community": 124,
       "norm_label": "commandswitchesrows()"
     },
     {
@@ -52793,7 +52793,7 @@
       "source_location": "L1234",
       "_origin": "ast",
       "id": "nested_properties_main_getlibrarysections",
-      "community": 112,
+      "community": 124,
       "norm_label": "getlibrarysections()"
     },
     {
@@ -53203,7 +53203,7 @@
       "source_location": "L1251",
       "_origin": "ast",
       "id": "nested_properties_main_comparepluginversionwithminimum",
-      "community": 124,
+      "community": 827,
       "norm_label": "comparepluginversionwithminimum()"
     },
     {
@@ -53273,7 +53273,7 @@
       "source_location": "L1253",
       "_origin": "ast",
       "id": "nested_properties_main_getloadedplugin",
-      "community": 124,
+      "community": 827,
       "norm_label": "getloadedplugin()"
     },
     {
@@ -53283,7 +53283,7 @@
       "source_location": "L1253",
       "_origin": "ast",
       "id": "nested_properties_main_getpluginavailability",
-      "community": 124,
+      "community": 827,
       "norm_label": "getpluginavailability()"
     },
     {
@@ -53403,7 +53403,7 @@
       "source_location": "L1257",
       "_origin": "ast",
       "id": "nested_properties_main_availability",
-      "community": 124,
+      "community": 827,
       "norm_label": "availability()"
     },
     {
@@ -53413,7 +53413,7 @@
       "source_location": "L1258",
       "_origin": "ast",
       "id": "nested_properties_main_getthirdpartypluginapi",
-      "community": 124,
+      "community": 827,
       "norm_label": "getthirdpartypluginapi()"
     },
     {
@@ -53423,7 +53423,7 @@
       "source_location": "L1258",
       "_origin": "ast",
       "id": "nested_properties_main_getthirdpartypluginavailability",
-      "community": 124,
+      "community": 827,
       "norm_label": "getthirdpartypluginavailability()"
     },
     {
@@ -53453,7 +53453,7 @@
       "source_location": "L1258",
       "_origin": "ast",
       "id": "nested_properties_main_topluginavailabilityparams",
-      "community": 124,
+      "community": 827,
       "norm_label": "topluginavailabilityparams()"
     },
     {
@@ -54313,7 +54313,7 @@
       "source_location": "L1296",
       "_origin": "ast",
       "id": "nested_properties_main_removechild",
-      "community": 112,
+      "community": 1007,
       "norm_label": "removechild()"
     },
     {
@@ -56403,7 +56403,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_escapehtml",
-      "community": 42,
+      "community": 262,
       "norm_label": "escapehtml()"
     },
     {
@@ -56433,7 +56433,7 @@
       "source_location": "L73",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_grabtherighticon",
-      "community": 42,
+      "community": 262,
       "norm_label": "grabtherighticon()"
     },
     {
@@ -56453,7 +56453,7 @@
       "source_location": "L148",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_parsestring",
-      "community": 42,
+      "community": 262,
       "norm_label": "parsestring()"
     },
     {
@@ -56513,7 +56513,7 @@
       "source_location": "L214",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_replace",
-      "community": 42,
+      "community": 262,
       "norm_label": "replace()"
     },
     {
@@ -56523,7 +56523,7 @@
       "source_location": "L218",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_test",
-      "community": 262,
+      "community": 42,
       "norm_label": "test()"
     },
     {
@@ -57303,7 +57303,7 @@
       "source_location": "L2680",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getsourceinfoerroraddendum",
-      "community": 42,
+      "community": 262,
       "norm_label": "getsourceinfoerroraddendum()"
     },
     {
@@ -57313,7 +57313,7 @@
       "source_location": "L2690",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getsourceinfoerroraddendumforprops",
-      "community": 42,
+      "community": 262,
       "norm_label": "getsourceinfoerroraddendumforprops()"
     },
     {
@@ -57563,7 +57563,7 @@
       "source_location": "L3822",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_unstable_runwithpriority",
-      "community": 283,
+      "community": 5,
       "norm_label": "unstable_runwithpriority()"
     },
     {
@@ -57593,7 +57593,7 @@
       "source_location": "L3887",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_unstable_schedulecallback",
-      "community": 159,
+      "community": 5,
       "norm_label": "unstable_schedulecallback()"
     },
     {
@@ -58203,7 +58203,7 @@
       "source_location": "L5429",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_checkcontrolledvalueprops",
-      "community": 33,
+      "community": 42,
       "norm_label": "checkcontrolledvalueprops()"
     },
     {
@@ -58283,7 +58283,7 @@
       "source_location": "L5440",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getactiveelement",
-      "community": 5,
+      "community": 159,
       "norm_label": "getactiveelement()"
     },
     {
@@ -58363,7 +58363,7 @@
       "source_location": "L5492",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_updatenamedcousins",
-      "community": 42,
+      "community": 5,
       "norm_label": "updatenamedcousins()"
     },
     {
@@ -58423,7 +58423,7 @@
       "source_location": "L5535",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_checkselectproptypes",
-      "community": 33,
+      "community": 42,
       "norm_label": "checkselectproptypes()"
     },
     {
@@ -58453,7 +58453,7 @@
       "source_location": "L5552",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_initwrapperstate_1",
-      "community": 33,
+      "community": 42,
       "norm_label": "initwrapperstate$1()"
     },
     {
@@ -58573,7 +58573,7 @@
       "source_location": "L5633",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_dangerousstylevalue",
-      "community": 42,
+      "community": 5,
       "norm_label": "dangerousstylevalue()"
     },
     {
@@ -58583,7 +58583,7 @@
       "source_location": "L5655",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_hyphenatestylename",
-      "community": 42,
+      "community": 5,
       "norm_label": "hyphenatestylename()"
     },
     {
@@ -58593,7 +58593,7 @@
       "source_location": "L5667",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_createdangerousstringforstyles",
-      "community": 42,
+      "community": 5,
       "norm_label": "createdangerousstringforstyles()"
     },
     {
@@ -58663,7 +58663,7 @@
       "source_location": "L5715",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_validateproperty",
-      "community": 262,
+      "community": 42,
       "norm_label": "validateproperty()"
     },
     {
@@ -58673,7 +58673,7 @@
       "source_location": "L5721",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_warninvalidariaprops",
-      "community": 262,
+      "community": 42,
       "norm_label": "warninvalidariaprops()"
     },
     {
@@ -58683,7 +58683,7 @@
       "source_location": "L5721",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_validateproperties",
-      "community": 262,
+      "community": 42,
       "norm_label": "validateproperties()"
     },
     {
@@ -58713,7 +58713,7 @@
       "source_location": "L5743",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_geteventtarget",
-      "community": 283,
+      "community": 5,
       "norm_label": "geteventtarget()"
     },
     {
@@ -58983,7 +58983,7 @@
       "source_location": "L5889",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getnearestmountedfiber",
-      "community": 283,
+      "community": 5,
       "norm_label": "getnearestmountedfiber()"
     },
     {
@@ -58993,7 +58993,7 @@
       "source_location": "L5898",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getsuspenseinstancefromfiber",
-      "community": 283,
+      "community": 5,
       "norm_label": "getsuspenseinstancefromfiber()"
     },
     {
@@ -59003,7 +59003,7 @@
       "source_location": "L5898",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getcontainerfromfiber",
-      "community": 283,
+      "community": 5,
       "norm_label": "getcontainerfromfiber()"
     },
     {
@@ -59013,7 +59013,7 @@
       "source_location": "L5898",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_isfibermounted",
-      "community": 283,
+      "community": 5,
       "norm_label": "isfibermounted()"
     },
     {
@@ -59033,7 +59033,7 @@
       "source_location": "L5898",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_assertismounted",
-      "community": 283,
+      "community": 5,
       "norm_label": "assertismounted()"
     },
     {
@@ -59043,7 +59043,7 @@
       "source_location": "L5898",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_findcurrentfiberusingslowpath",
-      "community": 283,
+      "community": 5,
       "norm_label": "findcurrentfiberusingslowpath()"
     },
     {
@@ -59053,7 +59053,7 @@
       "source_location": "L5929",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_findcurrenthostfiber",
-      "community": 283,
+      "community": 5,
       "norm_label": "findcurrenthostfiber()"
     },
     {
@@ -59063,7 +59063,7 @@
       "source_location": "L5932",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_findcurrenthostfiberwithnoportals",
-      "community": 283,
+      "community": 5,
       "norm_label": "findcurrenthostfiberwithnoportals()"
     },
     {
@@ -59123,7 +59123,7 @@
       "source_location": "L5941",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_hasqueueddiscreteevents",
-      "community": 283,
+      "community": 5,
       "norm_label": "hasqueueddiscreteevents()"
     },
     {
@@ -59133,7 +59133,7 @@
       "source_location": "L5942",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_isreplayablediscreteevent",
-      "community": 283,
+      "community": 5,
       "norm_label": "isreplayablediscreteevent()"
     },
     {
@@ -59143,7 +59143,7 @@
       "source_location": "L5942",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_createqueuedreplayableevent",
-      "community": 283,
+      "community": 5,
       "norm_label": "createqueuedreplayableevent()"
     },
     {
@@ -59153,7 +59153,7 @@
       "source_location": "L5942",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_queuediscreteevent",
-      "community": 283,
+      "community": 5,
       "norm_label": "queuediscreteevent()"
     },
     {
@@ -59163,7 +59163,7 @@
       "source_location": "L5943",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_clearifcontinuousevent",
-      "community": 283,
+      "community": 5,
       "norm_label": "clearifcontinuousevent()"
     },
     {
@@ -59173,7 +59173,7 @@
       "source_location": "L5943",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_accumulateorcreatecontinuousqueuedreplayableevent",
-      "community": 283,
+      "community": 5,
       "norm_label": "accumulateorcreatecontinuousqueuedreplayableevent()"
     },
     {
@@ -59183,7 +59183,7 @@
       "source_location": "L5948",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_queueifcontinuousevent",
-      "community": 283,
+      "community": 5,
       "norm_label": "queueifcontinuousevent()"
     },
     {
@@ -59193,7 +59193,7 @@
       "source_location": "L5952",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_attemptexplicithydrationtarget",
-      "community": 283,
+      "community": 5,
       "norm_label": "attemptexplicithydrationtarget()"
     },
     {
@@ -59203,7 +59203,7 @@
       "source_location": "L5959",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_attemptreplaycontinuousqueuedevent",
-      "community": 283,
+      "community": 5,
       "norm_label": "attemptreplaycontinuousqueuedevent()"
     },
     {
@@ -59213,7 +59213,7 @@
       "source_location": "L5961",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_attemptreplaycontinuousqueuedeventinmap",
-      "community": 283,
+      "community": 5,
       "norm_label": "attemptreplaycontinuousqueuedeventinmap()"
     },
     {
@@ -59223,7 +59223,7 @@
       "source_location": "L5961",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_replayunblockedevents",
-      "community": 283,
+      "community": 5,
       "norm_label": "replayunblockedevents()"
     },
     {
@@ -59233,7 +59233,7 @@
       "source_location": "L5969",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_schedulecallbackifunblocked",
-      "community": 159,
+      "community": 5,
       "norm_label": "schedulecallbackifunblocked()"
     },
     {
@@ -59243,7 +59243,7 @@
       "source_location": "L5972",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_retryifblockedon",
-      "community": 159,
+      "community": 5,
       "norm_label": "retryifblockedon()"
     },
     {
@@ -59693,7 +59693,7 @@
       "source_location": "L6163",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_setenabled",
-      "community": 5,
+      "community": 159,
       "norm_label": "setenabled()"
     },
     {
@@ -59703,7 +59703,7 @@
       "source_location": "L6163",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_isenabled",
-      "community": 5,
+      "community": 159,
       "norm_label": "isenabled()"
     },
     {
@@ -59743,7 +59743,7 @@
       "source_location": "L6163",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_dispatchevent",
-      "community": 283,
+      "community": 5,
       "norm_label": "dispatchevent()"
     },
     {
@@ -59753,7 +59753,7 @@
       "source_location": "L6180",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_attempttodispatchevent",
-      "community": 283,
+      "community": 5,
       "norm_label": "attempttodispatchevent()"
     },
     {
@@ -60273,7 +60273,7 @@
       "source_location": "L6577",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getleafnode",
-      "community": 5,
+      "community": 159,
       "norm_label": "getleafnode()"
     },
     {
@@ -60283,7 +60283,7 @@
       "source_location": "L6583",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getsiblingnode",
-      "community": 5,
+      "community": 159,
       "norm_label": "getsiblingnode()"
     },
     {
@@ -60293,7 +60293,7 @@
       "source_location": "L6589",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getnodeforcharacteroffset",
-      "community": 5,
+      "community": 159,
       "norm_label": "getnodeforcharacteroffset()"
     },
     {
@@ -60303,7 +60303,7 @@
       "source_location": "L6592",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getoffsets",
-      "community": 5,
+      "community": 159,
       "norm_label": "getoffsets()"
     },
     {
@@ -60313,7 +60313,7 @@
       "source_location": "L6607",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getmodernoffsetsfrompoints",
-      "community": 5,
+      "community": 159,
       "norm_label": "getmodernoffsetsfrompoints()"
     },
     {
@@ -60323,7 +60323,7 @@
       "source_location": "L6626",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_setoffsets",
-      "community": 5,
+      "community": 159,
       "norm_label": "setoffsets()"
     },
     {
@@ -60333,7 +60333,7 @@
       "source_location": "L6631",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_istextnode",
-      "community": 5,
+      "community": 159,
       "norm_label": "istextnode()"
     },
     {
@@ -60343,7 +60343,7 @@
       "source_location": "L6631",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_containsnode",
-      "community": 5,
+      "community": 159,
       "norm_label": "containsnode()"
     },
     {
@@ -60353,7 +60353,7 @@
       "source_location": "L6631",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_isindocument",
-      "community": 5,
+      "community": 159,
       "norm_label": "isindocument()"
     },
     {
@@ -60363,7 +60363,7 @@
       "source_location": "L6631",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_issameoriginframe",
-      "community": 5,
+      "community": 159,
       "norm_label": "issameoriginframe()"
     },
     {
@@ -60373,7 +60373,7 @@
       "source_location": "L6638",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getactiveelementdeep",
-      "community": 5,
+      "community": 159,
       "norm_label": "getactiveelementdeep()"
     },
     {
@@ -60383,7 +60383,7 @@
       "source_location": "L6647",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_hasselectioncapabilities",
-      "community": 5,
+      "community": 159,
       "norm_label": "hasselectioncapabilities()"
     },
     {
@@ -60393,7 +60393,7 @@
       "source_location": "L6647",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getselectioninformation",
-      "community": 5,
+      "community": 159,
       "norm_label": "getselectioninformation()"
     },
     {
@@ -60403,7 +60403,7 @@
       "source_location": "L6651",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_restoreselection",
-      "community": 5,
+      "community": 159,
       "norm_label": "restoreselection()"
     },
     {
@@ -60413,7 +60413,7 @@
       "source_location": "L6657",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getselection",
-      "community": 5,
+      "community": 159,
       "norm_label": "getselection()"
     },
     {
@@ -60423,7 +60423,7 @@
       "source_location": "L6664",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_setselection",
-      "community": 5,
+      "community": 159,
       "norm_label": "setselection()"
     },
     {
@@ -60443,7 +60443,7 @@
       "source_location": "L6669",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getselection_1",
-      "community": 5,
+      "community": 159,
       "norm_label": "getselection$1()"
     },
     {
@@ -60533,7 +60533,7 @@
       "source_location": "L6753",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_dispatcheventsforplugins",
-      "community": 283,
+      "community": 5,
       "norm_label": "dispatcheventsforplugins()"
     },
     {
@@ -60583,7 +60583,7 @@
       "source_location": "L6783",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_ismatchingrootcontainer",
-      "community": 283,
+      "community": 5,
       "norm_label": "ismatchingrootcontainer()"
     },
     {
@@ -60593,7 +60593,7 @@
       "source_location": "L6783",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_dispatcheventforplugineventsystem",
-      "community": 283,
+      "community": 5,
       "norm_label": "dispatcheventforplugineventsystem()"
     },
     {
@@ -60903,7 +60903,7 @@
       "source_location": "L7067",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_prepareforcommit",
-      "community": 5,
+      "community": 159,
       "norm_label": "prepareforcommit()"
     },
     {
@@ -60913,7 +60913,7 @@
       "source_location": "L7067",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_resetaftercommit",
-      "community": 5,
+      "community": 159,
       "norm_label": "resetaftercommit()"
     },
     {
@@ -61003,7 +61003,7 @@
       "source_location": "L7080",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_resettextcontent",
-      "community": 159,
+      "community": 235,
       "norm_label": "resettextcontent()"
     },
     {
@@ -61013,7 +61013,7 @@
       "source_location": "L7080",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_committextupdate",
-      "community": 159,
+      "community": 5,
       "norm_label": "committextupdate()"
     },
     {
@@ -61083,7 +61083,7 @@
       "source_location": "L7089",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_hideinstance",
-      "community": 159,
+      "community": 5,
       "norm_label": "hideinstance()"
     },
     {
@@ -61093,7 +61093,7 @@
       "source_location": "L7091",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_hidetextinstance",
-      "community": 159,
+      "community": 5,
       "norm_label": "hidetextinstance()"
     },
     {
@@ -61103,7 +61103,7 @@
       "source_location": "L7091",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_unhideinstance",
-      "community": 42,
+      "community": 5,
       "norm_label": "unhideinstance()"
     },
     {
@@ -61113,7 +61113,7 @@
       "source_location": "L7091",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_unhidetextinstance",
-      "community": 159,
+      "community": 5,
       "norm_label": "unhidetextinstance()"
     },
     {
@@ -61233,7 +61233,7 @@
       "source_location": "L7105",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getparentsuspenseinstance",
-      "community": 283,
+      "community": 5,
       "norm_label": "getparentsuspenseinstance()"
     },
     {
@@ -61243,7 +61243,7 @@
       "source_location": "L7108",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commithydratedcontainer",
-      "community": 159,
+      "community": 5,
       "norm_label": "commithydratedcontainer()"
     },
     {
@@ -61253,7 +61253,7 @@
       "source_location": "L7109",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commithydratedsuspenseinstance",
-      "community": 159,
+      "community": 5,
       "norm_label": "commithydratedsuspenseinstance()"
     },
     {
@@ -61433,7 +61433,7 @@
       "source_location": "L7117",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getclosestinstancefromnode",
-      "community": 283,
+      "community": 5,
       "norm_label": "getclosestinstancefromnode()"
     },
     {
@@ -61443,7 +61443,7 @@
       "source_location": "L7161",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getinstancefromnode",
-      "community": 283,
+      "community": 5,
       "norm_label": "getinstancefromnode()"
     },
     {
@@ -61463,7 +61463,7 @@
       "source_location": "L7168",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getfibercurrentpropsfromnode",
-      "community": 42,
+      "community": 5,
       "norm_label": "getfibercurrentpropsfromnode()"
     },
     {
@@ -62393,7 +62393,7 @@
       "source_location": "L7641",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_marksourceasdirty",
-      "community": 110,
+      "community": 5,
       "norm_label": "marksourceasdirty()"
     },
     {
@@ -62413,7 +62413,7 @@
       "source_location": "L7641",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_getworkinprogressversion",
-      "community": 110,
+      "community": 5,
       "norm_label": "getworkinprogressversion()"
     },
     {
@@ -62423,7 +62423,7 @@
       "source_location": "L7641",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_setworkinprogressversion",
-      "community": 110,
+      "community": 33,
       "norm_label": "setworkinprogressversion()"
     },
     {
@@ -62433,7 +62433,7 @@
       "source_location": "L7641",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_warnaboutmultiplerenderersdev",
-      "community": 110,
+      "community": 5,
       "norm_label": "warnaboutmultiplerenderersdev()"
     },
     {
@@ -62603,7 +62603,7 @@
       "source_location": "L7755",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_readfromunsubcribedmutablesource",
-      "community": 110,
+      "community": 5,
       "norm_label": "readfromunsubcribedmutablesource()"
     },
     {
@@ -63673,7 +63673,7 @@
       "source_location": "L8577",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commithookeffectlistunmount",
-      "community": 159,
+      "community": 5,
       "norm_label": "commithookeffectlistunmount()"
     },
     {
@@ -63713,7 +63713,7 @@
       "source_location": "L8602",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_hideorunhideallchildren",
-      "community": 159,
+      "community": 5,
       "norm_label": "hideorunhideallchildren()"
     },
     {
@@ -63733,7 +63733,7 @@
       "source_location": "L8605",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commitdetachref",
-      "community": 159,
+      "community": 235,
       "norm_label": "commitdetachref()"
     },
     {
@@ -63763,7 +63763,7 @@
       "source_location": "L8620",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_detachfibermutation",
-      "community": 159,
+      "community": 235,
       "norm_label": "detachfibermutation()"
     },
     {
@@ -63773,7 +63773,7 @@
       "source_location": "L8633",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_gethostparentfiber",
-      "community": 159,
+      "community": 235,
       "norm_label": "gethostparentfiber()"
     },
     {
@@ -63783,7 +63783,7 @@
       "source_location": "L8633",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_ishostparent",
-      "community": 159,
+      "community": 235,
       "norm_label": "ishostparent()"
     },
     {
@@ -63793,7 +63793,7 @@
       "source_location": "L8633",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_gethostsibling",
-      "community": 159,
+      "community": 235,
       "norm_label": "gethostsibling()"
     },
     {
@@ -63803,7 +63803,7 @@
       "source_location": "L8647",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commitplacement",
-      "community": 159,
+      "community": 235,
       "norm_label": "commitplacement()"
     },
     {
@@ -63843,7 +63843,7 @@
       "source_location": "L8667",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commitdeletion",
-      "community": 159,
+      "community": 235,
       "norm_label": "commitdeletion()"
     },
     {
@@ -63853,7 +63853,7 @@
       "source_location": "L8669",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commitwork",
-      "community": 159,
+      "community": 5,
       "norm_label": "commitwork()"
     },
     {
@@ -63863,7 +63863,7 @@
       "source_location": "L8683",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commitsuspensecomponent",
-      "community": 159,
+      "community": 5,
       "norm_label": "commitsuspensecomponent()"
     },
     {
@@ -63873,7 +63873,7 @@
       "source_location": "L8692",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commitsuspensehydrationcallbacks",
-      "community": 159,
+      "community": 5,
       "norm_label": "commitsuspensehydrationcallbacks()"
     },
     {
@@ -63903,7 +63903,7 @@
       "source_location": "L8699",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commitresettextcontent",
-      "community": 159,
+      "community": 235,
       "norm_label": "commitresettextcontent()"
     },
     {
@@ -64203,7 +64203,7 @@
       "source_location": "L8965",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_markcommittimeoffallback",
-      "community": 159,
+      "community": 5,
       "norm_label": "markcommittimeoffallback()"
     },
     {
@@ -64363,7 +64363,7 @@
       "source_location": "L9110",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_commitmutationeffects",
-      "community": 159,
+      "community": 235,
       "norm_label": "commitmutationeffects()"
     },
     {
@@ -65123,7 +65123,7 @@
       "source_location": "L9401",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_findhostinstancewithnoportals",
-      "community": 283,
+      "community": 5,
       "norm_label": "findhostinstancewithnoportals()"
     },
     {
@@ -65143,7 +65143,7 @@
       "source_location": "L9425",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_findhostinstancebyfiber",
-      "community": 283,
+      "community": 5,
       "norm_label": "findhostinstancebyfiber()"
     },
     {
@@ -65353,7 +65353,7 @@
       "source_location": "L96075",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_parcel_interopdefault",
-      "community": 303,
+      "community": 146,
       "norm_label": "$parcel$interopdefault()"
     },
     {
@@ -65533,7 +65533,7 @@
       "source_location": "L96249",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_fb96b826c0c5f37a_var",
-      "community": 262,
+      "community": 42,
       "norm_label": "$fb96b826c0c5f37a$var$$()"
     },
     {
@@ -65753,7 +65753,7 @@
       "source_location": "L96743",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_7adb23b0109cc36a_var_fetchjson",
-      "community": 303,
+      "community": 146,
       "norm_label": "$7adb23b0109cc36a$var$fetchjson()"
     },
     {
@@ -65763,7 +65763,7 @@
       "source_location": "L96755",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_7adb23b0109cc36a_export_2cd8252107eb640b",
-      "community": 303,
+      "community": 146,
       "norm_label": "$7adb23b0109cc36a$export$2cd8252107eb640b()"
     },
     {
@@ -65773,7 +65773,7 @@
       "source_location": "L96765",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_7adb23b0109cc36a_var_init",
-      "community": 303,
+      "community": 146,
       "norm_label": "$7adb23b0109cc36a$var$_init()"
     },
     {
@@ -65823,7 +65823,7 @@
       "source_location": "L96960",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_c4d155af13ad4d4b_var_search",
-      "community": 42,
+      "community": 262,
       "norm_label": "$c4d155af13ad4d4b$var$search()"
     },
     {
@@ -66633,7 +66633,7 @@
       "source_location": "L98782",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_efa000751917694d_export_2e2bcd8739ae039",
-      "community": 303,
+      "community": 146,
       "norm_label": "$efa000751917694d$export$2e2bcd8739ae039"
     },
     {
@@ -66643,7 +66643,7 @@
       "source_location": "L98783",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_efa000751917694d_export_2e2bcd8739ae039_connectedcallback",
-      "community": 303,
+      "community": 146,
       "norm_label": ".connectedcallback()"
     },
     {
@@ -66653,7 +66653,7 @@
       "source_location": "L98797",
       "_origin": "ast",
       "id": "obsidian_emoji_toolbar_main_efa000751917694d_export_2e2bcd8739ae039_constructor",
-      "community": 303,
+      "community": 146,
       "norm_label": ".constructor()"
     },
     {
@@ -67573,7 +67573,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_kb",
-      "community": 68,
+      "community": 1,
       "norm_label": "kb()"
     },
     {
@@ -67583,7 +67583,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_nl",
-      "community": 68,
+      "community": 1,
       "norm_label": "nl()"
     },
     {
@@ -67593,7 +67593,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_il",
-      "community": 68,
+      "community": 1,
       "norm_label": "il()"
     },
     {
@@ -67603,7 +67603,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_sl",
-      "community": 68,
+      "community": 1,
       "norm_label": "sl()"
     },
     {
@@ -67623,7 +67623,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_ol",
-      "community": 392,
+      "community": 214,
       "norm_label": "ol()"
     },
     {
@@ -67633,7 +67633,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_ll",
-      "community": 392,
+      "community": 214,
       "norm_label": "ll()"
     },
     {
@@ -67643,7 +67643,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_cl",
-      "community": 88,
+      "community": 392,
       "norm_label": "cl()"
     },
     {
@@ -67653,7 +67653,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_bi",
-      "community": 142,
+      "community": 831,
       "norm_label": "bi()"
     },
     {
@@ -67663,7 +67663,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_f",
-      "community": 25,
+      "community": 831,
       "norm_label": "f()"
     },
     {
@@ -67673,7 +67673,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_i",
-      "community": 142,
+      "community": 831,
       "norm_label": "i_()"
     },
     {
@@ -67683,7 +67683,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_s",
-      "community": 142,
+      "community": 831,
       "norm_label": "s_()"
     },
     {
@@ -67693,7 +67693,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_ul",
-      "community": 142,
+      "community": 831,
       "norm_label": "ul()"
     },
     {
@@ -67703,7 +67703,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_hm",
-      "community": 142,
+      "community": 831,
       "norm_label": "hm()"
     },
     {
@@ -67713,7 +67713,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_fl",
-      "community": 142,
+      "community": 831,
       "norm_label": "fl()"
     },
     {
@@ -67723,7 +67723,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_lm",
-      "community": 142,
+      "community": 831,
       "norm_label": "lm()"
     },
     {
@@ -67733,7 +67733,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_dl",
-      "community": 142,
+      "community": 831,
       "norm_label": "dl()"
     },
     {
@@ -67743,7 +67743,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_nm",
-      "community": 142,
+      "community": 831,
       "norm_label": "nm()"
     },
     {
@@ -67753,7 +67753,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_hl",
-      "community": 142,
+      "community": 831,
       "norm_label": "hl()"
     },
     {
@@ -67763,7 +67763,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_um",
-      "community": 142,
+      "community": 831,
       "norm_label": "um()"
     },
     {
@@ -67783,7 +67783,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_a",
-      "community": 142,
+      "community": 831,
       "norm_label": "a_()"
     },
     {
@@ -67793,7 +67793,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_ml",
-      "community": 266,
+      "community": 392,
       "norm_label": "ml()"
     },
     {
@@ -67823,7 +67823,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_t",
-      "community": 1,
+      "community": 99,
       "norm_label": "t_()"
     },
     {
@@ -67833,7 +67833,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_gl",
-      "community": 142,
+      "community": 831,
       "norm_label": "gl()"
     },
     {
@@ -67863,7 +67863,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_yl",
-      "community": 142,
+      "community": 214,
       "norm_label": "yl()"
     },
     {
@@ -67883,7 +67883,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_l",
-      "community": 266,
+      "community": 392,
       "norm_label": "_l()"
     },
     {
@@ -67893,7 +67893,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_xl",
-      "community": 266,
+      "community": 392,
       "norm_label": "xl()"
     },
     {
@@ -67913,7 +67913,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_kl",
-      "community": 266,
+      "community": 392,
       "norm_label": "kl()"
     },
     {
@@ -67933,7 +67933,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_br",
-      "community": 214,
+      "community": 335,
       "norm_label": "br()"
     },
     {
@@ -67963,7 +67963,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_d",
-      "community": 214,
+      "community": 1,
       "norm_label": "d_()"
     },
     {
@@ -68013,7 +68013,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_ao",
-      "community": 88,
+      "community": 392,
       "norm_label": "ao()"
     },
     {
@@ -68043,7 +68043,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_m",
-      "community": 142,
+      "community": 831,
       "norm_label": "m_()"
     },
     {
@@ -68063,7 +68063,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_ni",
-      "community": 142,
+      "community": 831,
       "norm_label": "ni()"
     },
     {
@@ -68073,7 +68073,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_jm",
-      "community": 142,
+      "community": 831,
       "norm_label": "jm()"
     },
     {
@@ -68083,7 +68083,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_ys",
-      "community": 1,
+      "community": 392,
       "norm_label": "ys()"
     },
     {
@@ -68143,7 +68143,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_sb",
-      "community": 25,
+      "community": 831,
       "norm_label": "sb()"
     },
     {
@@ -68223,7 +68223,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_q1",
-      "community": 68,
+      "community": 1,
       "norm_label": "q1()"
     },
     {
@@ -68423,7 +68423,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_vb",
-      "community": 831,
+      "community": 214,
       "norm_label": "vb()"
     },
     {
@@ -68693,7 +68693,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_fs",
-      "community": 266,
+      "community": 831,
       "norm_label": "fs()"
     },
     {
@@ -68753,7 +68753,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_xs",
-      "community": 266,
+      "community": 214,
       "norm_label": "xs()"
     },
     {
@@ -68823,7 +68823,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_a3",
-      "community": 266,
+      "community": 214,
       "norm_label": "a3()"
     },
     {
@@ -68833,7 +68833,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_se",
-      "community": 266,
+      "community": 214,
       "norm_label": "se()"
     },
     {
@@ -68843,7 +68843,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_o3",
-      "community": 266,
+      "community": 214,
       "norm_label": "o3()"
     },
     {
@@ -68883,7 +68883,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_f3",
-      "community": 831,
+      "community": 214,
       "norm_label": "f3()"
     },
     {
@@ -68903,7 +68903,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_wg",
-      "community": 68,
+      "community": 1,
       "norm_label": "wg()"
     },
     {
@@ -68913,7 +68913,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_p3",
-      "community": 68,
+      "community": 1,
       "norm_label": "p3()"
     },
     {
@@ -68953,7 +68953,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_addpattern",
-      "community": 831,
+      "community": 214,
       "norm_label": "_addpattern()"
     },
     {
@@ -68973,7 +68973,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_testone",
-      "community": 1,
+      "community": 99,
       "norm_label": "_testone()"
     },
     {
@@ -69063,7 +69063,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "obsidian_git_main_ds",
-      "community": 392,
+      "community": 831,
       "norm_label": "ds()"
     },
     {
@@ -69133,7 +69133,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "obsidian_git_main_slice",
-      "community": 6,
+      "community": 392,
       "norm_label": "slice()"
     },
     {
@@ -69193,7 +69193,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "obsidian_git_main_readuint16be",
-      "community": 1,
+      "community": 375,
       "norm_label": "readuint16be()"
     },
     {
@@ -69233,7 +69233,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "obsidian_git_main_nd",
-      "community": 392,
+      "community": 1,
       "norm_label": "nd()"
     },
     {
@@ -69333,7 +69333,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "obsidian_git_main_y3",
-      "community": 1,
+      "community": 375,
       "norm_label": "y3()"
     },
     {
@@ -69373,7 +69373,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "obsidian_git_main_frombuffer",
-      "community": 6,
+      "community": 375,
       "norm_label": "frombuffer()"
     },
     {
@@ -69753,7 +69753,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "obsidian_git_main_append",
-      "community": 392,
+      "community": 831,
       "norm_label": "append()"
     },
     {
@@ -69933,7 +69933,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "obsidian_git_main_m8",
-      "community": 392,
+      "community": 1,
       "norm_label": "m8()"
     },
     {
@@ -69943,7 +69943,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "obsidian_git_main_be",
-      "community": 392,
+      "community": 1,
       "norm_label": "be()"
     },
     {
@@ -69963,7 +69963,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "obsidian_git_main_g8",
-      "community": 6,
+      "community": 76,
       "norm_label": "g8()"
     },
     {
@@ -70143,7 +70143,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "obsidian_git_main_trim",
-      "community": 6,
+      "community": 375,
       "norm_label": "_trim()"
     },
     {
@@ -70193,7 +70193,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "obsidian_git_main_8",
-      "community": 375,
+      "community": 392,
       "norm_label": "_8()"
     },
     {
@@ -70313,7 +70313,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "obsidian_git_main_readslice",
-      "community": 6,
+      "community": 375,
       "norm_label": "readslice()"
     },
     {
@@ -70373,7 +70373,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "obsidian_git_main_wi",
-      "community": 6,
+      "community": 392,
       "norm_label": "wi()"
     },
     {
@@ -70383,7 +70383,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "obsidian_git_main_fd",
-      "community": 6,
+      "community": 392,
       "norm_label": "fd()"
     },
     {
@@ -70393,7 +70393,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "obsidian_git_main_f8",
-      "community": 1,
+      "community": 392,
       "norm_label": "f8()"
     },
     {
@@ -70403,7 +70403,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "obsidian_git_main_o8",
-      "community": 1,
+      "community": 392,
       "norm_label": "o8()"
     },
     {
@@ -70413,7 +70413,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "obsidian_git_main_justheaders",
-      "community": 6,
+      "community": 392,
       "norm_label": "justheaders()"
     },
     {
@@ -70423,7 +70423,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "obsidian_git_main_message",
-      "community": 6,
+      "community": 392,
       "norm_label": "message()"
     },
     {
@@ -70443,7 +70443,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "obsidian_git_main_headers",
-      "community": 6,
+      "community": 392,
       "norm_label": "headers()"
     },
     {
@@ -70453,7 +70453,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "obsidian_git_main_withoutsignature",
-      "community": 6,
+      "community": 392,
       "norm_label": "withoutsignature()"
     },
     {
@@ -70463,7 +70463,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "obsidian_git_main_gpgsig",
-      "community": 6,
+      "community": 392,
       "norm_label": "gpgsig()"
     },
     {
@@ -70473,7 +70473,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "obsidian_git_main_payload",
-      "community": 6,
+      "community": 392,
       "norm_label": "payload()"
     },
     {
@@ -70483,7 +70483,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "obsidian_git_main_sign",
-      "community": 6,
+      "community": 392,
       "norm_label": "sign()"
     },
     {
@@ -70493,7 +70493,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "obsidian_git_main_nv",
-      "community": 66,
+      "community": 392,
       "norm_label": "nv()"
     },
     {
@@ -70503,7 +70503,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "obsidian_git_main_frompayloadsignature",
-      "community": 6,
+      "community": 392,
       "norm_label": "frompayloadsignature()"
     },
     {
@@ -70513,7 +70513,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "obsidian_git_main_justmessage",
-      "community": 6,
+      "community": 392,
       "norm_label": "justmessage()"
     },
     {
@@ -70523,7 +70523,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "obsidian_git_main_parseheaders",
-      "community": 6,
+      "community": 392,
       "norm_label": "parseheaders()"
     },
     {
@@ -70543,7 +70543,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "obsidian_git_main_isolatesignature",
-      "community": 1,
+      "community": 392,
       "norm_label": "isolatesignature()"
     },
     {
@@ -70573,7 +70573,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "obsidian_git_main_d8",
-      "community": 266,
+      "community": 831,
       "norm_label": "d8()"
     },
     {
@@ -70603,7 +70603,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "obsidian_git_main_yv",
-      "community": 266,
+      "community": 1,
       "norm_label": "yv()"
     },
     {
@@ -71003,7 +71003,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "obsidian_git_main_ve",
-      "community": 6,
+      "community": 392,
       "norm_label": "ve()"
     },
     {
@@ -71073,7 +71073,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "obsidian_git_main_v",
-      "community": 392,
+      "community": 6,
       "norm_label": "_v()"
     },
     {
@@ -71203,7 +71203,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "obsidian_git_main_end",
-      "community": 831,
+      "community": 6,
       "norm_label": "end()"
     },
     {
@@ -71213,7 +71213,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "obsidian_git_main_destroy",
-      "community": 831,
+      "community": 6,
       "norm_label": "destroy()"
     },
     {
@@ -71383,7 +71383,7 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "obsidian_git_main_d6",
-      "community": 392,
+      "community": 214,
       "norm_label": "d6()"
     },
     {
@@ -71853,7 +71853,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "obsidian_git_main_j6",
-      "community": 214,
+      "community": 392,
       "norm_label": "j6()"
     },
     {
@@ -71873,7 +71873,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "obsidian_git_main_ja",
-      "community": 392,
+      "community": 214,
       "norm_label": "ja()"
     },
     {
@@ -71923,7 +71923,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "obsidian_git_main_n5",
-      "community": 1,
+      "community": 99,
       "norm_label": "n5()"
     },
     {
@@ -71973,7 +71973,7 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "obsidian_git_main_a5",
-      "community": 1,
+      "community": 99,
       "norm_label": "a5()"
     },
     {
@@ -71983,7 +71983,7 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "obsidian_git_main_hc",
-      "community": 1,
+      "community": 99,
       "norm_label": "hc()"
     },
     {
@@ -72123,7 +72123,7 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "obsidian_git_main_cw",
-      "community": 214,
+      "community": 1,
       "norm_label": "cw()"
     },
     {
@@ -72203,7 +72203,7 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "obsidian_git_main_xi",
-      "community": 214,
+      "community": 1,
       "norm_label": "xi()"
     },
     {
@@ -72323,7 +72323,7 @@
       "source_location": "L102",
       "_origin": "ast",
       "id": "obsidian_git_main_uw",
-      "community": 1,
+      "community": 99,
       "norm_label": "uw()"
     },
     {
@@ -72333,7 +72333,7 @@
       "source_location": "L104",
       "_origin": "ast",
       "id": "obsidian_git_main_nh",
-      "community": 214,
+      "community": 1,
       "norm_label": "nh()"
     },
     {
@@ -72343,7 +72343,7 @@
       "source_location": "L104",
       "_origin": "ast",
       "id": "obsidian_git_main_dp",
-      "community": 68,
+      "community": 1,
       "norm_label": "dp()"
     },
     {
@@ -72383,7 +72383,7 @@
       "source_location": "L104",
       "_origin": "ast",
       "id": "obsidian_git_main_np",
-      "community": 68,
+      "community": 1,
       "norm_label": "np()"
     },
     {
@@ -72393,7 +72393,7 @@
       "source_location": "L104",
       "_origin": "ast",
       "id": "obsidian_git_main_gg",
-      "community": 68,
+      "community": 1,
       "norm_label": "gg()"
     },
     {
@@ -72663,7 +72663,7 @@
       "source_location": "L131",
       "_origin": "ast",
       "id": "obsidian_git_main_join",
-      "community": 392,
+      "community": 214,
       "norm_label": "join()"
     },
     {
@@ -72723,7 +72723,7 @@
       "source_location": "L131",
       "_origin": "ast",
       "id": "obsidian_git_main_vd",
-      "community": 392,
+      "community": 214,
       "norm_label": "vd()"
     },
     {
@@ -72743,7 +72743,7 @@
       "source_location": "L131",
       "_origin": "ast",
       "id": "obsidian_git_main_dv",
-      "community": 6,
+      "community": 392,
       "norm_label": "dv()"
     },
     {
@@ -72833,7 +72833,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "obsidian_git_main_js",
-      "community": 392,
+      "community": 1,
       "norm_label": "js()"
     },
     {
@@ -72873,7 +72873,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "obsidian_git_main_xp",
-      "community": 88,
+      "community": 392,
       "norm_label": "xp()"
     },
     {
@@ -72883,7 +72883,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "obsidian_git_main_zp",
-      "community": 392,
+      "community": 1,
       "norm_label": "zp()"
     },
     {
@@ -72893,7 +72893,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "obsidian_git_main_kp",
-      "community": 392,
+      "community": 831,
       "norm_label": "kp()"
     },
     {
@@ -72903,7 +72903,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "obsidian_git_main_qp",
-      "community": 392,
+      "community": 831,
       "norm_label": "qp()"
     },
     {
@@ -72913,7 +72913,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "obsidian_git_main_zw",
-      "community": 1,
+      "community": 68,
       "norm_label": "zw()"
     },
     {
@@ -72943,7 +72943,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "obsidian_git_main_yg",
-      "community": 266,
+      "community": 392,
       "norm_label": "yg()"
     },
     {
@@ -72963,7 +72963,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "obsidian_git_main_er",
-      "community": 392,
+      "community": 66,
       "norm_label": "er()"
     },
     {
@@ -73413,7 +73413,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_getfilestatusresult",
-      "community": 392,
+      "community": 66,
       "norm_label": "getfilestatusresult()"
     },
     {
@@ -73463,7 +73463,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_zg",
-      "community": 214,
+      "community": 335,
       "norm_label": "zg()"
     },
     {
@@ -73473,7 +73473,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_xg",
-      "community": 214,
+      "community": 335,
       "norm_label": "xg()"
     },
     {
@@ -73483,7 +73483,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_qg",
-      "community": 214,
+      "community": 335,
       "norm_label": "qg()"
     },
     {
@@ -73493,7 +73493,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_jg",
-      "community": 214,
+      "community": 335,
       "norm_label": "jg()"
     },
     {
@@ -73563,7 +73563,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_vr",
-      "community": 214,
+      "community": 335,
       "norm_label": "vr()"
     },
     {
@@ -73573,7 +73573,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_fj",
-      "community": 214,
+      "community": 335,
       "norm_label": "fj()"
     },
     {
@@ -73593,7 +73593,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_yr",
-      "community": 214,
+      "community": 335,
       "norm_label": "yr()"
     },
     {
@@ -73603,7 +73603,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_mj",
-      "community": 214,
+      "community": 335,
       "norm_label": "mj()"
     },
     {
@@ -73613,7 +73613,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "obsidian_git_main_gj",
-      "community": 214,
+      "community": 335,
       "norm_label": "gj()"
     },
     {
@@ -73863,7 +73863,7 @@
       "source_location": "L152",
       "_origin": "ast",
       "id": "obsidian_git_main_src_lib_utils_index_ts",
-      "community": 1,
+      "community": 99,
       "norm_label": "\"src/lib/utils/index.ts\"()"
     },
     {
@@ -73873,7 +73873,7 @@
       "source_location": "L152",
       "_origin": "ast",
       "id": "obsidian_git_main_pj",
-      "community": 214,
+      "community": 335,
       "norm_label": "pj()"
     },
     {
@@ -73923,7 +73923,7 @@
       "source_location": "L152",
       "_origin": "ast",
       "id": "obsidian_git_main_pr",
-      "community": 1,
+      "community": 99,
       "norm_label": "pr()"
     },
     {
@@ -73943,7 +73943,7 @@
       "source_location": "L152",
       "_origin": "ast",
       "id": "obsidian_git_main_oj",
-      "community": 214,
+      "community": 335,
       "norm_label": "oj()"
     },
     {
@@ -74063,7 +74063,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_src_lib_tasks_config_ts",
-      "community": 214,
+      "community": 335,
       "norm_label": "\"src/lib/tasks/config.ts\"()"
     },
     {
@@ -74103,7 +74103,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_xj",
-      "community": 1,
+      "community": 99,
       "norm_label": "xj()"
     },
     {
@@ -74123,7 +74123,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_kj",
-      "community": 1,
+      "community": 99,
       "norm_label": "kj()"
     },
     {
@@ -74193,7 +74193,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_sr",
-      "community": 88,
+      "community": 392,
       "norm_label": "sr()"
     },
     {
@@ -74263,7 +74263,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_i0",
-      "community": 1,
+      "community": 99,
       "norm_label": "i0()"
     },
     {
@@ -74743,7 +74743,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_qr",
-      "community": 25,
+      "community": 831,
       "norm_label": "qr()"
     },
     {
@@ -74873,7 +74873,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_lw",
-      "community": 1,
+      "community": 99,
       "norm_label": "lw()"
     },
     {
@@ -75133,7 +75133,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_bw",
-      "community": 1,
+      "community": 99,
       "norm_label": "bw()"
     },
     {
@@ -75143,7 +75143,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_hw",
-      "community": 1,
+      "community": 99,
       "norm_label": "hw()"
     },
     {
@@ -75183,7 +75183,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_ww",
-      "community": 1,
+      "community": 68,
       "norm_label": "ww()"
     },
     {
@@ -75193,7 +75193,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "obsidian_git_main_yh",
-      "community": 1,
+      "community": 68,
       "norm_label": "yh()"
     },
     {
@@ -75233,7 +75233,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "obsidian_git_main_ez",
-      "community": 88,
+      "community": 25,
       "norm_label": "ez()"
     },
     {
@@ -75263,7 +75263,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "obsidian_git_main_iz",
-      "community": 392,
+      "community": 1,
       "norm_label": "iz()"
     },
     {
@@ -75273,7 +75273,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "obsidian_git_main_sz",
-      "community": 88,
+      "community": 25,
       "norm_label": "sz()"
     },
     {
@@ -75413,7 +75413,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "obsidian_git_main_vz",
-      "community": 88,
+      "community": 392,
       "norm_label": "vz()"
     },
     {
@@ -75433,7 +75433,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "obsidian_git_main_yz",
-      "community": 25,
+      "community": 392,
       "norm_label": "yz()"
     },
     {
@@ -75463,7 +75463,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "obsidian_git_main_getrelativevaultpath",
-      "community": 392,
+      "community": 66,
       "norm_label": "getrelativevaultpath()"
     },
     {
@@ -75483,7 +75483,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "obsidian_git_main_abspluginconfigpath",
-      "community": 392,
+      "community": 214,
       "norm_label": "abspluginconfigpath()"
     },
     {
@@ -75493,7 +75493,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "obsidian_git_main_relpluginconfigpath",
-      "community": 392,
+      "community": 214,
       "norm_label": "relpluginconfigpath()"
     },
     {
@@ -75573,7 +75573,7 @@
       "source_location": "L158",
       "_origin": "ast",
       "id": "obsidian_git_main_applypatch",
-      "community": 392,
+      "community": 214,
       "norm_label": "applypatch()"
     },
     {
@@ -75623,7 +75623,7 @@
       "source_location": "L159",
       "_origin": "ast",
       "id": "obsidian_git_main_rawcommand",
-      "community": 1,
+      "community": 392,
       "norm_label": "rawcommand()"
     },
     {
@@ -75673,7 +75673,7 @@
       "source_location": "L159",
       "_origin": "ast",
       "id": "obsidian_git_main_xz",
-      "community": 88,
+      "community": 25,
       "norm_label": "xz()"
     },
     {
@@ -75683,7 +75683,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_kz",
-      "community": 88,
+      "community": 25,
       "norm_label": "kz()"
     },
     {
@@ -75693,7 +75693,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_w0",
-      "community": 88,
+      "community": 25,
       "norm_label": "w0()"
     },
     {
@@ -75713,7 +75713,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_rf",
-      "community": 88,
+      "community": 25,
       "norm_label": "rf()"
     },
     {
@@ -75803,7 +75803,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_uf",
-      "community": 831,
+      "community": 392,
       "norm_label": "uf()"
     },
     {
@@ -75813,7 +75813,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_ff",
-      "community": 392,
+      "community": 1,
       "norm_label": "ff()"
     },
     {
@@ -75823,7 +75823,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_df",
-      "community": 266,
+      "community": 831,
       "norm_label": "df()"
     },
     {
@@ -75833,7 +75833,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_hf",
-      "community": 88,
+      "community": 392,
       "norm_label": "hf()"
     },
     {
@@ -75863,7 +75863,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_vf",
-      "community": 266,
+      "community": 1,
       "norm_label": "vf()"
     },
     {
@@ -75873,7 +75873,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_pz",
-      "community": 266,
+      "community": 1,
       "norm_label": "pz()"
     },
     {
@@ -75883,7 +75883,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_x0",
-      "community": 392,
+      "community": 1,
       "norm_label": "x0()"
     },
     {
@@ -75903,7 +75903,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_rz",
-      "community": 266,
+      "community": 1,
       "norm_label": "rz()"
     },
     {
@@ -75953,7 +75953,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_bf",
-      "community": 392,
+      "community": 1,
       "norm_label": "bf()"
     },
     {
@@ -75963,7 +75963,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_todom",
-      "community": 392,
+      "community": 1,
       "norm_label": "todom()"
     },
     {
@@ -75973,7 +75973,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_computedom",
-      "community": 392,
+      "community": 1,
       "norm_label": "computedom()"
     },
     {
@@ -75993,7 +75993,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_rendernonzerocommit",
-      "community": 392,
+      "community": 1,
       "norm_label": "rendernonzerocommit()"
     },
     {
@@ -76003,7 +76003,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_renderhash",
-      "community": 392,
+      "community": 1,
       "norm_label": "renderhash()"
     },
     {
@@ -76013,7 +76013,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_renderauthorname",
-      "community": 392,
+      "community": 1,
       "norm_label": "renderauthorname()"
     },
     {
@@ -76023,7 +76023,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_renderauthoringdate",
-      "community": 392,
+      "community": 1,
       "norm_label": "renderauthoringdate()"
     },
     {
@@ -76033,7 +76033,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "obsidian_git_main_adapttextforfakecommit",
-      "community": 392,
+      "community": 831,
       "norm_label": "adapttextforfakecommit()"
     },
     {
@@ -76393,7 +76393,7 @@
       "source_location": "L219",
       "_origin": "ast",
       "id": "obsidian_git_main_createhunk",
-      "community": 831,
+      "community": 1,
       "norm_label": "createhunk()"
     },
     {
@@ -76403,7 +76403,7 @@
       "source_location": "L219",
       "_origin": "ast",
       "id": "obsidian_git_main_createpartialhunk",
-      "community": 831,
+      "community": 1,
       "norm_label": "createpartialhunk()"
     },
     {
@@ -76423,7 +76423,7 @@
       "source_location": "L219",
       "_origin": "ast",
       "id": "obsidian_git_main_parsediffline",
-      "community": 831,
+      "community": 1,
       "norm_label": "parsediffline()"
     },
     {
@@ -76453,7 +76453,7 @@
       "source_location": "L219",
       "_origin": "ast",
       "id": "obsidian_git_main_createpatch",
-      "community": 392,
+      "community": 214,
       "norm_label": "createpatch()"
     },
     {
@@ -76473,7 +76473,7 @@
       "source_location": "L219",
       "_origin": "ast",
       "id": "obsidian_git_main_findhunk",
-      "community": 266,
+      "community": 214,
       "norm_label": "findhunk()"
     },
     {
@@ -76483,7 +76483,7 @@
       "source_location": "L219",
       "_origin": "ast",
       "id": "obsidian_git_main_findnearesthunk",
-      "community": 392,
+      "community": 214,
       "norm_label": "findnearesthunk()"
     },
     {
@@ -76593,7 +76593,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_io",
-      "community": 88,
+      "community": 392,
       "norm_label": "io()"
     },
     {
@@ -76603,7 +76603,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_hy",
-      "community": 88,
+      "community": 392,
       "norm_label": "hy()"
     },
     {
@@ -76613,7 +76613,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_py",
-      "community": 88,
+      "community": 392,
       "norm_label": "py()"
     },
     {
@@ -76623,7 +76623,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_ly",
-      "community": 88,
+      "community": 392,
       "norm_label": "ly()"
     },
     {
@@ -76633,7 +76633,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_so",
-      "community": 88,
+      "community": 392,
       "norm_label": "so()"
     },
     {
@@ -76643,7 +76643,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_oo",
-      "community": 831,
+      "community": 392,
       "norm_label": "oo()"
     },
     {
@@ -76653,7 +76653,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_lo",
-      "community": 831,
+      "community": 392,
       "norm_label": "lo()"
     },
     {
@@ -76663,7 +76663,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_co",
-      "community": 831,
+      "community": 392,
       "norm_label": "co()"
     },
     {
@@ -76673,7 +76673,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_gf",
-      "community": 831,
+      "community": 392,
       "norm_label": "gf()"
     },
     {
@@ -76683,7 +76683,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_jf",
-      "community": 831,
+      "community": 76,
       "norm_label": "jf()"
     },
     {
@@ -76693,7 +76693,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_qf",
-      "community": 25,
+      "community": 392,
       "norm_label": "qf()"
     },
     {
@@ -76893,7 +76893,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_iv",
-      "community": 831,
+      "community": 76,
       "norm_label": "iv()"
     },
     {
@@ -76943,7 +76943,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_measure",
-      "community": 831,
+      "community": 76,
       "norm_label": "measure()"
     },
     {
@@ -76953,7 +76953,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_updaterevertbuttons",
-      "community": 831,
+      "community": 76,
       "norm_label": "updaterevertbuttons()"
     },
     {
@@ -76963,7 +76963,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_renderrevertbutton",
-      "community": 831,
+      "community": 76,
       "norm_label": "renderrevertbutton()"
     },
     {
@@ -76983,7 +76983,7 @@
       "source_location": "L221",
       "_origin": "ast",
       "id": "obsidian_git_main_ro",
-      "community": 831,
+      "community": 76,
       "norm_label": "ro()"
     },
     {
@@ -77033,7 +77033,7 @@
       "source_location": "L225",
       "_origin": "ast",
       "id": "obsidian_git_main_gethunks",
-      "community": 392,
+      "community": 214,
       "norm_label": "gethunks()"
     },
     {
@@ -77043,7 +77043,7 @@
       "source_location": "L225",
       "_origin": "ast",
       "id": "obsidian_git_main_gethunkatpos",
-      "community": 392,
+      "community": 214,
       "norm_label": "gethunkatpos()"
     },
     {
@@ -77053,7 +77053,7 @@
       "source_location": "L225",
       "_origin": "ast",
       "id": "obsidian_git_main_getcursorhunk",
-      "community": 392,
+      "community": 214,
       "norm_label": "getcursorhunk()"
     },
     {
@@ -77063,7 +77063,7 @@
       "source_location": "L225",
       "_origin": "ast",
       "id": "obsidian_git_main_gethunk",
-      "community": 392,
+      "community": 214,
       "norm_label": "gethunk()"
     },
     {
@@ -77103,7 +77103,7 @@
       "source_location": "L232",
       "_origin": "ast",
       "id": "obsidian_git_main_by",
-      "community": 392,
+      "community": 214,
       "norm_label": "by()"
     },
     {
@@ -77153,7 +77153,7 @@
       "source_location": "L234",
       "_origin": "ast",
       "id": "obsidian_git_main_xy",
-      "community": 392,
+      "community": 214,
       "norm_label": "xy()"
     },
     {
@@ -77223,7 +77223,7 @@
       "source_location": "L236",
       "_origin": "ast",
       "id": "obsidian_git_main_generatefilehtml",
-      "community": 392,
+      "community": 214,
       "norm_label": "generatefilehtml()"
     },
     {
@@ -77333,7 +77333,7 @@
       "source_location": "L338",
       "_origin": "ast",
       "id": "obsidian_git_main_ap",
-      "community": 392,
+      "community": 66,
       "norm_label": "ap()"
     },
     {
@@ -77533,7 +77533,7 @@
       "source_location": "L340",
       "_origin": "ast",
       "id": "obsidian_git_main_setpathpaths",
-      "community": 392,
+      "community": 214,
       "norm_label": "setpathpaths()"
     },
     {
@@ -77653,7 +77653,7 @@
       "source_location": "L343",
       "_origin": "ast",
       "id": "obsidian_git_main_getdisplaytext",
-      "community": 392,
+      "community": 66,
       "norm_label": "getdisplaytext()"
     },
     {
@@ -77673,7 +77673,7 @@
       "source_location": "L343",
       "_origin": "ast",
       "id": "obsidian_git_main_setstate",
-      "community": 392,
+      "community": 66,
       "norm_label": "setstate()"
     },
     {
@@ -77703,7 +77703,7 @@
       "source_location": "L343",
       "_origin": "ast",
       "id": "obsidian_git_main_onopen",
-      "community": 392,
+      "community": 66,
       "norm_label": "onopen()"
     },
     {
@@ -77713,7 +77713,7 @@
       "source_location": "L343",
       "_origin": "ast",
       "id": "obsidian_git_main_refresh",
-      "community": 392,
+      "community": 66,
       "norm_label": "refresh()"
     },
     {
@@ -77733,7 +77733,7 @@
       "source_location": "L350",
       "_origin": "ast",
       "id": "obsidian_git_main_bshouldbeeditable",
-      "community": 392,
+      "community": 66,
       "norm_label": "bshouldbeeditable()"
     },
     {
@@ -77773,7 +77773,7 @@
       "source_location": "L352",
       "_origin": "ast",
       "id": "obsidian_git_main_createmergeview",
-      "community": 392,
+      "community": 66,
       "norm_label": "createmergeview()"
     },
     {
@@ -77833,7 +77833,7 @@
       "source_location": "L360",
       "_origin": "ast",
       "id": "obsidian_git_main_im",
-      "community": 142,
+      "community": 831,
       "norm_label": "im()"
     },
     {
@@ -77883,7 +77883,7 @@
       "source_location": "L370",
       "_origin": "ast",
       "id": "obsidian_git_main_fm",
-      "community": 266,
+      "community": 831,
       "norm_label": "fm()"
     },
     {
@@ -78023,7 +78023,7 @@
       "source_location": "L387",
       "_origin": "ast",
       "id": "obsidian_git_main_vt",
-      "community": 831,
+      "community": 214,
       "norm_label": "vt()"
     },
     {
@@ -78103,7 +78103,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_activate",
-      "community": 266,
+      "community": 831,
       "norm_label": "activate()"
     },
     {
@@ -78113,7 +78113,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_deactivate",
-      "community": 831,
+      "community": 214,
       "norm_label": "deactivate()"
     },
     {
@@ -78133,7 +78133,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_decrement",
-      "community": 831,
+      "community": 214,
       "norm_label": "decrement()"
     },
     {
@@ -78193,7 +78193,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_apply",
-      "community": 266,
+      "community": 831,
       "norm_label": "apply()"
     },
     {
@@ -78243,7 +78243,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_update_pending_count",
-      "community": 831,
+      "community": 214,
       "norm_label": "update_pending_count()"
     },
     {
@@ -78273,7 +78273,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_qy",
-      "community": 266,
+      "community": 831,
       "norm_label": "qy()"
     },
     {
@@ -78283,7 +78283,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_jy",
-      "community": 25,
+      "community": 831,
       "norm_label": "jy()"
     },
     {
@@ -78353,7 +78353,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_zt",
-      "community": 25,
+      "community": 831,
       "norm_label": "zt()"
     },
     {
@@ -78363,7 +78363,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_yt",
-      "community": 25,
+      "community": 831,
       "norm_label": "yt()"
     },
     {
@@ -78403,7 +78403,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_ir",
-      "community": 25,
+      "community": 831,
       "norm_label": "ir()"
     },
     {
@@ -78493,7 +78493,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_zm",
-      "community": 25,
+      "community": 831,
       "norm_label": "zm()"
     },
     {
@@ -78503,7 +78503,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_ym",
-      "community": 831,
+      "community": 392,
       "norm_label": "ym()"
     },
     {
@@ -78553,7 +78553,7 @@
       "source_location": "L393",
       "_origin": "ast",
       "id": "obsidian_git_main_mi",
-      "community": 392,
+      "community": 831,
       "norm_label": "mi()"
     },
     {
@@ -78653,7 +78653,7 @@
       "source_location": "L394",
       "_origin": "ast",
       "id": "obsidian_git_main_d9",
-      "community": 831,
+      "community": 6,
       "norm_label": "d9()"
     },
     {
@@ -78673,7 +78673,7 @@
       "source_location": "L394",
       "_origin": "ast",
       "id": "obsidian_git_main_p9",
-      "community": 88,
+      "community": 392,
       "norm_label": "p9()"
     },
     {
@@ -78693,7 +78693,7 @@
       "source_location": "L394",
       "_origin": "ast",
       "id": "obsidian_git_main_y9",
-      "community": 392,
+      "community": 214,
       "norm_label": "y9()"
     },
     {
@@ -78703,7 +78703,7 @@
       "source_location": "L394",
       "_origin": "ast",
       "id": "obsidian_git_main_dd",
-      "community": 392,
+      "community": 214,
       "norm_label": "dd()"
     },
     {
@@ -78873,7 +78873,7 @@
       "source_location": "L398",
       "_origin": "ast",
       "id": "obsidian_git_main_reload",
-      "community": 392,
+      "community": 66,
       "norm_label": "reload()"
     },
     {
@@ -78923,7 +78923,7 @@
       "source_location": "L398",
       "_origin": "ast",
       "id": "obsidian_git_main_resethunk",
-      "community": 392,
+      "community": 214,
       "norm_label": "resethunk()"
     },
     {
@@ -78933,7 +78933,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "obsidian_git_main_stagehunk",
-      "community": 392,
+      "community": 214,
       "norm_label": "stagehunk()"
     },
     {
@@ -78943,7 +78943,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "obsidian_git_main_gotohunk",
-      "community": 392,
+      "community": 214,
       "norm_label": "gotohunk()"
     },
     {
@@ -78953,7 +78953,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "obsidian_git_main_onloadplugin",
-      "community": 1,
+      "community": 25,
       "norm_label": "onloadplugin()"
     },
     {
@@ -79373,7 +79373,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "obsidian_git_main_registerstuff",
-      "community": 1,
+      "community": 25,
       "norm_label": "registerstuff()"
     },
     {
@@ -79383,7 +79383,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "obsidian_git_main_setrefreshdebouncer",
-      "community": 1,
+      "community": 25,
       "norm_label": "setrefreshdebouncer()"
     },
     {
@@ -79393,7 +79393,7 @@
       "source_location": "L402",
       "_origin": "ast",
       "id": "obsidian_git_main_addfiletogitignore",
-      "community": 392,
+      "community": 66,
       "norm_label": "addfiletogitignore()"
     },
     {
@@ -80383,7 +80383,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "obsidian42_brat_main_nt",
-      "community": 185,
+      "community": 317,
       "norm_label": "nt()"
     },
     {
@@ -83373,7 +83373,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_wf",
-      "community": 2,
+      "community": 182,
       "norm_label": "wf()"
     },
     {
@@ -83383,7 +83383,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_cv",
-      "community": 2,
+      "community": 182,
       "norm_label": "cv()"
     },
     {
@@ -83393,7 +83393,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_lv",
-      "community": 2,
+      "community": 182,
       "norm_label": "lv()"
     },
     {
@@ -83403,7 +83403,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_fv",
-      "community": 2,
+      "community": 182,
       "norm_label": "fv()"
     },
     {
@@ -83433,7 +83433,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_mn",
-      "community": 2,
+      "community": 182,
       "norm_label": "mn()"
     },
     {
@@ -83443,7 +83443,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_dv",
-      "community": 2,
+      "community": 182,
       "norm_label": "dv()"
     },
     {
@@ -83453,7 +83453,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_wi",
-      "community": 2,
+      "community": 182,
       "norm_label": "wi()"
     },
     {
@@ -83463,7 +83463,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_cs",
-      "community": 2,
+      "community": 182,
       "norm_label": "cs()"
     },
     {
@@ -83473,7 +83473,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_dc",
-      "community": 2,
+      "community": 182,
       "norm_label": "dc()"
     },
     {
@@ -83483,7 +83483,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_hc",
-      "community": 2,
+      "community": 182,
       "norm_label": "hc()"
     },
     {
@@ -83593,7 +83593,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "omnisearch_main_bv",
-      "community": 2,
+      "community": 182,
       "norm_label": "bv()"
     },
     {
@@ -83653,7 +83653,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "omnisearch_main_k3",
-      "community": 66,
+      "community": 392,
       "norm_label": "k3()"
     },
     {
@@ -83713,7 +83713,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "omnisearch_main_cn",
-      "community": 266,
+      "community": 831,
       "norm_label": "cn()"
     },
     {
@@ -83783,7 +83783,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "omnisearch_main_wn",
-      "community": 266,
+      "community": 831,
       "norm_label": "wn()"
     },
     {
@@ -84053,7 +84053,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "omnisearch_main_nt",
-      "community": 831,
+      "community": 76,
       "norm_label": "nt()"
     },
     {
@@ -84383,7 +84383,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "omnisearch_main_sy",
-      "community": 2,
+      "community": 182,
       "norm_label": "sy()"
     },
     {
@@ -84563,7 +84563,7 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "omnisearch_main_l0",
-      "community": 2,
+      "community": 182,
       "norm_label": "l0()"
     },
     {
@@ -92123,7 +92123,7 @@
       "source_location": "L133",
       "_origin": "ast",
       "id": "omnisearch_main_getandmapindexeddocument",
-      "community": 2,
+      "community": 182,
       "norm_label": "getandmapindexeddocument()"
     },
     {
@@ -92153,7 +92153,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "omnisearch_main_isfileindexable",
-      "community": 2,
+      "community": 182,
       "norm_label": "isfileindexable()"
     },
     {
@@ -92163,7 +92163,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "omnisearch_main_iscontentindexable",
-      "community": 2,
+      "community": 182,
       "norm_label": "iscontentindexable()"
     },
     {
@@ -92173,7 +92173,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "omnisearch_main_isfilenameindexable",
-      "community": 2,
+      "community": 182,
       "norm_label": "isfilenameindexable()"
     },
     {
@@ -92183,7 +92183,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "omnisearch_main_canindexunsupportedfiles",
-      "community": 2,
+      "community": 182,
       "norm_label": "canindexunsupportedfiles()"
     },
     {
@@ -92193,7 +92193,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "omnisearch_main_generateindexablenonexistingdocument",
-      "community": 2,
+      "community": 182,
       "norm_label": "generateindexablenonexistingdocument()"
     },
     {
@@ -92203,7 +92203,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "omnisearch_main_isfileplaintext",
-      "community": 2,
+      "community": 182,
       "norm_label": "isfileplaintext()"
     },
     {
@@ -92373,7 +92373,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "omnisearch_main_gettextextractor",
-      "community": 2,
+      "community": 182,
       "norm_label": "gettextextractor()"
     },
     {
@@ -92383,7 +92383,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "omnisearch_main_getaiimageanalyzer",
-      "community": 2,
+      "community": 182,
       "norm_label": "getaiimageanalyzer()"
     },
     {
@@ -97713,7 +97713,7 @@
       "source_location": "L580",
       "_origin": "ast",
       "id": "oxygen_settings_main_deletepreset",
-      "community": 186,
+      "community": 829,
       "norm_label": "deletepreset()"
     },
     {
@@ -97753,7 +97753,7 @@
       "source_location": "L681",
       "_origin": "ast",
       "id": "oxygen_settings_main_ispresetactive",
-      "community": 186,
+      "community": 829,
       "norm_label": "ispresetactive()"
     },
     {
@@ -97833,7 +97833,7 @@
       "source_location": "L923",
       "_origin": "ast",
       "id": "oxygen_settings_main_onvaultconfigchanged",
-      "community": 701,
+      "community": 84,
       "norm_label": "onvaultconfigchanged()"
     },
     {
@@ -97973,7 +97973,7 @@
       "source_location": "L1606",
       "_origin": "ast",
       "id": "oxygen_settings_main_show",
-      "community": 186,
+      "community": 829,
       "norm_label": "show()"
     },
     {
@@ -98133,7 +98133,7 @@
       "source_location": "L2739",
       "_origin": "ast",
       "id": "oxygen_settings_main_initialize",
-      "community": 701,
+      "community": 205,
       "norm_label": "initialize()"
     },
     {
@@ -98223,7 +98223,7 @@
       "source_location": "L3012",
       "_origin": "ast",
       "id": "oxygen_settings_main_initializecustompresets",
-      "community": 701,
+      "community": 205,
       "norm_label": "initializecustompresets()"
     },
     {
@@ -98243,7 +98243,7 @@
       "source_location": "L3042",
       "_origin": "ast",
       "id": "oxygen_settings_main_updatecustompresetcss",
-      "community": 186,
+      "community": 829,
       "norm_label": "updatecustompresetcss()"
     },
     {
@@ -98343,7 +98343,7 @@
       "source_location": "L3298",
       "_origin": "ast",
       "id": "oxygen_settings_main_loadrules",
-      "community": 701,
+      "community": 205,
       "norm_label": "loadrules()"
     },
     {
@@ -98433,7 +98433,7 @@
       "source_location": "L3446",
       "_origin": "ast",
       "id": "oxygen_settings_main_setupwatchers",
-      "community": 701,
+      "community": 84,
       "norm_label": "setupwatchers()"
     },
     {
@@ -98443,7 +98443,7 @@
       "source_location": "L3462",
       "_origin": "ast",
       "id": "oxygen_settings_main_syncfromvault",
-      "community": 701,
+      "community": 205,
       "norm_label": "syncfromvault()"
     },
     {
@@ -98583,7 +98583,7 @@
       "source_location": "L4005",
       "_origin": "ast",
       "id": "oxygen_settings_main_run",
-      "community": 701,
+      "community": 84,
       "norm_label": "run()"
     },
     {
@@ -98593,7 +98593,7 @@
       "source_location": "L4052",
       "_origin": "ast",
       "id": "oxygen_settings_main_migrateworkspaceborders",
-      "community": 701,
+      "community": 84,
       "norm_label": "migrateworkspaceborders()"
     },
     {
@@ -98603,7 +98603,7 @@
       "source_location": "L4080",
       "_origin": "ast",
       "id": "oxygen_settings_main_onload",
-      "community": 701,
+      "community": 205,
       "norm_label": "onload()"
     },
     {
@@ -98623,7 +98623,7 @@
       "source_location": "L4134",
       "_origin": "ast",
       "id": "oxygen_settings_main_loadsettings",
-      "community": 701,
+      "community": 84,
       "norm_label": "loadsettings()"
     },
     {
@@ -98633,7 +98633,7 @@
       "source_location": "L4155",
       "_origin": "ast",
       "id": "oxygen_settings_main_savesettings",
-      "community": 701,
+      "community": 84,
       "norm_label": "savesettings()"
     },
     {
@@ -102193,7 +102193,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_fe",
-      "community": 301,
+      "community": 52,
       "norm_label": "fe()"
     },
     {
@@ -102203,7 +102203,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_constructor",
-      "community": 182,
+      "community": 94,
       "norm_label": "constructor()"
     },
     {
@@ -102273,7 +102273,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_tt",
-      "community": 301,
+      "community": 52,
       "norm_label": "tt()"
     },
     {
@@ -102433,7 +102433,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_fn",
-      "community": 65,
+      "community": 301,
       "norm_label": "fn()"
     },
     {
@@ -102453,7 +102453,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_he",
-      "community": 301,
+      "community": 52,
       "norm_label": "he()"
     },
     {
@@ -102523,7 +102523,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_gr",
-      "community": 335,
+      "community": 15,
       "norm_label": "gr()"
     },
     {
@@ -102583,7 +102583,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_me",
-      "community": 301,
+      "community": 52,
       "norm_label": "me()"
     },
     {
@@ -102633,7 +102633,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_onerror",
-      "community": 121,
+      "community": 115,
       "norm_label": "onerror()"
     },
     {
@@ -102693,7 +102693,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_end",
-      "community": 121,
+      "community": 115,
       "norm_label": "_end()"
     },
     {
@@ -102863,7 +102863,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_n",
-      "community": 301,
+      "community": 52,
       "norm_label": "$n()"
     },
     {
@@ -102873,7 +102873,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_ws",
-      "community": 301,
+      "community": 52,
       "norm_label": "ws()"
     },
     {
@@ -102893,7 +102893,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_isopen",
-      "community": 829,
+      "community": 301,
       "norm_label": "isopen()"
     },
     {
@@ -102903,7 +102903,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_isready",
-      "community": 829,
+      "community": 301,
       "norm_label": "isready()"
     },
     {
@@ -102913,7 +102913,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_onready",
-      "community": 829,
+      "community": 301,
       "norm_label": "onready()"
     },
     {
@@ -102933,7 +102933,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_dopull",
-      "community": 829,
+      "community": 301,
       "norm_label": "dopull()"
     },
     {
@@ -102943,7 +102943,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_resume",
-      "community": 829,
+      "community": 301,
       "norm_label": "resume()"
     },
     {
@@ -102953,7 +102953,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_gt",
-      "community": 301,
+      "community": 52,
       "norm_label": "gt()"
     },
     {
@@ -102973,7 +102973,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_ar",
-      "community": 15,
+      "community": 52,
       "norm_label": "ar()"
     },
     {
@@ -102983,7 +102983,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_zn",
-      "community": 15,
+      "community": 52,
       "norm_label": "zn()"
     },
     {
@@ -103013,7 +103013,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_xn",
-      "community": 52,
+      "community": 15,
       "norm_label": "xn()"
     },
     {
@@ -103023,7 +103023,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_si",
-      "community": 52,
+      "community": 15,
       "norm_label": "si()"
     },
     {
@@ -103043,7 +103043,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_ni",
-      "community": 15,
+      "community": 52,
       "norm_label": "ni()"
     },
     {
@@ -103063,7 +103063,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_stream",
-      "community": 301,
+      "community": 52,
       "norm_label": "stream()"
     },
     {
@@ -103083,7 +103083,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_shouldwrite",
-      "community": 15,
+      "community": 52,
       "norm_label": "shouldwrite()"
     },
     {
@@ -103093,7 +103093,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_setvalue",
-      "community": 182,
+      "community": 94,
       "norm_label": "setvalue()"
     },
     {
@@ -103103,7 +103103,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_setcalc",
-      "community": 15,
+      "community": 52,
       "norm_label": "setcalc()"
     },
     {
@@ -103133,7 +103133,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_dorecalc",
-      "community": 52,
+      "community": 15,
       "norm_label": "dorecalc()"
     },
     {
@@ -103143,7 +103143,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_becomeconstant",
-      "community": 52,
+      "community": 15,
       "norm_label": "becomeconstant()"
     },
     {
@@ -103183,7 +103183,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_unsubscribe",
-      "community": 52,
+      "community": 15,
       "norm_label": "unsubscribe()"
     },
     {
@@ -103213,7 +103213,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_getjob",
-      "community": 301,
+      "community": 52,
       "norm_label": "getjob()"
     },
     {
@@ -103253,7 +103253,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_mkcached",
-      "community": 301,
+      "community": 52,
       "norm_label": "mkcached()"
     },
     {
@@ -103263,7 +103263,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_mkrule",
-      "community": 301,
+      "community": 52,
       "norm_label": "mkrule()"
     },
     {
@@ -103273,7 +103273,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_if",
-      "community": 301,
+      "community": 52,
       "norm_label": "if()"
     },
     {
@@ -103293,7 +103293,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_factory",
-      "community": 301,
+      "community": 52,
       "norm_label": "factory()"
     },
     {
@@ -103383,7 +103383,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_ci",
-      "community": 182,
+      "community": 94,
       "norm_label": "ci()"
     },
     {
@@ -103393,7 +103393,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_onload",
-      "community": 335,
+      "community": 15,
       "norm_label": "onload()"
     },
     {
@@ -103413,7 +103413,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tag_wrangler_main_addchild",
-      "community": 335,
+      "community": 15,
       "norm_label": "addchild()"
     },
     {
@@ -103463,7 +103463,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_addbutton",
-      "community": 182,
+      "community": 94,
       "norm_label": "addbutton()"
     },
     {
@@ -103473,7 +103473,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_addcancelbutton",
-      "community": 182,
+      "community": 94,
       "norm_label": "addcancelbutton()"
     },
     {
@@ -103483,7 +103483,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_setcontent",
-      "community": 182,
+      "community": 94,
       "norm_label": "setcontent()"
     },
     {
@@ -103493,7 +103493,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_settitle",
-      "community": 182,
+      "community": 94,
       "norm_label": "settitle()"
     },
     {
@@ -103503,7 +103503,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_setup",
-      "community": 182,
+      "community": 94,
       "norm_label": "setup()"
     },
     {
@@ -103513,7 +103513,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_confirm",
-      "community": 182,
+      "community": 94,
       "norm_label": "confirm()"
     },
     {
@@ -103553,7 +103553,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_setpattern",
-      "community": 182,
+      "community": 15,
       "norm_label": "setpattern()"
     },
     {
@@ -103563,7 +103563,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_setvalidator",
-      "community": 182,
+      "community": 15,
       "norm_label": "setvalidator()"
     },
     {
@@ -103573,7 +103573,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_oninvalidentry",
-      "community": 182,
+      "community": 94,
       "norm_label": "oninvalidentry()"
     },
     {
@@ -103583,7 +103583,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_prompt",
-      "community": 182,
+      "community": 94,
       "norm_label": "prompt()"
     },
     {
@@ -103613,7 +103613,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_title",
-      "community": 182,
+      "community": 94,
       "norm_label": "title()"
     },
     {
@@ -103623,7 +103623,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_message",
-      "community": 182,
+      "community": 94,
       "norm_label": "message()"
     },
     {
@@ -103653,7 +103653,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_totag",
-      "community": 52,
+      "community": 701,
       "norm_label": "totag()"
     },
     {
@@ -103663,7 +103663,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_toname",
-      "community": 52,
+      "community": 701,
       "norm_label": "toname()"
     },
     {
@@ -103673,7 +103673,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_canonical",
-      "community": 52,
+      "community": 701,
       "norm_label": "canonical()"
     },
     {
@@ -103703,7 +103703,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_x",
-      "community": 94,
+      "community": 65,
       "norm_label": "x()"
     },
     {
@@ -103713,7 +103713,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_we",
-      "community": 94,
+      "community": 65,
       "norm_label": "we()"
     },
     {
@@ -103723,7 +103723,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "tag_wrangler_main_atdocument",
-      "community": 182,
+      "community": 94,
       "norm_label": "atdocument()"
     },
     {
@@ -103763,7 +103763,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "tag_wrangler_main_sn",
-      "community": 94,
+      "community": 65,
       "norm_label": "sn()"
     },
     {
@@ -103933,7 +103933,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "tag_wrangler_main_dt",
-      "community": 335,
+      "community": 15,
       "norm_label": "dt()"
     },
     {
@@ -103953,7 +103953,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "tag_wrangler_main_pt",
-      "community": 335,
+      "community": 15,
       "norm_label": "pt()"
     },
     {
@@ -103963,7 +103963,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "tag_wrangler_main_on",
-      "community": 335,
+      "community": 15,
       "norm_label": "on()"
     },
     {
@@ -103973,7 +103973,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "tag_wrangler_main_mt",
-      "community": 335,
+      "community": 15,
       "norm_label": "mt()"
     },
     {
@@ -103983,7 +103983,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "tag_wrangler_main_os",
-      "community": 335,
+      "community": 15,
       "norm_label": "os()"
     },
     {
@@ -104073,7 +104073,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "tag_wrangler_main_ye",
-      "community": 65,
+      "community": 301,
       "norm_label": "ye()"
     },
     {
@@ -104203,7 +104203,7 @@
       "source_location": "L76",
       "_origin": "ast",
       "id": "tag_wrangler_main_setschema",
-      "community": 182,
+      "community": 94,
       "norm_label": "setschema()"
     },
     {
@@ -104343,7 +104343,7 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "tag_wrangler_main_ao",
-      "community": 182,
+      "community": 94,
       "norm_label": "ao()"
     },
     {
@@ -104353,7 +104353,7 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "tag_wrangler_main_lo",
-      "community": 182,
+      "community": 94,
       "norm_label": "lo()"
     },
     {
@@ -104363,7 +104363,7 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "tag_wrangler_main_fi",
-      "community": 182,
+      "community": 94,
       "norm_label": "fi()"
     },
     {
@@ -104483,7 +104483,7 @@
       "source_location": "L118",
       "_origin": "ast",
       "id": "tag_wrangler_main_ui",
-      "community": 15,
+      "community": 115,
       "norm_label": "ui()"
     },
     {
@@ -104493,7 +104493,7 @@
       "source_location": "L121",
       "_origin": "ast",
       "id": "tag_wrangler_main_decorate",
-      "community": 15,
+      "community": 115,
       "norm_label": "decorate()"
     },
     {
@@ -104503,7 +104503,7 @@
       "source_location": "L124",
       "_origin": "ast",
       "id": "tag_wrangler_main_streaminfo",
-      "community": 15,
+      "community": 115,
       "norm_label": "streaminfo()"
     },
     {
@@ -105113,7 +105113,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "tag_wrangler_main_ve",
-      "community": 335,
+      "community": 15,
       "norm_label": "ve()"
     },
     {
@@ -105123,7 +105123,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "tag_wrangler_main_tagpage",
-      "community": 52,
+      "community": 701,
       "norm_label": "tagpage()"
     },
     {
@@ -105133,7 +105133,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "tag_wrangler_main_opentagpage",
-      "community": 121,
+      "community": 701,
       "norm_label": "opentagpage()"
     },
     {
@@ -105143,7 +105143,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "tag_wrangler_main_createtagpage",
-      "community": 121,
+      "community": 701,
       "norm_label": "createtagpage()"
     },
     {
@@ -105153,7 +105153,7 @@
       "source_location": "L163",
       "_origin": "ast",
       "id": "tag_wrangler_main_updatepage",
-      "community": 52,
+      "community": 701,
       "norm_label": "updatepage()"
     },
     {
@@ -105163,7 +105163,7 @@
       "source_location": "L163",
       "_origin": "ast",
       "id": "tag_wrangler_main_onmenu",
-      "community": 52,
+      "community": 701,
       "norm_label": "onmenu()"
     },
     {
@@ -105173,7 +105173,7 @@
       "source_location": "L163",
       "_origin": "ast",
       "id": "tag_wrangler_main_setupmenu",
-      "community": 52,
+      "community": 701,
       "norm_label": "setupmenu()"
     },
     {
@@ -105183,7 +105183,7 @@
       "source_location": "L163",
       "_origin": "ast",
       "id": "tag_wrangler_main_leafview",
-      "community": 52,
+      "community": 701,
       "norm_label": "leafview()"
     },
     {
@@ -105203,7 +105203,7 @@
       "source_location": "L163",
       "_origin": "ast",
       "id": "tag_wrangler_main_be",
-      "community": 52,
+      "community": 701,
       "norm_label": "be()"
     },
     {
@@ -114659,7 +114659,7 @@
       "label": "onRequest",
       "file_type": "code",
       "source_file": "src/middleware.ts",
-      "source_location": "L4",
+      "source_location": "L3",
       "_origin": "ast",
       "id": "src_middleware_onrequest",
       "community": 1024,
@@ -119369,7 +119369,7 @@
       "label": "fetch()",
       "file_type": "code",
       "source_file": "worker.js",
-      "source_location": "L6",
+      "source_location": "L8",
       "_origin": "ast",
       "id": "worker_fetch",
       "community": 1024,
@@ -122582,7 +122582,7 @@
       "source_location": "L337",
       "_origin": "ast",
       "id": "references_obsidian_file_formats_tables",
-      "community": 1006,
+      "community": 968,
       "norm_label": "tables"
     },
     {
@@ -122592,7 +122592,7 @@
       "source_location": "L346",
       "_origin": "ast",
       "id": "references_obsidian_file_formats_alignment",
-      "community": 1006,
+      "community": 968,
       "norm_label": "alignment"
     },
     {
@@ -122602,7 +122602,7 @@
       "source_location": "L354",
       "_origin": "ast",
       "id": "references_obsidian_file_formats_using_pipes_in_tables",
-      "community": 1006,
+      "community": 968,
       "norm_label": "using pipes in tables"
     },
     {
@@ -122702,7 +122702,7 @@
       "source_location": "L452",
       "_origin": "ast",
       "id": "references_obsidian_file_formats_properties_yaml_metadata",
-      "community": 968,
+      "community": 1006,
       "norm_label": "properties (yaml metadata)"
     },
     {
@@ -122712,7 +122712,7 @@
       "source_location": "L477",
       "_origin": "ast",
       "id": "references_obsidian_file_formats_property_types",
-      "community": 968,
+      "community": 1006,
       "norm_label": "property types"
     },
     {
@@ -122722,7 +122722,7 @@
       "source_location": "L489",
       "_origin": "ast",
       "id": "references_obsidian_file_formats_default_properties",
-      "community": 968,
+      "community": 1006,
       "norm_label": "default properties"
     },
     {
@@ -124649,7 +124649,7 @@
       "label": "H1 titles",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L610",
+      "source_location": "L611",
       "_origin": "ast",
       "id": "agents_h1_titles",
       "community": 156,
@@ -124659,7 +124659,7 @@
       "label": "Table of contents",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L618",
+      "source_location": "L619",
       "_origin": "ast",
       "id": "agents_table_of_contents",
       "community": 156,
@@ -124669,7 +124669,7 @@
       "label": "Common scripts",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L628",
+      "source_location": "L629",
       "_origin": "ast",
       "id": "agents_common_scripts",
       "community": 156,
@@ -124679,7 +124679,7 @@
       "label": "Bundled Obsidian plugins",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L642",
+      "source_location": "L643",
       "_origin": "ast",
       "id": "agents_bundled_obsidian_plugins",
       "community": 156,
@@ -124689,7 +124689,7 @@
       "label": "Frontmatter reference",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L666",
+      "source_location": "L667",
       "_origin": "ast",
       "id": "agents_frontmatter_reference",
       "community": 324,
@@ -124699,7 +124699,7 @@
       "label": "Posts",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L668",
+      "source_location": "L669",
       "_origin": "ast",
       "id": "agents_posts",
       "community": 324,
@@ -124709,7 +124709,7 @@
       "label": "Pages",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L688",
+      "source_location": "L689",
       "_origin": "ast",
       "id": "agents_pages",
       "community": 324,
@@ -124719,7 +124719,7 @@
       "label": "Projects",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L701",
+      "source_location": "L702",
       "_origin": "ast",
       "id": "agents_projects",
       "community": 324,
@@ -124729,7 +124729,7 @@
       "label": "Docs",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L721",
+      "source_location": "L722",
       "_origin": "ast",
       "id": "agents_docs",
       "community": 324,
@@ -124739,7 +124739,7 @@
       "label": "When in doubt",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L741",
+      "source_location": "L742",
       "_origin": "ast",
       "id": "agents_when_in_doubt",
       "community": 156,
@@ -124749,7 +124749,7 @@
       "label": "graphify",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L755",
+      "source_location": "L756",
       "_origin": "ast",
       "id": "agents_graphify",
       "community": 156,
@@ -124759,7 +124759,7 @@
       "label": "Available Skills",
       "file_type": "document",
       "source_file": "AGENTS.md",
-      "source_location": "L770",
+      "source_location": "L771",
       "_origin": "ast",
       "id": "agents_available_skills",
       "community": 156,
@@ -178442,6 +178442,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "consistent_attachments_and_links_main_id",
+      "target": "consistent_attachments_and_links_main_handle"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "worker.js",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "worker_fetch",
       "target": "consistent_attachments_and_links_main_handle"
     },
     {
@@ -425896,9 +425907,9 @@
       "source_file": "src/content/posts/punta-de-la-cochata-1-911m.md",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "posts_punta_de_la_cochata_1_911m",
-      "target": "posts_punta_de_la_cochata_1_911m_amanecer_desde_la_punta_de_la_cochata",
-      "confidence_score": 1.0
+      "target": "posts_punta_de_la_cochata_1_911m_amanecer_desde_la_punta_de_la_cochata"
     },
     {
       "relation": "contains",
@@ -425906,9 +425917,9 @@
       "source_file": "src/content/posts/punta-de-la-cochata-1-911m.md",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "posts_punta_de_la_cochata_1_911m",
-      "target": "posts_punta_de_la_cochata_1_911m_el_track",
-      "confidence_score": 1.0
+      "target": "posts_punta_de_la_cochata_1_911m_el_track"
     },
     {
       "relation": "contains",
@@ -427372,5 +427383,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "0bd4067744fa641a2eb070c3413cd7583ecbc59a"
+  "built_at_commit": "560b02bcbd234a257d80f629d174080abe2dca70"
 }

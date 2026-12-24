@@ -1,6 +1,6 @@
 ---
 title: Una inmensa minorí­a
-heroImage: una-inmensa-minoria](attachments/una-inmensa-minoria.png
+heroImage: attachments/una-inmensa-minoria.png
 pubDate: 2009-02-04T12:01:00Z
 updatedDate: 2015-04-06T10:29:06Z
 draft: false

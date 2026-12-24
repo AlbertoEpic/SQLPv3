@@ -21,7 +21,7 @@ Anteriormente no muy comunes, en los últimos tiempos estos guardabarros empieza
 
 - Descarga e imprime la plantilla del guardabarros, al 100%, en un DinA4. Luego la recortas para dibujarla sobre la tapa de la carpeta.![](attachments/GuardabarrosSQLP.webp)
 
-- Ya tenemos preparada la plantilla, la carpeta y los útiles necesarios para el siguiente paso.![](attachments/gb21.webp)
+- Ya tenemos preparada la plantilla, la carpeta y los útiles necesarios para el siguiente paso.![](attachments/gb21-300x194.webp)
 
 - Por medio de la plantilla, dibujas el guardabarros en una tapa de la carpeta. No olvides marcar la posición de los agujeros por donde posteriormente irán las bridas de plástico.![](attachments/gb31.webp)
 
