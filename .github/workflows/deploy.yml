@@ -70,6 +70,13 @@ jobs:
               return;
             }
 
+            // Only Instagram Login tokens ("IG...") can be refreshed here
+            if (!current.startsWith('IG')) {
+              fs.appendFileSync(githubEnv, 'INSTAGRAM_ACCESS_TOKEN=' + current + '\n');
+              console.log('Unified Login token: no refresh needed.');
+              return;
+            }
+
             try {
               const url = new URL('https://graph.instagram.com/refresh_access_token');
               url.searchParams.set('grant_type', 'ig_refresh_token');

@@ -587,7 +587,8 @@ The adapter publishes `dist/client`, so `_redirects` must be written there, not 
 Never pass whole collections to `define:vars`: they are inlined in every page. Wikilinks use
 `resolveWikilinkTargets()` to send only the links present in that page.
 The home Instagram feed is downloaded by `scripts/fetch-instagram.mjs` into `public/instagram/`
-(gitignored). Never read the token from `src/`: anything named `PUBLIC_*` can reach the browser.
+(committed, so the photos survive an invalid token). It accepts Instagram Login (`IG...`) and Unified
+Login tokens, which use different hosts. Never read the token from `src/`: anything named `PUBLIC_*` can reach the browser.
 The only sitemap is `src/pages/sitemap.xml.ts`; add pages outside content collections there by hand.
 CI runs `astro check` before building, so type errors block the deployment.
 Legacy WordPress query redirects are handled in `src/middleware.ts`. The deployment

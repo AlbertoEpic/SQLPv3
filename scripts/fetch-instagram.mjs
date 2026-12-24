@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Downloads the latest Instagram posts before dev/build so the access token never reaches the browser.
 // Images are stored locally because Instagram CDN URLs expire.
-// Output: public/instagram/feed.json + public/instagram/{id}.webp (gitignored)
+// Output: public/instagram/feed.json + public/instagram/{id}.webp (committed, so the home page keeps its photos without a valid token)
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,6 +11,7 @@ import sharp from 'sharp';
 const LIMIT = 5;
 const SIZE = 400;
 const TIMEOUT_MS = 15000;
+const FACEBOOK_GRAPH = 'https://graph.facebook.com/v27.0';
 const projectRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const outputDir = path.join(projectRoot, 'public', 'instagram');
 // PUBLIC_* is the legacy name: never read it from src/, or Astro may expose it
@@ -34,14 +35,34 @@ async function readToken() {
   return '';
 }
 
-async function fetchPosts(token) {
-  const url = new URL('https://graph.instagram.com/me/media');
-  url.searchParams.set('fields', 'id,caption,media_type,media_url,thumbnail_url,permalink');
-  url.searchParams.set('limit', String(LIMIT));
-  url.searchParams.set('access_token', token);
+async function getJson(endpoint, params) {
+  const url = new URL(endpoint);
+  for (const [key, value] of Object.entries(params)) url.searchParams.set(key, value);
   const response = await fetch(url, { signal: AbortSignal.timeout(TIMEOUT_MS) });
   const body = await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(body?.error?.message || `HTTP ${response.status}`);
+  return body;
+}
+
+// Instagram Login tokens start with "IG". Unified Login (the only option Meta gives new apps)
+// uses graph.facebook.com, where /me is a system user and the account must be looked up.
+async function getMediaEndpoint(token) {
+  if (token.startsWith('IG')) return 'https://graph.instagram.com/me/media';
+  const accounts = await getJson(`${FACEBOOK_GRAPH}/me/assigned_instagram_accounts`, {
+    fields: 'id,username',
+    access_token: token,
+  });
+  const id = accounts.data?.[0]?.id;
+  if (!id) throw new Error('the token has no Instagram account assigned');
+  return `${FACEBOOK_GRAPH}/${id}/media`;
+}
+
+async function fetchPosts(token) {
+  const body = await getJson(await getMediaEndpoint(token), {
+    fields: 'id,caption,media_type,media_url,thumbnail_url,permalink',
+    limit: String(LIMIT),
+    access_token: token,
+  });
   return (body.data ?? []).slice(0, LIMIT);
 }
 
