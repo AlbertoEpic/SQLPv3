@@ -2,16 +2,17 @@
 export interface Route {
   id: string;
   title: string;
-  gpxUrl: string;
+  file: string;
   postUrl: string | null;
   category?: 'btt' | 'skimo' | 'senderismo' | 'barrancos';
 }
 
 interface Props {
   routes: Route[];
+  tracksUrl: string;
 }
 
-const { routes } = Astro.props;
+const { routes, tracksUrl } = Astro.props;
 const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
 ---
 
@@ -20,6 +21,7 @@ const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
     id="global-3d-map"
     class="global-3d-map"
     data-routes={encodedRoutes}
+    data-tracks-url={tracksUrl}
     aria-label="Mapa 3D interactivo de rutas GPX"
   ></div>
   <p
@@ -483,21 +485,18 @@ const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
   } from 'maplibre-gl';
   import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
   import 'maplibre-gl/dist/maplibre-gl.css';
-  import GpxParser from 'gpxparser';
   import { getGraphThemeColors } from '@/utils/graph-theme-colors';
 
   interface MapRoute {
     id: string;
     title: string;
-    gpxUrl: string;
+    file: string;
     postUrl: string | null;
     category?: 'btt' | 'skimo' | 'senderismo' | 'barrancos';
   }
 
-  interface TrackPoint {
-    lat: number;
-    lon: number;
-  }
+  /** Líneas [lon, lat] de cada ruta por nombre de archivo GPX; las genera src/pages/ntp/tracks.json.ts */
+  type RouteTracks = Record<string, [number, number][][]>;
 
   interface RouteLineFeature {
     type: 'Feature';
@@ -513,19 +512,6 @@ const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
   interface RouteFeatureCollection {
     type: 'FeatureCollection';
     features: RouteLineFeature[];
-  }
-
-  class BrowserGpxParser extends GpxParser {
-    queryDirectSelector(parent: Element, needle: string): Element | undefined {
-      const matches = parent.querySelectorAll(needle);
-      let selected = matches.item(0) ?? undefined;
-      if (matches.length > 1) {
-        for (const child of Array.from(parent.children)) {
-          if (child.matches(needle)) selected = child;
-        }
-      }
-      return selected;
-    }
   }
 
   type WindowWithMap = Window & {
@@ -668,29 +654,30 @@ const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
     return content;
   }
 
-  function getLineFeatures(parser: GpxParser, category: 'btt' | 'skimo' | 'senderismo' | 'barrancos'): RouteFeatureCollection {
-    const pointGroups: TrackPoint[][] = [
-      ...parser.tracks.map((track) => track.points),
-      ...parser.routes.map((route) => route.points),
-    ];
-
-    const features = pointGroups.flatMap((points): RouteLineFeature[] => {
-      const coordinates = points
-        .filter((point) => Number.isFinite(point.lon) && Number.isFinite(point.lat))
-        .map((point): [number, number] => [point.lon, point.lat]);
-
-      if (coordinates.length < 2) return [];
-      return [{
+  function getLineFeatures(lines: [number, number][][], category: 'btt' | 'skimo' | 'senderismo' | 'barrancos'): RouteFeatureCollection {
+    return {
+      type: 'FeatureCollection',
+      features: lines.map((coordinates): RouteLineFeature => ({
         type: 'Feature',
         geometry: { type: 'LineString', coordinates },
         properties: { activity: category },
-      }];
-    });
-
-    return { type: 'FeatureCollection', features };
+      })),
+    };
   }
 
-  async function loadRoutes(activeMap: MapLibreMap, routes: MapRoute[], signal: AbortSignal): Promise<void> {
+  async function loadRoutes(activeMap: MapLibreMap, routes: MapRoute[], tracksUrl: string, signal: AbortSignal): Promise<void> {
+    let tracks: RouteTracks;
+    try {
+      const response = await fetch(tracksUrl, { signal });
+      if (!response.ok) throw new Error(`HTTP ${response.status} al cargar ${tracksUrl}`);
+      tracks = await response.json() as RouteTracks;
+    } catch (error) {
+      if (signal.aborted) return;
+      console.error('No se pudieron cargar las rutas.', error);
+      setStatus('No se pudieron cargar las rutas. Recarga la página para intentarlo de nuevo.');
+      return;
+    }
+
     const bounds = new LngLatBounds();
     const errors: string[] = [];
     let loaded = 0;
@@ -700,21 +687,13 @@ const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
       routeCategoryCounts[key as keyof typeof routeCategoryCounts] = 0;
     });
 
-    for (const [index, route] of routes.entries()) {
+    for (const route of routes) {
       if (signal.aborted || map !== activeMap) return;
 
       try {
-        const response = await fetch(route.gpxUrl, { signal });
-        if (!response.ok) {
-          throw new Error(`HTTP ${response.status} al cargar ${route.gpxUrl}`);
-        }
-
-        const parser = new BrowserGpxParser();
-        parser.parse(await response.text());
-
         // Determinar categoría (usar la del route o "senderismo" por defecto)
         const category: 'btt' | 'skimo' | 'senderismo' | 'barrancos' = route.category || 'senderismo';
-        const data = getLineFeatures(parser, category);
+        const data = getLineFeatures(tracks[route.file] ?? [], category);
 
         if (data.features.length === 0) {
           throw new Error('El archivo no contiene tracks o rutas con coordenadas válidas.');
@@ -803,8 +782,6 @@ const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
         errors.push(route.title);
         console.error(`No se pudo cargar la ruta GPX "${route.title}".`, error);
       }
-
-      setStatus(`Cargando rutas: ${index + 1} de ${routes.length}...`);
     }
 
     if (signal.aborted || map !== activeMap) return;
@@ -974,7 +951,7 @@ const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
       }, 'topo-tiles-layer');
 
       setStatus(`Cargando ${routes.length} rutas...`);
-      void loadRoutes(activeMap, routes, controller.signal);
+      void loadRoutes(activeMap, routes, element.dataset.tracksUrl ?? '', controller.signal);
     });
     activeMap.on('error', (event: ErrorEventType['error']) => {
       console.error('Error en el mapa 3D.', event.error);

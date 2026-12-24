@@ -25,36 +25,31 @@ function parseGPXString(gpxString: string): ParsedGPX {
   const allPoints: GPXPoint[] = [];
 
   // Simple regex-based parsing for server-side
-  const trkRegex = /<trk>([\s\S]*?)<\/trk>/g;
-  const trksegRegex = /<trkseg>([\s\S]*?)<\/trkseg>/g;
-  const trkptRegex = /<trkpt\s+lat="([^"]+)"\s+lon="([^"]+)">([\s\S]*?)<\/trkpt>/g;
+  const trkRegex = /<(trk|rte)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/g;
+  const pointRegex = /<(trkpt|rtept)\s([^>]*?)(?:\/>|>([\s\S]*?)<\/\1>)/g;
+  const latRegex = /\blat=["']([^"']+)["']/;
+  const lonRegex = /\blon=["']([^"']+)["']/;
   const eleRegex = /<ele>([^<]+)<\/ele>/;
   const nameRegex = /<name>([^<]+)<\/name>/;
 
   let trkMatch;
   while ((trkMatch = trkRegex.exec(gpxString)) !== null) {
-    const trkContent = trkMatch[1];
+    const trkContent = trkMatch[2];
     const nameMatch = nameRegex.exec(trkContent);
     const trackName = nameMatch ? nameMatch[1] : 'Track';
 
     const points: GPXPoint[] = [];
-    let trksegMatch;
+    for (const [, , attributes, pointContent = ''] of trkContent.matchAll(pointRegex)) {
+      const lat = parseFloat(latRegex.exec(attributes)?.[1] ?? '');
+      const lon = parseFloat(lonRegex.exec(attributes)?.[1] ?? '');
+      if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
 
-    while ((trksegMatch = trksegRegex.exec(trkContent)) !== null) {
-      const trksegContent = trksegMatch[1];
-      let trkptMatch;
+      const eleMatch = eleRegex.exec(pointContent);
+      const ele = eleMatch ? parseFloat(eleMatch[1]) : undefined;
 
-      while ((trkptMatch = trkptRegex.exec(trksegContent)) !== null) {
-        const lat = parseFloat(trkptMatch[1]);
-        const lon = parseFloat(trkptMatch[2]);
-        const pointContent = trkptMatch[3];
-        const eleMatch = eleRegex.exec(pointContent);
-        const ele = eleMatch ? parseFloat(eleMatch[1]) : undefined;
-
-        const point: GPXPoint = { lat, lon, ...(ele !== undefined && { ele }) };
-        points.push(point);
-        allPoints.push(point);
-      }
+      const point: GPXPoint = { lat, lon, ...(ele !== undefined && { ele }) };
+      points.push(point);
+      allPoints.push(point);
     }
 
     if (points.length > 0) {
@@ -106,5 +101,52 @@ function calculateCenterAndZoom(bounds: ParsedGPX['bounds']): { center: [number,
   return { center: [centerLat, centerLon], zoom };
 }
 
-export { parseGPXString, calculateCenterAndZoom, type ParsedGPX, type GPXPoint };
+/** Douglas-Peucker: quita los puntos que se desvían menos de `toleranceMeters` de la línea. */
+function simplifyTrack(points: GPXPoint[], toleranceMeters: number): GPXPoint[] {
+  if (points.length < 3) return points;
+
+  const metersPerDegree = 111_320;
+  const lonScale = metersPerDegree * Math.cos((points[0].lat * Math.PI) / 180);
+  const xy = points.map((p) => [p.lon * lonScale, p.lat * metersPerDegree]);
+  const keep = new Uint8Array(points.length);
+  keep[0] = keep[points.length - 1] = 1;
+
+  const pending: [number, number][] = [[0, points.length - 1]];
+  let range;
+  while ((range = pending.pop())) {
+    const [first, last] = range;
+    const [ax, ay] = xy[first];
+    const dx = xy[last][0] - ax;
+    const dy = xy[last][1] - ay;
+    const lengthSquared = dx * dx + dy * dy;
+    let farthest = -1;
+    let maxDistance = toleranceMeters;
+
+    for (let i = first + 1; i < last; i += 1) {
+      const px = xy[i][0] - ax;
+      const py = xy[i][1] - ay;
+      // Distancia al segmento, no a la recta: en ida y vuelta el extremo queda fuera de él
+      const t = lengthSquared ? Math.max(0, Math.min(1, (px * dx + py * dy) / lengthSquared)) : 0;
+      const distance = Math.hypot(px - t * dx, py - t * dy);
+      if (distance > maxDistance) {
+        maxDistance = distance;
+        farthest = i;
+      }
+    }
+
+    if (farthest !== -1) {
+      keep[farthest] = 1;
+      pending.push([first, farthest], [farthest, last]);
+    }
+  }
+
+  return points.filter((_, i) => keep[i]);
+}
+
+/** [lat, lon] con 5 decimales (~1 m). */
+function toCoordinate({ lat, lon }: GPXPoint): [number, number] {
+  return [Number(lat.toFixed(5)), Number(lon.toFixed(5))];
+}
+
+export { parseGPXString, calculateCenterAndZoom, simplifyTrack, toCoordinate, type ParsedGPX, type GPXPoint };
 

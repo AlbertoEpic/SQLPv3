@@ -492,8 +492,12 @@ under Astro's asset base path.
 
 Keep the map's `page:view` and `visit:end` Swup hooks. The layout uses
 `body:has(#global-3d-map)` instead of `bodyClass` because Swup does not update body
-classes. `BrowserGpxParser` overrides `queryDirectSelector()` to avoid undeclared
-loop variables in `gpxparser` when a GPX contains multiple matching child elements.
+classes. The browser never parses GPX for this map: `src/pages/ntp/tracks.json.ts`
+simplifies every track at build time (5 m tolerance, keyed by GPX filename).
+
+Posts with `gpxMap: true` embed only a simplified preview line (15 m) in their HTML.
+`src/scripts/leaflet-client.ts` removes it once the full GPX loads. Don't inline full
+tracks: they add hundreds of KB to each page.
 
 ---
 

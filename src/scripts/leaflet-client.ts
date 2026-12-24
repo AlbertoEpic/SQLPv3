@@ -33,7 +33,7 @@ interface MapConfig {
 
 type LeafletMap = {
   invalidateSize: (options?: { animate?: boolean }) => void;
-  fitBounds: (bounds: unknown) => void;
+  fitBounds: (bounds: unknown, options?: { animate?: boolean }) => void;
 };
 
 type LeafletControl = {
@@ -304,6 +304,9 @@ async function initLeafletMaps(): Promise<void> {
   const { L } = await ensureLeafletAssets(needsGpx);
 
   containers.forEach((container) => {
+    // Otra llamada pudo inicializarlo mientras se cargaba Leaflet
+    if (container.hasAttribute('data-leaflet-initialized')) return;
+
     const rawConfig = container.dataset.mapConfig;
     if (!rawConfig) return;
 
@@ -347,13 +350,13 @@ async function initLeafletMaps(): Promise<void> {
       if (m.popup) marker.bindPopup(m.popup);
     });
 
-    (config.polylines ?? []).forEach((pl) => {
+    const polylineLayers = (config.polylines ?? []).map((pl) =>
       L.polyline(pl.points, {
         color: pl.color ?? '#3388ff',
         weight: pl.weight ?? 3,
         opacity: pl.opacity ?? 1,
-      }).addTo(map);
-    });
+      }).addTo(map)
+    );
 
     (config.polygons ?? []).forEach((pg) => {
       L.polygon(pg.points, {
@@ -416,6 +419,12 @@ async function initLeafletMaps(): Promise<void> {
         },
       })
         .on('loaded', function loaded(this: { getBounds: () => unknown; get_elevation_gain?: () => number }) {
+          // El track completo sustituye a la vista previa simplificada
+          polylineLayers.forEach((layer) => layer.remove());
+
+          // Sin animación y antes del perfil: leaflet-elevation falla si hay un zoom animado sin su marcador
+          map.fitBounds(this.getBounds(), { animate: false });
+
           if (elevationTargetSelector && typeof L?.control?.elevation === 'function') {
             const elevationTarget = document.querySelector<HTMLElement>(elevationTargetSelector);
             if (elevationTarget) {
@@ -463,7 +472,6 @@ async function initLeafletMaps(): Promise<void> {
             }
           }
 
-          map.fitBounds(this.getBounds());
           scheduleMapResize(map);
         })
         .on('error', function error() {

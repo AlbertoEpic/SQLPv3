@@ -134,34 +134,41 @@
   },
   {
     "id": "gpx-0020",
+    "name": "Pta. de la Cochata",
+    "file": "punta_cochata.gpx",
+    "start_date": "2026-12-24T08:26:53Z",
+    "status": "ok"
+  },
+  {
+    "id": "gpx-0021",
     "name": "RutaZZs a pares...",
     "file": "RutaZZs_a_pares_.gpx",
     "start_date": "2026-09-28T08:12:55Z",
     "status": "ok"
   },
   {
-    "id": "gpx-0021",
+    "id": "gpx-0022",
     "name": "Mission Guara 2.0 ✅",
     "file": "StaCilia_Guara.gpx",
     "start_date": "2026-12-08T11:45:41Z",
     "status": "ok"
   },
   {
-    "id": "gpx-0022",
+    "id": "gpx-0023",
     "name": "Tetralogía de Aísa...",
     "file": "tetralogia-aisa.gpx",
     "start_date": "2026-10-22T13:40:56Z",
     "status": "ok"
   },
   {
-    "id": "gpx-0023",
+    "id": "gpx-0024",
     "name": "Mi primer Pipre a pilas... de e-ciclotertulia con Coco!",
     "file": "tierz_pipre.gpx",
     "start_date": "2026-12-16T08:24:55Z",
     "status": "ok"
   },
   {
-    "id": "gpx-0024",
+    "id": "gpx-0025",
     "name": "<![CDATA[ZZ-040 - El Sarrau del Tuerto (Desde Buesa)]]>",
     "file": "ZZ040__El_Sarrau_del_Tuerto_Desde_Buesa.gpx",
     "start_date": null,

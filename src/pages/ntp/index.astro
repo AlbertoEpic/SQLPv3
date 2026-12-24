@@ -40,7 +40,7 @@ const routes = gpxIndex.map((entry) => {
   return {
     id: entry.id,
     title: entry.name || entry.file,
-    gpxUrl: withBase(`/gpx/${encodeURIComponent(entry.file)}`),
+    file: entry.file,
     postUrl: post ? withBase(`/posts/${post.id}`) : null,
     category,
   };
@@ -56,7 +56,7 @@ const seoData = {
 
 <BaseLayout seoData={seoData}>
   <div class="ntp-map-shell">
-    <Global3DMap routes={routes} />
+    <Global3DMap routes={routes} tracksUrl={withBase('/ntp/tracks.json')} />
 
     <header class="ntp-map-header">
       <a

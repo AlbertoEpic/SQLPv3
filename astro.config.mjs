@@ -221,7 +221,7 @@ image: {
     },
     optimizeDeps: {
       include: ['astro/app/manifest'],
-      exclude: ['astro:content', 'gpxparser']
+      exclude: ['astro:content']
     },
 
       plugins: [tailwindcss()],
