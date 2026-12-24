@@ -29,4 +29,12 @@ La foto esférica acaba de salir de nuestra cola de procesamiento! Ya la hemos a
 
 Puedes verla [haciendo click aquí](https://pano360.soloquedalopeor.com/productos/punta-de-la-cochata-1-911m/).
 
+
+## Amanecer desde la Punta de la Cochata
+
+Te mostramos también un video a vista de dron de la ocasión en la que nuestro especialista AlbertoEpic realizó una ascensión nocturna para disfrutar del amanecer desde su cima:
+![](https://youtu.be/Fc4oNhN3WkM?si=MONybDCJwOQVGkgI)
+
+## El Track
+
 Hemos añadido el track a nuestra base de datos, puedes verlo a continuación:
