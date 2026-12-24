@@ -372,6 +372,7 @@ raw `<img>` tags and `responsivePreload(src, sizes)` to image preloads, from
 `src/utils/responsive-images.ts`; `ImageWrapper` and markdown images already do. A preload and its
 `<img>` need the same `sizes`, or the browser downloads both. Keep `src` as the original: the
 lightbox opens it.
+`astro build` needs `--force`: `astro check` runs first in CI and would cache posts rendered without them.
 
 ### Missing images
 

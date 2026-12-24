@@ -259,11 +259,14 @@ const seoData = {
 
   const hookFilters = () => {
     const swup = (window as any).swup;
-    if (!swup?.hooks || (window as any).__webcamFiltersHooked) return;
+    if ((window as any).__webcamFiltersHooked) return;
+    if (!swup?.hooks) {
+      setTimeout(hookFilters, 100); // Swup se carga cuando el navegador queda libre
+      return;
+    }
     (window as any).__webcamFiltersHooked = true;
     swup.hooks.on('page:view', () => (window as any).initializeWebcamFilters?.());
     swup.hooks.on('visit:end', () => (window as any).initializeWebcamFilters?.());
   };
   hookFilters();
-  document.addEventListener('DOMContentLoaded', hookFilters);
 </script>

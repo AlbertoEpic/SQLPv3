@@ -964,7 +964,11 @@ const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
 
   function hookSwup(): void {
     const swup = appWindow.swup;
-    if (!swup?.hooks || appWindow.__global3DMapHooked) return;
+    if (appWindow.__global3DMapHooked) return;
+    if (!swup?.hooks) {
+      setTimeout(hookSwup, 100); // Swup se carga cuando el navegador queda libre
+      return;
+    }
     appWindow.__global3DMapHooked = true;
     swup.hooks.on('page:view', () => appWindow.initializeGlobal3DMap?.());
     swup.hooks.on('visit:end', () => appWindow.initializeGlobal3DMap?.());
@@ -973,5 +977,4 @@ const encodedRoutes = encodeURIComponent(JSON.stringify(routes));
   document.addEventListener('DOMContentLoaded', initializeGlobal3DMap);
   if (document.readyState !== 'loading') void initializeGlobal3DMap();
   hookSwup();
-  document.addEventListener('DOMContentLoaded', hookSwup);
 </script>

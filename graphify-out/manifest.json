@@ -10,7 +10,7 @@
     "semantic_hash": ""
   },
   "astro.config.mjs": {
-    "mtime": 1798107582.1458032,
+    "mtime": 1798109021.7831225,
     "ast_hash": "49df3acd2eacfe3b2e224a655f19e42e",
     "semantic_hash": ""
   },
@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1798107215.4820523,
-    "ast_hash": "cc2e408dfd730a0197e2234dfe6d3d69",
+    "mtime": 1798108740.6187181,
+    "ast_hash": "131a5c834d67aeeb4c22023873f3b135",
     "semantic_hash": ""
   },
   "public/scripts/category-filtering.js": {
@@ -255,12 +255,12 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/app.json": {
-    "mtime": 1798098959.4420104,
+    "mtime": 1798108302.5879526,
     "ast_hash": "0c7175952b89ee6124443b43550766ea",
     "semantic_hash": ""
   },
   "src/content/.obsidian/appearance.json": {
-    "mtime": 1798098959.4430108,
+    "mtime": 1798108302.593954,
     "ast_hash": "f462304feea404fb74a1bcb75eb1f70d",
     "semantic_hash": ""
   },
@@ -275,12 +275,12 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/community-plugins.json": {
-    "mtime": 1798098960.086812,
+    "mtime": 1798108302.6609547,
     "ast_hash": "97489853a7f6ebee87999c1bd3e8d442",
     "semantic_hash": ""
   },
   "src/content/.obsidian/core-plugins.json": {
-    "mtime": 1798098959.0715616,
+    "mtime": 1798108301.9406805,
     "ast_hash": "db29479913624ef3dc8b0036639d2854",
     "semantic_hash": ""
   },
@@ -340,7 +340,7 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/consistent-attachments-and-links/data.json": {
-    "mtime": 1798098958.854,
+    "mtime": 1798108301.623,
     "ast_hash": "8437410eb6cccad442f9a5b5414c403e",
     "semantic_hash": ""
   },
@@ -385,7 +385,7 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/editing-toolbar/data.json": {
-    "mtime": 1798098958.671,
+    "mtime": 1798108301.478,
     "ast_hash": "eb0d237aa2244036f55114b6012aa606",
     "semantic_hash": ""
   },
@@ -535,7 +535,7 @@
     "semantic_hash": ""
   },
   "src/content/.obsidian/plugins/omnisearch/data.json": {
-    "mtime": 1798098960.106,
+    "mtime": 1798108302.996,
     "ast_hash": "c8f315bcb8888e08c3461f22885addf4",
     "semantic_hash": ""
   },
@@ -1085,8 +1085,8 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1798107232.0409408,
-    "ast_hash": "867e7fd03eb5596d145814d6bbacf671",
+    "mtime": 1798108740.619719,
+    "ast_hash": "375eaa420328769c488128246b045c5c",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -3035,8 +3035,8 @@
     "semantic_hash": ""
   },
   "src/content/posts/punta-de-la-cochata-1-911m.md": {
-    "mtime": 1798101559.9305336,
-    "ast_hash": "95cc147927bb9648d96d878aff2d3e6f",
+    "mtime": 1798108605.2358463,
+    "ast_hash": "dec4faafad7ae658ed43c14ac0f3d6b1",
     "semantic_hash": ""
   },
   "src/content/posts/punta-de-la-cuta-2-016m.md": {
@@ -7430,18 +7430,18 @@
     "semantic_hash": ""
   },
   "src/components/WebcamCard.astro": {
-    "mtime": 1795178034.6309443,
-    "ast_hash": "3a851daba999a16f1d3b3f99c4bb1b90",
+    "mtime": 1798109184.6246562,
+    "ast_hash": "c77ce6837aacee31a0e6acfc29bdfbf0",
     "semantic_hash": ""
   },
   "src/components/WebcamLightbox.astro": {
-    "mtime": 1793274219.6687627,
-    "ast_hash": "6c4722395fa07580079889c2fa7016b3",
+    "mtime": 1798109184.6256561,
+    "ast_hash": "f3cd98bef50add839dc7cc4e3031f2af",
     "semantic_hash": ""
   },
   "src/components/WebcamMap.astro": {
-    "mtime": 1798107703.5297132,
-    "ast_hash": "fc5e9de44eb76885f6c23e9b35d749c0",
+    "mtime": 1798108772.3288884,
+    "ast_hash": "fe631cbe1cfcb65fc44b922064364b57",
     "semantic_hash": ""
   },
   "src/data/webcams.json": {
@@ -7450,8 +7450,8 @@
     "semantic_hash": ""
   },
   "src/pages/webcams.astro": {
-    "mtime": 1798107215.4810524,
-    "ast_hash": "ad1283997308f4b006554e762a26d5d5",
+    "mtime": 1798109184.6256561,
+    "ast_hash": "b21cb2c31bc4c6dfa0373d54f050a5e8",
     "semantic_hash": ""
   },
   "src/content/posts/la-tetralog\u00eda-de-a\u00edsa-emtb.md": {
@@ -7495,18 +7495,18 @@
     "semantic_hash": ""
   },
   "public/gpx/index.json": {
-    "mtime": 1798107285.4461634,
+    "mtime": 1798108926.5175028,
     "ast_hash": "3715c1a35765055aa9639296d745e0db",
     "semantic_hash": ""
   },
   "public/gpx/manual-links.json": {
-    "mtime": 1798107285.4461634,
+    "mtime": 1798108926.5175028,
     "ast_hash": "0ab9779b6c835e08a3391d2b17e3cb52",
     "semantic_hash": ""
   },
   "src/components/Global3DMap.astro": {
-    "mtime": 1798100166.0286033,
-    "ast_hash": "7b54d4b458f0315877e43c6164ac400e",
+    "mtime": 1798108772.3288884,
+    "ast_hash": "c316914b75e98b0e9532db3e1ec12395",
     "semantic_hash": ""
   },
   "src/pages/ntp/index.astro": {

@@ -222,11 +222,14 @@
 
   const hookLightbox = () => {
     const swup = (window as any).swup;
-    if (!swup?.hooks || (window as any).__webcamLightboxHooked) return;
+    if ((window as any).__webcamLightboxHooked) return;
+    if (!swup?.hooks) {
+      setTimeout(hookLightbox, 100); // Swup se carga cuando el navegador queda libre
+      return;
+    }
     (window as any).__webcamLightboxHooked = true;
     swup.hooks.on('page:view', () => (window as any).initializeWebcamLightbox?.());
     swup.hooks.on('visit:end', () => (window as any).initializeWebcamLightbox?.());
   };
   hookLightbox();
-  document.addEventListener('DOMContentLoaded', hookLightbox);
 </script>

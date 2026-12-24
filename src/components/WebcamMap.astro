@@ -270,11 +270,14 @@ const data = encodeURIComponent(
 
   const hook = () => {
     const swup = (window as any).swup;
-    if (!swup?.hooks || (window as any).__webcamMapHooked) return;
+    if ((window as any).__webcamMapHooked) return;
+    if (!swup?.hooks) {
+      setTimeout(hook, 100); // Swup se carga cuando el navegador queda libre
+      return;
+    }
     (window as any).__webcamMapHooked = true;
     swup.hooks.on('page:view', () => (window as any).initializeWebcamMap?.());
     swup.hooks.on('visit:end', () => (window as any).initializeWebcamMap?.());
   };
   hook();
-  document.addEventListener('DOMContentLoaded', hook);
 </script>

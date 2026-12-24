@@ -322,7 +322,11 @@ const imgSrc = isMjpeg ? embedUrl : embedUrl.replace(/^http:\/\//, 'https://');
 
   const hookSnapshots = () => {
     const swup = (window as any).swup;
-    if (!swup?.hooks || (window as any).__webcamSnapshotsHooked) return;
+    if ((window as any).__webcamSnapshotsHooked) return;
+    if (!swup?.hooks) {
+      setTimeout(hookSnapshots, 100); // Swup se carga cuando el navegador queda libre
+      return;
+    }
     (window as any).__webcamSnapshotsHooked = true;
     swup.hooks.on('page:view', () => (window as any).initializeWebcamSnapshots?.());
     swup.hooks.on('visit:end', () => (window as any).initializeWebcamSnapshots?.());
@@ -330,5 +334,4 @@ const imgSrc = isMjpeg ? embedUrl : embedUrl.replace(/^http:\/\//, 'https://');
     swup.hooks.on('visit:end', () => (window as any).initializeWebcamStreams?.());
   };
   hookSnapshots();
-  document.addEventListener('DOMContentLoaded', hookSnapshots);
 </script>
