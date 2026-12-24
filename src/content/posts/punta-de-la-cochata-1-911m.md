@@ -1,14 +1,14 @@
 ---
-title: "Punta de la Cochata (1.911m)"
-heroImage: "https://i.imgur.com/uBWP7WS.jpg"
+title: Punta de la Cochata (1.911m)
+heroImage: https://i.imgur.com/uBWP7WS.jpg
 pubDate: 2019-08-07T22:13:29Z
 updatedDate: 2020-03-02T17:23:30Z
 draft: false
-author: "AlbertoEpic"
+author: AlbertoEpic
 description: "Una ascensión fácil, breve y muy agradecida... El pasado domingo 28 de julio, y aprovechando un breve hueco de tiempo libre, Cheles y AlbertoEpic aprovecharon para subir hasta otro gran mirador del valle de Tena. Esta cima, por su cercanía "
 category: Ascensiones
 tags:
-  - "ascensiones"
+  - ascensiones
   - valle_de_tena
 ---
 
@@ -26,7 +26,7 @@ Anunciar que AlbertoEpic no desaprovechó la oportunidad y sacó una nueva foto 
 ![Imagen](https://i.imgur.com/uBWP7WS.jpg)
 
 ACTUALIZADO!!!
-La foto esférica acaba de salir de nuestra cola de procesamiento! Ya la hemos añadido a la [sección correspondiente](https://soloquedalopeor.com/fotos-esfericas/) de SQLP.
+La foto esférica acaba de salir de nuestra cola de procesamiento! Ya la hemos añadido a la [sección correspondiente](https://pano360.soloquedalopeor.com/) de SQLP.
 
-Puedes verla [haciendo click aquí](https://soloquedalopeor.com/producto/punta-cochata-1-911m/).
+Puedes verla [haciendo click aquí](https://pano360.soloquedalopeor.com/productos/punta-de-la-cochata-1-911m/).
 
