@@ -602,6 +602,8 @@ Never pass whole collections to `define:vars`: they are inlined in every page. W
 The home Instagram feed is downloaded by `scripts/fetch-instagram.mjs` into `public/instagram/`
 (committed, so the photos survive an invalid token). It accepts Instagram Login (`IG...`) and Unified
 Login tokens, which use different hosts. Never read the token from `src/`: anything named `PUBLIC_*` can reach the browser.
+The home YouTube videos work the same way: `scripts/fetch-youtube.mjs` writes `public/youtube/feed.json` (committed, kept
+when YouTube fails). Do not fetch the feed from `index.astro`: a failed request during a build publishes the page without videos.
 The only sitemap is `src/pages/sitemap.xml.ts`; add pages outside content collections there by hand.
 CI runs `astro check` before building, so type errors block the deployment.
 Legacy WordPress query redirects (`/?p=ID`) are handled in `worker.js`, not in `src/middleware.ts`:

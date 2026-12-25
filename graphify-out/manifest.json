@@ -10,7 +10,7 @@
     "semantic_hash": ""
   },
   "astro.config.mjs": {
-    "mtime": 1798133396.6767638,
+    "mtime": 1798225238.925573,
     "ast_hash": "49df3acd2eacfe3b2e224a655f19e42e",
     "semantic_hash": ""
   },
@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1798133213.3903744,
-    "ast_hash": "ca533e21ed9b80ff78910689bfeab8ad",
+    "mtime": 1798225086.1849287,
+    "ast_hash": "451122ddb19f5a8dc32be4fbb8e1393b",
     "semantic_hash": ""
   },
   "public/scripts/category-filtering.js": {
@@ -790,8 +790,8 @@
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1798107215.4800527,
-    "ast_hash": "9c61b72ea047800d9a6b57e929d3e8b4",
+    "mtime": 1798225086.1849287,
+    "ast_hash": "896a18a2639265d698e73baca3a05fe3",
     "semantic_hash": ""
   },
   "src/pages/llms.txt.ts": {
@@ -1085,8 +1085,8 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1798133214.2623875,
-    "ast_hash": "fbe294e860171a5c6a83999bed5cf322",
+    "mtime": 1798225086.1859312,
+    "ast_hash": "b3f2c5f7fa4b5b1bf9baba84711bf263",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -7495,12 +7495,12 @@
     "semantic_hash": ""
   },
   "public/gpx/index.json": {
-    "mtime": 1798133271.8586855,
+    "mtime": 1798225102.433086,
     "ast_hash": "3715c1a35765055aa9639296d745e0db",
     "semantic_hash": ""
   },
   "public/gpx/manual-links.json": {
-    "mtime": 1798133271.8586855,
+    "mtime": 1798225102.433086,
     "ast_hash": "0ab9779b6c835e08a3391d2b17e3cb52",
     "semantic_hash": ""
   },
@@ -7825,32 +7825,32 @@
     "semantic_hash": ""
   },
   "public/instagram/feed.json": {
-    "mtime": 1798133273.959559,
+    "mtime": 1798225104.5496116,
     "ast_hash": "400876f4eab5c35bd9e7706bf7ed2738",
     "semantic_hash": ""
   },
   "public/instagram/17919891690520278.webp": {
-    "mtime": 1798133273.9585571,
+    "mtime": 1798225104.5486112,
     "ast_hash": "2e39d28a7c943e046fbc158c3a80e931",
     "semantic_hash": ""
   },
   "public/instagram/17945462646403532.webp": {
-    "mtime": 1798133273.7285585,
+    "mtime": 1798225104.3250988,
     "ast_hash": "2e128bf6092f6a505daa327b793738fc",
     "semantic_hash": ""
   },
   "public/instagram/17976917847178885.webp": {
-    "mtime": 1798133273.780559,
+    "mtime": 1798225104.3620985,
     "ast_hash": "c0f662c4fd786a6ba23fda1f97b65192",
     "semantic_hash": ""
   },
   "public/instagram/18022174913949776.webp": {
-    "mtime": 1798133273.9425583,
+    "mtime": 1798225104.515614,
     "ast_hash": "8c7ee2b8a33ab596497f5db1d2d387d5",
     "semantic_hash": ""
   },
   "public/instagram/18102670445397176.webp": {
-    "mtime": 1798133273.7425573,
+    "mtime": 1798225104.3260977,
     "ast_hash": "540f79e2869a9d143c648208c603a799",
     "semantic_hash": ""
   },
@@ -7867,6 +7867,21 @@
   "src/content/posts/attachments/pic-de-campbieil-3-173m.webp": {
     "mtime": 1798133045.149,
     "ast_hash": "2d44e0167cbd10e3133bf6e7aaba8c08",
+    "semantic_hash": ""
+  },
+  "public/youtube/feed.json": {
+    "mtime": 1798225104.7096362,
+    "ast_hash": "8d85e5eb287e9b49390fb5f34e666005",
+    "semantic_hash": ""
+  },
+  "scripts/fetch-youtube.mjs": {
+    "mtime": 1798225086.0319245,
+    "ast_hash": "2eb01b5878e2d479426ab21beacf8e9c",
+    "semantic_hash": ""
+  },
+  "src/utils/youtube.ts": {
+    "mtime": 1798225086.0859294,
+    "ast_hash": "8187d849aef58e474f08b1408e1755f6",
     "semantic_hash": ""
   }
 }
